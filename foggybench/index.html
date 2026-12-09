@@ -1,134 +1,216 @@
 <!doctype html>
-<html lang="en" data-theme="arcade" data-crt="on">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Foggy Bench</title>
-    <meta name="description" content="Foggy Bench: AI models play Blendchess, chess where you only see your own pieces." />
-    <meta name="theme-color" content="#140b2b" />
+    <meta name="description" content="Foggy Bench: AI models play Blendchess, chess where each side sees only its own pieces." />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0e0a1c" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23140b2b'/%3E%3Cpath fill='%23ff4fa3' d='M7 2h2v2h2v2H9v2h2v2h1v2H4v-2h1V8h2V6H5V4h2z'/%3E%3C/svg%3E" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" />
-    <link rel="stylesheet" href="../style.css" />
+    <script>
+      // The colour theme is set before the first paint: the saved choice, or the system's.
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem('foggy-theme'); } catch (error) { saved = null; }
+        var light = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : (light ? 'light' : 'dark');
+      })();
+    </script>
     <link rel="stylesheet" href="bench.css" />
   </head>
   <body>
-    <div class="app bench">
-      <header class="topbar">
-        <a class="brand" href="../" aria-label="Back to Blendchess">
-          <span class="brand-blend">BLEND</span><span class="brand-chess">CHESS</span>
+    <a class="skip" href="#standings">Skip to the standings</a>
+
+    <header class="site">
+      <div class="wrap site-row">
+        <a class="mark" href="./" aria-label="Foggy Bench, start of the page">
+          <svg class="mark-icon" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path d="M7 2h2v2h2v2H9v2h2v2h1v2H4v-2h1V8h2V6H5V4h2z" /></svg>
+          <span>Foggy Bench</span>
         </a>
-        <div class="topbar-actions">
-          <a class="chip-btn" href="../">PLAY</a>
+        <nav class="site-nav" aria-label="Sections of this page">
+          <a href="#standings">Standings</a>
+          <a href="#stats">Play</a>
+          <a href="#matrix">Head to head</a>
+          <a href="#games">Games</a>
+          <a href="#rules">Rules</a>
+        </nav>
+        <div class="site-tools">
+          <label class="run-pick">
+            <span class="sr-only">Run</span>
+            <select id="runSelect"></select>
+          </label>
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch between light and dark" title="Light or dark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" /></svg>
+          </button>
+          <a class="btn ghost" href="../">Play the game</a>
         </div>
-      </header>
-
-      <div class="logo-wrap">
-        <h1 class="logo bench-logo" data-text="FOGGY BENCH">FOGGY BENCH</h1>
-        <p class="tagline">AI models play chess in the fog</p>
       </div>
+    </header>
 
-      <section class="px-panel bench-panel" aria-labelledby="boardTitle">
-        <div class="bench-head">
-          <h2 id="boardTitle" class="menu-title">LEADERBOARD</h2>
-          <div class="bench-controls">
-            <select id="runSelect" class="bench-select" aria-label="Run"></select>
-            <div class="bench-tabs" role="group" aria-label="Rules">
-              <button type="button" class="tab active" data-scope="all">ALL</button>
-              <button type="button" class="tab" data-scope="easy">EASY</button>
-              <button type="button" class="tab" data-scope="hard">HARD</button>
-            </div>
+    <main class="wrap">
+      <section class="hero" aria-labelledby="runTitle">
+        <p class="eyebrow">AI models play chess in the fog</p>
+        <h1 id="runTitle">Foggy Bench</h1>
+        <p id="runLead" class="lead">Blendchess is chess where each side sees only its own pieces. An umpire plays the moves and refuses the illegal ones.</p>
+        <ul id="runFacts" class="facts" aria-label="Settings of this run"></ul>
+        <div class="progress-row">
+          <div id="progressBar" class="progress" role="progressbar" aria-label="Games played" aria-valuemin="0" aria-valuenow="0" aria-valuemax="0"><span></span></div>
+          <p id="progressLine" class="progress-text"></p>
+        </div>
+      </section>
+
+      <section id="standings" class="card" aria-labelledby="standingsTitle">
+        <div class="card-head">
+          <h2 id="standingsTitle">Standings</h2>
+          <div id="scopeTabs" class="seg hidden" role="group" aria-label="Rules">
+            <button type="button" class="active" data-scope="all">All</button>
+            <button type="button" data-scope="easy">Easy</button>
+            <button type="button" data-scope="hard">Hard</button>
           </div>
         </div>
-        <p id="runMeta" class="field-help"></p>
-        <div class="bench-scroll">
-          <table class="bench-table" id="leaderboard">
+        <div class="table-scroll">
+          <table class="table standings" id="leaderboard">
             <thead><tr></tr></thead>
             <tbody></tbody>
           </table>
         </div>
-        <p id="boardEmpty" class="empty-note hidden">No results yet. Run <code>node foggybench/run.mjs foggybench/configs/reference.json</code>.</p>
+        <p id="standingsNote" class="note"></p>
+        <p id="boardEmpty" class="empty hidden">No results yet. Run <code>node foggybench/run.mjs foggybench/configs/cup.json</code>.</p>
       </section>
 
-      <section id="matrixPanel" class="px-panel bench-panel hidden" aria-labelledby="matrixTitle">
-        <h2 id="matrixTitle" class="menu-title">ARENA MATRIX</h2>
-        <p id="progressLine" class="field-help bench-progress"></p>
-        <ul id="liveList" class="bench-live"></ul>
-        <p class="field-help">Each row is a player's result against the player in that column: points taken, out of games played. Pick a cell to replay that game; when the two have played more than once, the games are listed to choose from.</p>
-        <div class="bench-scroll">
-          <table class="bench-table bench-matrix" id="matrix">
+      <section id="stats" class="card" aria-labelledby="statsTitle">
+        <div class="card-head">
+          <h2 id="statsTitle">How they played</h2>
+        </div>
+        <p class="note">Averages over all turns of a player in this run. An illegal move is one the umpire refused in the real position; the player is told and chooses again.</p>
+        <div class="table-scroll">
+          <table class="table stats" id="statsTable">
             <thead><tr></tr></thead>
             <tbody></tbody>
           </table>
         </div>
-        <p id="parkedLine" class="field-help"></p>
       </section>
 
-      <section class="bench-grid">
-        <div class="px-panel bench-panel" aria-labelledby="gamesTitle">
-          <div class="bench-head">
-            <h2 id="gamesTitle" class="menu-title">GAMES</h2>
-            <div class="bench-controls">
-              <select id="playerFilter" class="bench-select" aria-label="Player"></select>
-              <select id="versusFilter" class="bench-select" aria-label="Opponent"></select>
+      <section id="matrix" class="card" aria-labelledby="matrixTitle">
+        <div class="card-head">
+          <h2 id="matrixTitle">Head to head</h2>
+        </div>
+        <p class="note">Each row is a player's result against the player in that column: points taken, out of games played. Pick a cell to see those games.</p>
+        <div class="table-scroll">
+          <table class="table matrix" id="matrixTable">
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="parkedLine" class="note"></p>
+      </section>
+
+      <section id="games" class="split">
+        <div class="card games-card" aria-labelledby="gamesTitle">
+          <div class="card-head">
+            <h2 id="gamesTitle">Games</h2>
+            <div class="filters">
+              <label><span class="sr-only">Player</span><select id="playerFilter"></select></label>
+              <label><span class="sr-only">Opponent</span><select id="versusFilter"></select></label>
             </div>
           </div>
-          <ol id="gameList" class="bench-games"></ol>
+          <div id="gameList" class="game-list"></div>
         </div>
 
-        <div class="px-panel bench-panel" aria-labelledby="replayTitle">
-          <h2 id="replayTitle" class="menu-title">REPLAY</h2>
-          <p id="replayHeader" class="lobby-identity">Pick a game on the left.</p>
-          <div class="bench-tabs" role="group" aria-label="What to show">
-            <button type="button" class="tab active" data-fog="all">WHOLE BOARD</button>
-            <button type="button" class="tab" data-fog="w">WHITE SEES</button>
-            <button type="button" class="tab" data-fog="b">BLACK SEES</button>
+        <div class="card viewer-card" id="viewer" aria-labelledby="viewerTitle">
+          <div class="card-head viewer-head">
+            <div class="viewer-title">
+              <h2 id="viewerTitle">Replay</h2>
+              <p id="viewerMeta" class="note">Pick a game from the list.</p>
+            </div>
+            <div class="seg" role="group" aria-label="What the board shows">
+              <button type="button" class="active" data-fog="all">Whole board</button>
+              <button type="button" data-fog="w">White sees</button>
+              <button type="button" data-fog="b">Black sees</button>
+            </div>
           </div>
-          <div class="bench-replay">
-            <div class="board-frame bench-frame">
+          <div class="viewer-body">
+            <div class="board-col">
+              <div class="seat seat-top"><span class="dot black"></span><span id="seatBlack" class="seat-name">Black</span><span id="matBlack" class="seat-mat"></span></div>
               <div id="board" class="board" role="img" aria-label="Chess board"></div>
-            </div>
-            <div class="bench-side">
-              <div class="replay-bar">
-                <button class="px-btn small" type="button" data-step="first" aria-label="First position">|&lt;</button>
-                <button class="px-btn small" type="button" data-step="prev" aria-label="Previous move">&lt;</button>
-                <span id="replayLabel" class="replay-label">0 / 0</span>
-                <button class="px-btn small" type="button" data-step="next" aria-label="Next move">&gt;</button>
-                <button class="px-btn small" type="button" data-step="last" aria-label="Final position">&gt;|</button>
+              <div class="seat seat-bottom"><span class="dot white"></span><span id="seatWhite" class="seat-name">White</span><span id="matWhite" class="seat-mat"></span></div>
+              <div class="transport" role="group" aria-label="Step through the game">
+                <button class="icon-btn" type="button" data-step="first" aria-label="First position" title="First position">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" /></svg>
+                </button>
+                <button class="icon-btn" type="button" data-step="prev" aria-label="Previous move" title="Previous move (left arrow)">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5v14L6 12z" /></svg>
+                </button>
+                <button id="replayPlay" class="btn play" type="button" aria-pressed="false">Play</button>
+                <button class="icon-btn" type="button" data-step="next" aria-label="Next move" title="Next move (right arrow)">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l11-7z" /></svg>
+                </button>
+                <button class="icon-btn" type="button" data-step="last" aria-label="Last position" title="Last position">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" /></svg>
+                </button>
               </div>
-              <div class="replay-bar replay-auto">
-                <button id="replayPlay" class="px-btn small" type="button" aria-pressed="false">PLAY</button>
-                <label class="replay-speed">SPEED
-                  <select id="replaySpeed" aria-label="Seconds per move">
-                    <option value="2000">slow</option>
-                    <option value="1000" selected>normal</option>
-                    <option value="400">fast</option>
+              <div class="transport-meta">
+                <span class="ply-count">Position <span id="replayLabel">0 / 0</span></span>
+                <label class="speed">Speed
+                  <select id="replaySpeed">
+                    <option value="2000">Slow</option>
+                    <option value="1000" selected>Normal</option>
+                    <option value="400">Fast</option>
                   </select>
                 </label>
               </div>
-              <div id="turnInfo" class="bench-turn"></div>
-              <ol id="plyList" class="moves-list bench-plies"></ol>
+            </div>
+            <div class="side-col">
+              <div id="turnInfo" class="turn" aria-live="polite"></div>
+              <ol id="plyList" class="plies" aria-label="Moves of the game"></ol>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="px-panel bench-panel" aria-labelledby="aboutTitle">
-        <h2 id="aboutTitle" class="menu-title">HOW IT WORKS</h2>
-        <div class="help bench-about">
-          <p><b>The game.</b> Blendchess is chess where each side sees only its own pieces. An umpire announces that a move was made, where a capture happened, and (to the player in check only) that there is a check and from which direction. A move that bumps into a hidden piece is refused.</p>
-          <p><b>Easy and hard rules.</b> On <i>easy</i> rules a refused move can be tried again, a set number of times a turn (the line under the leaderboard says how many in this run); when the last try is refused, the turn is lost. On <i>hard</i> rules a refused move costs the turn at once. A player in check cannot lose a turn: it tries again, and if it runs out of tries the umpire makes a move for it.</p>
-          <p><b>What a model gets.</b> Exactly what a person at the board gets: its own pieces, everything the umpire has said to its seat, and the moves its own pieces could make. It answers with one move.</p>
-          <p><b>The reference bots.</b> <i>Random</i> plays any possible move. <i>Hunter</i> takes back, probes with pawn captures and develops. <i>Tracker</i> keeps a set of enemy positions that fit everything the umpire has said and plays the move that does best across them.</p>
-          <p><b>The arena.</b> In an arena run every player meets every other player, once on each rule set and once with each colour, in rounds like a chess tournament. The matrix shows every head-to-head result, and players are ranked by the share of all points they took. The reference bots sit in the arena too, as fixed points to measure against.</p>
-          <p><b>Replays.</b> Every finished game can be watched again: pick it in the games list or in the matrix, step through it with the arrow keys, or press PLAY (or the space bar) to let it run. WHITE SEES and BLACK SEES show the board as that player had it, with everything else under fog. Under the board are the tries of each turn and the notes the model wrote for itself. While a run is being played, the games on the boards are listed above the matrix and can be watched as they go: the board follows each new move.</p>
-          <p><b>No tools, no peeking.</b> A model answers from the text of its turn alone. Models that are reached through an agent program run in a sandbox where the game files, the other players' conversations and the umpire are not visible, their tools are switched off, and every call is checked: an answer that touched a tool, or that took more than one round with the model's program, is thrown away and counted in the DISCARDED column.</p>
-          <p><b>Scoring.</b> A win is 1 point, a draw &#189;. A game that reaches the move limit is decided on material: the side ahead by three points or more gets &#190;. The <i>Foggy score</i> is the share of points taken from each reference bot, averaged, times 100; 50 against a bot means level with it.</p>
+      <section id="rules" class="card" aria-labelledby="rulesTitle">
+        <div class="card-head">
+          <h2 id="rulesTitle">Rules and method</h2>
         </div>
+        <div class="prose">
+          <div>
+            <h3>The game</h3>
+            <p>Blendchess is chess in which each side sees only its own pieces. An umpire, who sees the whole board, plays the moves. The umpire tells a player that the opponent has moved, where a capture happened, and that the player is in check and from which direction. Nothing else is revealed.</p>
+          </div>
+          <div>
+            <h3>Illegal moves</h3>
+            <p>A player may attempt any move its own pieces could make. If the move is illegal in the real position, for example because a hidden piece is in the way, the umpire refuses it. The player is told that the move was illegal and chooses another one. <span id="attemptsText">A player has a set number of attempts per turn; if all of them are illegal, the turn is lost.</span></p>
+          </div>
+          <div>
+            <h3>What a model gets</h3>
+            <p>Exactly what a person at the board gets: its own pieces, everything the umpire has said to its seat, and the moves its own pieces could make. It answers with one move. It has no tools, and an answer that reaches for one is thrown away.</p>
+          </div>
+          <div>
+            <h3>A fresh start every game</h3>
+            <p>Every move is asked in a new conversation that is not saved. Inside a game a model can hand a short note to its own next turn. When the game ends the notes are gone, so nothing a model worked out in one game can reach the next.</p>
+          </div>
+          <div>
+            <h3>Scoring</h3>
+            <p>A win by checkmate is 1 point and a draw is &#189;. A game that reaches the move limit is decided on material: the side that is ahead by three points or more gets &#190; and the other side &#188;. Players are ranked by the points they took.</p>
+          </div>
+          <div>
+            <h3>Watching</h3>
+            <p>Every game can be replayed move by move. &#8220;White sees&#8221; and &#8220;Black sees&#8221; show the board as that player had it. Next to the board are the attempts of each turn and the note the model left for itself. Games in play can be watched as they go.</p>
+          </div>
+        </div>
+        <details id="rulesDetails" class="rules-text hidden">
+          <summary>The exact rules every model is given at each turn</summary>
+          <pre id="rulesText"></pre>
+        </details>
       </section>
-    </div>
-    <div class="crt" aria-hidden="true"></div>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>Foggy Bench is part of <a href="../">Blendchess</a>. <span id="updatedLine"></span></p>
+      </div>
+    </footer>
 
     <script src="../chess-core.js"></script>
     <script src="../client/sprites.js"></script>

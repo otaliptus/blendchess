@@ -6,6 +6,8 @@
   const $ = (id) => document.getElementById(id);
   const REFERENCE = ['random', 'hunter', 'tracker'];
   const PIECE_NAMES = { P: 'pawn', N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
+  const PIECE_VALUES = { P: 1, N: 3, B: 3, R: 5, Q: 9, K: 0 };
+  const MAKERS = { 'claude-cli': 'Anthropic', anthropic: 'Anthropic', codex: 'OpenAI', agy: 'Google' };
 
   const page = {
     run: '',
@@ -35,6 +37,11 @@
     return node;
   }
 
+  // replaceChildren that leaves out what is not there (it would print "null" otherwise).
+  function fill(node, ...children) {
+    node.replaceChildren(...children.flat().filter((child) => child != null && child !== false));
+  }
+
   async function getJson(path) {
     const response = await fetch(path, { cache: 'no-store' });
     if (!response.ok) throw new Error(`${path}: ${response.status}`);
@@ -43,6 +50,21 @@
 
   const fixed = (value, digits = 1) => (value === null || value === undefined ? '-' : Number(value).toFixed(digits));
   const pointText = (value) => ({ 1: '1', 0: '0', 0.5: '½', 0.75: '¾', 0.25: '¼' }[value] ?? String(value));
+  // 2.75 -> "2¾": points are sums of quarters.
+  const quarters = (value) => {
+    const whole = Math.floor(value);
+    const fraction = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[Math.round((value - whole) * 100) / 100] || '';
+    if (!fraction && value !== whole) return String(Math.round(value * 100) / 100);
+    return `${whole || (fraction ? '' : '0')}${fraction}`;
+  };
+  const scoreText = (points) => `${pointText(points.w)}–${pointText(points.b)}`;
+  const count = (number, one, many) => `${number} ${number === 1 ? one : many}`;
+  const duration = (seconds) => {
+    if (seconds == null) return '';
+    if (seconds < 90) return `${Math.round(seconds)} s`;
+    const minutes = Math.round(seconds / 60);
+    return minutes < 90 ? `${minutes} min` : `${Math.floor(minutes / 60)} h ${minutes % 60} min`;
+  };
 
   function setUrl() {
     const url = new URL(window.location.href);
@@ -52,153 +74,240 @@
     window.history.replaceState(null, '', url);
   }
 
-  // --- Leaderboard -------------------------------------------------------------------------------
+  // --- What kind of run this is -----------------------------------------------------------------
 
   const isArena = () => Boolean(page.summary && (page.summary.arena || page.summary.schedule === 'arena'));
-  const scopeRows = () => (page.summary ? page.summary.leaderboard
-    .map((row) => ({ row, part: page.scope === 'all' ? row : row.byMode[page.scope] }))
-    .filter((item) => item.part) : []);
-  const rank = (rows) => rows.sort((a, b) => (isArena()
-    ? (b.part.percent ?? -1) - (a.part.percent ?? -1) || (b.row.rating - a.row.rating)
-    : (b.part.foggy ?? -1) - (a.part.foggy ?? -1)));
-
-  const COLUMNS = {
-    score: ['SCORE', 'Share of all points the player took in this run, times 100'],
-    foggy: ['FOGGY', 'Share of points taken from the three reference bots, averaged, times 100'],
-    random: ['VS RANDOM', 'Points share against the random bot'],
-    hunter: ['VS HUNTER', 'Points share against the hunter bot'],
-    tracker: ['VS TRACKER', 'Points share against the tracker bot'],
-    rating: ['RATING', 'Elo-style rating fitted to all games, random bot fixed at 500'],
-    games: ['GAMES', ''],
-    wdl: ['W / D / L', 'Wins, draws, losses; then games won and lost on material'],
-    refused: ['REFUSED / TURN', 'Tries the umpire refused, per turn'],
-    unusable: ['UNUSABLE / TURN', 'Answers that were not a possible move, per turn'],
-    umpire: ['UMPIRE / 100', 'Turns the umpire had to play for the player (out of tries while in check), per 100 turns'],
-    lost: ['LOST TURNS / 100', 'Turns lost, per 100 turns: a refused move on hard rules, or out of tries'],
-    seconds: ['SEC / TURN', 'Seconds the player took per turn, all its tries together'],
-    think: ['THINK / TURN', 'Reasoning tokens per turn, where the provider reports them'],
-    tools: ['DISCARDED', 'Answers thrown away by the audit: the model reached for a tool, or the answer took more than one round with its program'],
+  const finished = () => (page.summary ? page.summary.games.filter((game) => game.points) : []);
+  const progress = () => (page.summary && page.summary.progress) || null;
+  // A published copy of a run that was still going is marked as a snapshot: it is not live.
+  const isLive = () => {
+    const state = progress();
+    return Boolean(state && !page.summary.snapshot && Date.now() - page.summary.updatedAt < 15 * 60 * 1000
+      && ((state.running && state.running.length) || state.left));
   };
+  const playerSpec = (name) => (page.summary && (page.summary.players || []).find((player) => player.name === name)) || {};
 
-  function renderLeaderboard() {
-    const summary = page.summary;
-    const table = $('leaderboard');
-    const body = table.querySelector('tbody');
-    const rows = rank(scopeRows());
-    const keys = isArena()
-      ? ['score', 'foggy', 'rating', 'games', 'wdl', 'refused', 'unusable', 'lost', 'seconds', 'think', 'tools']
-      : ['foggy', 'random', 'hunter', 'tracker', 'rating', 'games', 'wdl', 'refused', 'unusable', 'lost', 'umpire'];
-    table.querySelector('thead tr').replaceChildren(
-      el('th', { text: '#' }),
-      el('th', { class: 'left', text: 'PLAYER' }),
-      ...keys.map((key) => el('th', { title: COLUMNS[key][1] || null, text: COLUMNS[key][0] })));
-    $('boardEmpty').classList.toggle('hidden', rows.length > 0);
-    body.replaceChildren(...rows.map(({ row, part }, index) => {
-      const versus = (name) => {
-        const cell = part.versus && part.versus[name];
-        if (name === row.name) return el('td', { text: '·' });
-        if (!cell) return el('td', { text: '-' });
-        return el('td', {}, fixed(cell.percent, 0), ' ', el('small', { text: `${cell.points}/${cell.games}` }));
-      };
-      const cells = {
-        score: () => el('td', { class: 'score', text: fixed(part.percent, 1) }),
-        foggy: () => el('td', { class: isArena() ? '' : 'score', text: fixed(part.foggy, 1) }),
-        random: () => versus('random'),
-        hunter: () => versus('hunter'),
-        tracker: () => versus('tracker'),
-        rating: () => el('td', { text: page.scope === 'all' ? String(row.rating) : '' }),
-        games: () => el('td', { text: String(part.games) }),
-        wdl: () => el('td', {}, `${part.wins} / ${part.draws} / ${part.losses} `, el('small', { text: `+${part.onMaterialWon} -${part.onMaterialLost}` })),
-        refused: () => el('td', { text: fixed(part.illegalPerTurn, 2) }),
-        unusable: () => el('td', { text: fixed(part.invalidPerTurn, 3) }),
-        umpire: () => el('td', { text: fixed(part.umpirePer100, 1) }),
-        lost: () => el('td', { text: fixed(part.forfeitsPer100, 1) }),
-        seconds: () => el('td', { text: row.kind === 'bot' ? '' : fixed(part.secondsPerTurn, 0) }),
-        think: () => el('td', { text: row.kind === 'bot' || !part.tokensThink ? '' : String(Math.round(part.tokensThink / Math.max(1, part.turns))) }),
-        tools: () => el('td', { class: part.violations ? 'bad' : '', text: row.kind === 'bot' ? '' : String(part.violations || 0) }),
-      };
-      return el('tr', { class: row.reference ? 'reference' : '' },
-        el('td', { text: String(index + 1) }),
-        el('td', { class: 'left' }, row.name,
-          row.reference ? el('span', { class: 'bench-tag', text: 'BOT' }) : null,
-          row.effort ? el('small', { text: ` ${row.effort}` }) : null),
-        ...keys.map((key) => cells[key]()));
-    }));
-    if (summary) {
-      const limits = summary.limits || {};
-      $('runMeta').textContent = `${summary.games.filter((game) => game.points).length} games · ${summary.modes.join(' and ')} rules · up to ${limits.maxPlies} plies a game · ${limits.maxIllegalPerTurn} refused tries a turn · updated ${new Date(summary.updatedAt).toLocaleString()}`;
+  function playerLabel(row) {
+    const spec = { ...playerSpec(row.name), ...row };
+    const parts = [];
+    if (spec.kind === 'bot' || spec.bot) parts.push('reference bot');
+    else {
+      if (MAKERS[spec.provider]) parts.push(MAKERS[spec.provider]);
+      if (spec.effort) parts.push(`${spec.effort} effort`);
     }
+    return parts.join(' · ');
   }
 
-  // --- Arena matrix ------------------------------------------------------------------------------
+  // --- The top of the page ----------------------------------------------------------------------
 
-  const halves = (value) => {
-    const whole = Math.floor(value);
-    const rest = value - whole;
-    const fraction = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[rest] || '';
-    if (!fraction) return String(Math.round(value * 100) / 100);
-    return `${whole || ''}${fraction}`;
-  };
+  function renderHero() {
+    const summary = page.summary;
+    if (!summary) {
+      $('runTitle').textContent = 'Foggy Bench';
+      $('runFacts').replaceChildren();
+      $('progressLine').textContent = '';
+      $('updatedLine').textContent = '';
+      return;
+    }
+    const models = (summary.players || []).filter((player) => !player.bot);
+    const bots = (summary.players || []).filter((player) => player.bot);
+    const limits = summary.limits || {};
+    const modes = summary.modes || [];
+    $('runTitle').textContent = summary.title || `Foggy Bench: ${summary.name}`;
+    document.title = `${summary.title || summary.name} · Foggy Bench`;
+
+    const everyPair = isArena() || summary.schedule === 'round-robin';
+    const meetings = summary.gamesPerPairing === 2 && modes.length === 1 ? 'twice, once with each colour'
+      : summary.gamesPerPairing === 1 ? 'once' : `${summary.gamesPerPairing} times`;
+    const who = [models.length ? count(models.length, 'model', 'models') : '', bots.length ? count(bots.length, 'reference bot', 'reference bots') : '']
+      .filter(Boolean).join(' and ') || 'The players';
+    const pairing = everyPair ? `Every pair meets ${meetings}.`
+      : models.length ? 'Every model plays the reference bots.' : 'The bots play each other.';
+    $('runLead').textContent = `${who} play Blendchess, chess where each side sees only its own pieces. ${pairing} An umpire plays the moves and tells a player when a move is illegal, so the player can choose another.`;
+
+    const facts = [];
+    const efforts = [...new Set(models.map((player) => player.effort).filter(Boolean))];
+    if (modes.length) facts.push(['Rules', modes.join(' and ')]);
+    if (efforts.length === 1) facts.push(['Effort', efforts[0]]);
+    if (limits.maxIllegalPerTurn) facts.push(['Attempts per turn', String(limits.maxIllegalPerTurn)]);
+    if (limits.maxPlies) facts.push(['Longest game', `${Math.floor(limits.maxPlies / 2)} moves each`]);
+    if (limits.answerSeconds) facts.push(['Clock', `${Math.round(limits.answerSeconds / 60)} min per answer`]);
+    $('runFacts').replaceChildren(...facts.map(([label, value]) => el('li', {}, `${label}: `, el('b', { text: value }))));
+
+    const state = progress();
+    const played = finished().length;
+    const scheduled = state ? state.scheduled : played;
+    const bar = $('progressBar');
+    bar.setAttribute('aria-valuemax', String(scheduled));
+    bar.setAttribute('aria-valuenow', String(played));
+    bar.firstElementChild.style.width = scheduled ? `${Math.round((100 * played) / scheduled)}%` : '0%';
+    bar.classList.toggle('hidden', !scheduled);
+    const line = $('progressLine');
+    if (isLive()) {
+      line.replaceChildren(el('span', { class: 'badge live', text: 'Live' }), ` ${played} of ${scheduled} games played · ${count(state.running.length, 'game', 'games')} on the boards now`);
+    } else if (state && played < scheduled) {
+      line.replaceChildren(el('span', { class: 'badge done', text: summary.snapshot ? 'Snapshot' : 'Paused' }), ` ${played} of ${scheduled} games played. The run was not finished at this time.`);
+    } else {
+      line.replaceChildren(el('span', { class: 'badge done', text: 'Finished' }), ` ${count(played, 'game', 'games')} played`);
+    }
+    $('updatedLine').textContent = `Results updated ${new Date(summary.updatedAt).toLocaleString()}.`;
+
+    const both = modes.includes('easy') && modes.includes('hard');
+    $('scopeTabs').classList.toggle('hidden', !both);
+    if (!both) page.scope = 'all';
+    const rules = summary.rules || '';
+    $('rulesDetails').classList.toggle('hidden', !rules);
+    $('rulesText').textContent = rules;
+    $('attemptsText').textContent = limits.maxIllegalPerTurn
+      ? `A player has ${limits.maxIllegalPerTurn} attempts per turn; if all of them are illegal, the turn is lost.`
+      : 'A player has a set number of attempts per turn; if all of them are illegal, the turn is lost.';
+  }
+
+  // --- Standings and statistics -----------------------------------------------------------------
+
+  // The rows of the table for the chosen rule set, best first, followed by the players that have
+  // not finished a game yet.
+  function rankedRows() {
+    const summary = page.summary;
+    if (!summary) return [];
+    const rows = summary.leaderboard
+      .map((row) => ({ row, part: page.scope === 'all' ? row : row.byMode[page.scope] }))
+      .filter((item) => item.part);
+    rows.sort((a, b) => (isArena()
+      ? (b.part.percent ?? -1) - (a.part.percent ?? -1) || (b.part.points - a.part.points) || (b.row.rating - a.row.rating)
+      : (b.part.foggy ?? -1) - (a.part.foggy ?? -1)));
+    for (const player of summary.players || []) {
+      if (rows.some(({ row }) => row.name === player.name)) continue;
+      rows.push({ row: { ...player, kind: player.bot ? 'bot' : 'model', reference: REFERENCE.includes(player.name), idle: true }, part: null });
+    }
+    return rows;
+  }
+
+  function playerCell(row) {
+    const label = playerLabel(row);
+    return el('td', { class: 'left' }, el('span', { class: 'player' },
+      el('span', { class: 'player-name', text: row.name }),
+      label ? el('span', { class: 'player-sub', text: label }) : null));
+  }
+
+  function renderStandings() {
+    const table = $('leaderboard');
+    const rows = rankedRows();
+    const arena = isArena();
+    const heads = [
+      ['#', 'rank', ''],
+      ['Player', 'left', ''],
+      ...(arena ? [] : [['Foggy', '', 'Share of points taken from the three reference bots, averaged, times 100']]),
+      ['P', '', 'Games played'],
+      ['W', '', 'Games won: by checkmate, or on material at the move limit'],
+      ['D', '', 'Games drawn'],
+      ['L', '', 'Games lost: by checkmate, or on material at the move limit'],
+      ['Pts', '', 'Points: 1 for a win by checkmate, ¾ for a win on material, ½ for a draw, ¼ for a loss on material'],
+      ['Share', 'col-share', 'Points taken, as a share of the points that were to be had'],
+    ];
+    table.querySelector('thead tr').replaceChildren(...heads.map(([text, cls, title]) => el('th', { class: cls || null, title: title || null, scope: 'col', text })));
+    $('boardEmpty').classList.toggle('hidden', rows.length > 0);
+    let position = 0;
+    table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }) => {
+      if (!part) {
+        return el('tr', { class: 'idle' }, el('td', { class: 'rank', text: '–' }), playerCell(row),
+          ...(arena ? [] : [el('td', { text: '–' })]),
+          el('td', { text: '0' }), el('td', { text: '0' }), el('td', { text: '0' }), el('td', { text: '0' }),
+          el('td', { class: 'pts', text: '0' }), el('td', { class: 'col-share', text: '–' }));
+      }
+      position += 1;
+      const won = part.wins + part.onMaterialWon;
+      const lost = part.losses + part.onMaterialLost;
+      return el('tr', { class: position === 1 && part.games ? 'first' : null },
+        el('td', { class: 'rank', text: String(position) }),
+        playerCell(row),
+        ...(arena ? [] : [el('td', { text: fixed(part.foggy, 1) })]),
+        el('td', { text: String(part.games) }),
+        el('td', { title: part.onMaterialWon ? `${part.wins} by checkmate, ${part.onMaterialWon} on material` : null }, String(won), part.onMaterialWon ? el('small', { text: ` (${part.onMaterialWon} mat.)` }) : null),
+        el('td', { text: String(part.draws) }),
+        el('td', { title: part.onMaterialLost ? `${part.losses} by checkmate, ${part.onMaterialLost} on material` : null }, String(lost), part.onMaterialLost ? el('small', { text: ` (${part.onMaterialLost} mat.)` }) : null),
+        el('td', { class: 'pts', text: quarters(part.points) }),
+        el('td', { class: 'col-share' }, el('span', { class: 'share' },
+          el('span', { class: 'share-bar', 'aria-hidden': 'true' }, el('span', { style: `width:${Math.round(part.percent || 0)}%` })),
+          `${fixed(part.percent, 0)}%`)));
+    }));
+    const anyMaterial = rows.some(({ part }) => part && (part.onMaterialWon || part.onMaterialLost));
+    $('standingsNote').textContent = rows.length
+      ? `Points: 1 for a win by checkmate, ½ for a draw.${anyMaterial ? ' “mat.” marks games decided on material at the move limit: ¾ for the side ahead, ¼ for the other.' : ' A game that reaches the move limit is decided on material: ¾ for the side ahead, ¼ for the other.'}`
+      : '';
+  }
+
+  function renderStats() {
+    const table = $('statsTable');
+    const rows = rankedRows().filter(({ part }) => part);
+    $('stats').classList.toggle('hidden', rows.length === 0);
+    const heads = [
+      ['Player', 'left', ''],
+      ['Illegal moves per turn', '', 'Moves the umpire refused, per turn'],
+      ['Turns lost', '', 'Turns that ended without a move: every attempt was illegal, or no usable answer came'],
+      ['Unusable answers', '', 'Answers that were not a possible move: no move in them, late, or discarded'],
+      ['Seconds per turn', '', 'Time a turn took, all its attempts together'],
+      ['Thinking tokens per turn', '', 'Reasoning tokens per turn, where the model\'s program reports them'],
+      ['Moves per game', '', 'Average length of the player\'s games, in moves by each side'],
+      ['Mates given', '', 'Games the player won by checkmate'],
+      ['Answers discarded', '', 'Answers thrown away because the model reached for a tool'],
+    ];
+    table.querySelector('thead tr').replaceChildren(...heads.map(([text, cls, title]) => el('th', { class: cls || null, title: title || null, scope: 'col', text })));
+    table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }) => {
+      const bot = row.kind === 'bot';
+      const turns = Math.max(1, part.turns || 0);
+      const lost = Math.round(((part.forfeitsPer100 || 0) * (part.turns || 0)) / 100);
+      const unusable = Math.round((part.invalidPerTurn || 0) * (part.turns || 0));
+      const cells = [
+        fixed(part.illegalPerTurn, 2),
+        el('span', {}, String(lost), el('small', { text: ` of ${part.turns || 0}` })),
+        bot ? '–' : String(unusable),
+        bot ? '–' : fixed(part.secondsPerTurn, 0),
+        bot || !part.tokensThink ? '–' : Math.round(part.tokensThink / turns).toLocaleString('en'),
+        fixed((part.avgPlies || 0) / 2, 0),
+        String(part.mates || 0),
+        bot ? '–' : String(part.violations || 0),
+      ];
+      return el('tr', {}, playerCell(row),
+        ...cells.map((value, index) => el('td', { 'data-label': heads[index + 1][0], class: index === 7 && part.violations ? 'bad' : null }, value)));
+    }));
+  }
+
+  // --- Head to head -----------------------------------------------------------------------------
 
   function renderMatrix() {
-    const panel = $('matrixPanel');
+    const panel = $('matrix');
     const summary = page.summary;
     const show = Boolean(summary) && (isArena() || summary.schedule === 'round-robin');
     panel.classList.toggle('hidden', !show);
     if (!show) return;
-    const rows = rank(scopeRows());
-    // Players that have not finished a game yet still get their row and column.
-    for (const player of summary.players || []) {
-      if (!rows.some(({ row }) => row.name === player.name)) {
-        rows.push({ row: { name: player.name, reference: REFERENCE.includes(player.name), waiting: true }, part: { versus: {}, points: 0, games: 0 } });
-      }
-    }
-    const table = $('matrix');
+    const rows = rankedRows();
+    // With a handful of players the columns carry names; with many, the numbers of the rows.
+    const named = rows.length <= 6;
+    const table = $('matrixTable');
     table.querySelector('thead tr').replaceChildren(
-      el('th', { text: '#' }),
-      el('th', { class: 'left', text: 'PLAYER' }),
-      ...rows.map(({ row }, index) => el('th', { title: row.name, text: String(index + 1) })),
-      el('th', { title: 'Points taken out of games played', text: 'POINTS' }));
-    table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }, index) => el('tr', { class: `${row.reference ? 'reference' : ''}${row.waiting ? ' waiting' : ''}` },
-      el('td', { text: String(index + 1) }),
-      el('td', { class: 'left' }, row.name, row.reference ? el('span', { class: 'bench-tag', text: 'BOT' }) : null),
+      el('th', { class: 'rank', scope: 'col', text: '#' }),
+      el('th', { class: 'left', scope: 'col', text: 'Player' }),
+      ...rows.map(({ row }, index) => el('th', { class: 'col', scope: 'col', title: row.name, text: named ? row.name : String(index + 1) })),
+      el('th', { scope: 'col', title: 'Points taken out of games played', text: 'Points' }));
+    table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }, index) => el('tr', {},
+      el('td', { class: 'rank', text: String(index + 1) }),
+      el('td', { class: 'left' }, el('span', { class: 'player-name', text: row.name }), row.reference ? el('span', { class: 'tag', text: 'BOT' }) : null),
       ...rows.map(({ row: other }) => {
-        if (other.name === row.name) return el('td', { class: 'cell self', text: '■' });
-        const cell = part.versus && part.versus[other.name];
-        if (!cell) return el('td', { class: 'cell none', text: '' });
+        if (other.name === row.name) return el('td', { class: 'cell self' });
+        const cell = part && part.versus && part.versus[other.name];
+        if (!cell) return el('td', { class: 'cell none', text: '·' });
         const tone = cell.percent > 50 ? 'win' : cell.percent < 50 ? 'loss' : 'even';
         return el('td', { class: `cell ${tone}` }, el('button', {
           type: 'button',
-          title: `${row.name} against ${other.name}: ${cell.points} of ${cell.games}`,
+          title: `${row.name} against ${other.name}: ${quarters(cell.points)} of ${cell.games}. Show these games.`,
           onclick: () => showPairing(row.name, other.name),
-        }, halves(cell.points), el('small', { text: `/${cell.games}` })));
+        }, quarters(cell.points), el('small', { text: ` / ${cell.games}` })));
       }),
-      part.games ? el('td', {}, halves(part.points), el('small', { text: `/${part.games}` })) : el('td', { text: '' }))));
+      el('td', {}, part && part.games ? [quarters(part.points), el('small', { text: ` / ${part.games}` })] : '–'))));
 
-    const progress = summary.progress;
-    // A published copy of a run that is still going is marked as a snapshot: it is not live.
-    const live = progress && !summary.snapshot && Date.now() - summary.updatedAt < 15 * 60 * 1000 && (progress.running.length || progress.left);
-    if (live) {
-      $('progressLine').textContent = `LIVE · ${progress.played} of ${progress.scheduled} games played · ${progress.running.length} on the boards now`;
-      $('liveList').replaceChildren(...progress.running.map((game) => {
-        const text = [`${game.white} v ${game.black} `, el('small', { text: `${game.mode} · ply ${game.plies}${game.waiting ? ' · waiting' : ''}` })];
-        // A game that the run saves after every turn can be watched as it is played.
-        if (!game.live) return el('li', { title: game.waiting || null }, ...text);
-        return el('li', { class: 'watch' }, el('button', {
-          type: 'button',
-          title: game.waiting || 'Watch this game',
-          'aria-current': page.game && page.game.id === game.id ? 'true' : null,
-          onclick: () => openGame(game.id, { show: true }),
-        }, ...text));
-      }));
-    } else {
-      const unfinished = progress && progress.played < progress.scheduled;
-      $('progressLine').textContent = !progress ? ''
-        : unfinished ? `Snapshot of ${new Date(summary.updatedAt).toLocaleString()}: ${progress.played} of ${progress.scheduled} scheduled games played. The run was not finished at that time.`
-          : `${progress.played} of ${progress.scheduled} scheduled games played`;
-      $('liveList').replaceChildren();
-    }
-    const parked = progress ? Object.entries(progress.parked || {}) : [];
+    const state = progress();
+    const parked = state ? Object.entries(state.parked || {}) : [];
     $('parkedLine').textContent = parked.length
       ? `Not being given new games: ${parked.map(([name, held]) => `${name} (${held.why})`).join('; ')}.`
       : '';
@@ -207,45 +316,15 @@
   function showPairing(one, two) {
     page.player = one;
     page.versus = two;
-    renderPlayerFilter();
+    renderFilters();
     renderGames();
     // One finished game between the two: open it at once. More than one: show the list to pick from.
-    const between = (page.summary ? page.summary.games : []).filter((game) => game.points
-      && ((game.white === one && game.black === two) || (game.white === two && game.black === one)));
+    const between = finished().filter((game) => (game.white === one && game.black === two) || (game.white === two && game.black === one));
     if (between.length === 1) openGame(between[0].id, { show: true });
-    else $('gamesTitle').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    else $('games').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  // --- Games list --------------------------------------------------------------------------------
-
-  function renderGames() {
-    const summary = page.summary;
-    const list = $('gameList');
-    if (!summary) {
-      list.replaceChildren();
-      return;
-    }
-    const games = summary.games.filter((game) => game.points
-      && (page.scope === 'all' || game.mode === page.scope)
-      && (!page.player || game.white === page.player || game.black === page.player)
-      && (!page.versus || game.white === page.versus || game.black === page.versus));
-    // Games with a model in them first: those are the ones people come to watch.
-    const weight = (game) => (REFERENCE.includes(game.white) ? 1 : 0) + (REFERENCE.includes(game.black) ? 1 : 0);
-    games.sort((a, b) => weight(a) - weight(b) || a.id.localeCompare(b.id));
-    if (!games.length) {
-      list.replaceChildren(el('li', { class: 'empty-note', text: 'No games.' }));
-      return;
-    }
-    list.replaceChildren(...games.map((game) => el('li', {}, el('button', {
-      class: 'bench-game',
-      type: 'button',
-      'aria-current': page.game && page.game.id === game.id ? 'true' : null,
-      onclick: () => openGame(game.id),
-    },
-    el('span', { class: 'result', text: `${pointText(game.points.w)}-${pointText(game.points.b)}` }),
-    `${game.white} vs ${game.black}`,
-    el('small', { text: `${game.mode} · ${reasonText(game)} · ${game.plies} plies` })))));
-  }
+  // --- Games list -------------------------------------------------------------------------------
 
   const REASONS = {
     checkmate: 'checkmate',
@@ -256,7 +335,7 @@
     fivefold: 'repetition',
     fiftyMove: '50-move rule',
     seventyFiveMove: '75-move rule',
-    insufficientMaterial: 'bare kings',
+    insufficientMaterial: 'not enough pieces to mate',
     kingCaptured: 'king captured',
   };
 
@@ -265,9 +344,79 @@
     return game.adjudicated ? `${reason}, decided on material` : reason;
   }
 
-  function renderPlayerFilter() {
+  function gameButton(game, kind) {
+    const names = (winner) => el('span', { class: 'names' },
+      el('span', { class: 'dot white', 'aria-hidden': 'true' }), el('span', { class: winner === 'w' ? 'won' : null, text: game.white }),
+      el('span', { class: 'vs', text: 'vs' }),
+      el('span', { class: 'dot black', 'aria-hidden': 'true' }), el('span', { class: winner === 'b' ? 'won' : null, text: game.black }));
+    const current = page.game && page.game.id === game.id ? 'true' : null;
+    if (kind === 'upcoming') {
+      return el('div', { class: 'game upcoming' }, el('span', { class: 'score muted', text: 'to play' }), names(null),
+        el('span', { class: 'meta', text: `${game.mode} rules` }));
+    }
+    if (kind === 'live') {
+      const watchable = Boolean(game.live);
+      return el(watchable ? 'button' : 'div', {
+        class: `game${watchable ? '' : ' upcoming'}`,
+        type: watchable ? 'button' : null,
+        'aria-current': current,
+        title: game.waiting || (watchable ? 'Watch this game' : null),
+        onclick: watchable ? () => openGame(game.id, { show: true }) : null,
+      }, el('span', { class: 'score' }, el('span', { class: 'badge live', text: 'Live' })), names(null),
+      el('span', { class: 'meta', text: `ply ${game.plies}${game.waiting ? ' · waiting for a limit to lift' : ''}` }));
+    }
+    const ahead = game.points.w > game.points.b ? 'w' : game.points.b > game.points.w ? 'b' : null;
+    const meta = [reasonText(game), `${Math.ceil(game.plies / 2)} moves`, duration(game.seconds)].filter(Boolean).join(' · ');
+    return el('button', { class: 'game', type: 'button', 'aria-current': current, onclick: () => openGame(game.id, { show: true }) },
+      el('span', { class: 'score', text: scoreText(game.points) }), names(ahead), el('span', { class: 'meta', text: meta }));
+  }
+
+  function renderGames() {
+    const list = $('gameList');
+    const summary = page.summary;
+    if (!summary) {
+      list.replaceChildren();
+      return;
+    }
+    const wanted = (game) => (page.scope === 'all' || game.mode === page.scope)
+      && (!page.player || game.white === page.player || game.black === page.player)
+      && (!page.versus || game.white === page.versus || game.black === page.versus);
+    const state = progress();
+    const live = isLive();
+    const entries = [
+      ...(live ? state.running : []).filter(wanted).map((game) => ({ game, kind: 'live' })),
+      ...finished().filter(wanted).map((game) => ({ game, kind: 'done' })),
+      ...(state && !summary.snapshot ? state.upcoming || [] : []).filter(wanted).map((game) => ({ game, kind: 'upcoming' })),
+    ];
+    if (!entries.length) {
+      list.replaceChildren(el('p', { class: 'empty', text: 'No games.' }));
+      return;
+    }
+    const rounds = entries.some(({ game }) => game.round);
+    if (rounds) {
+      entries.sort((a, b) => (a.game.round || 999) - (b.game.round || 999) || a.game.id.localeCompare(b.game.id));
+      const nodes = [];
+      let round = null;
+      for (const entry of entries) {
+        if (entry.game.round !== round) {
+          round = entry.game.round;
+          nodes.push(el('p', { class: 'round-title', text: round ? `Round ${round}` : 'Other games' }));
+        }
+        nodes.push(gameButton(entry.game, entry.kind));
+      }
+      list.replaceChildren(...nodes);
+      return;
+    }
+    // Without rounds: games on the boards first, then games between models, then the rest.
+    const order = { live: 0, done: 1, upcoming: 2 };
+    const weight = (game) => (REFERENCE.includes(game.white) ? 1 : 0) + (REFERENCE.includes(game.black) ? 1 : 0);
+    entries.sort((a, b) => order[a.kind] - order[b.kind] || weight(a.game) - weight(b.game) || a.game.id.localeCompare(b.game.id));
+    list.replaceChildren(...entries.map(({ game, kind }) => gameButton(game, kind)));
+  }
+
+  function renderFilters() {
+    const names = page.summary ? (page.summary.players || page.summary.leaderboard).map((row) => row.name) : [];
     const select = $('playerFilter');
-    const names = page.summary ? page.summary.leaderboard.map((row) => row.name) : [];
     select.replaceChildren(el('option', { value: '', text: 'All players' }), ...names.map((name) => el('option', { value: name, text: name })));
     select.value = names.includes(page.player) ? page.player : '';
     page.player = select.value;
@@ -277,7 +426,7 @@
     page.versus = versus.value;
   }
 
-  // --- Replay ------------------------------------------------------------------------------------
+  // --- Replay -----------------------------------------------------------------------------------
 
   const squares = [];
 
@@ -285,11 +434,9 @@
     const board = $('board');
     for (let i = 0; i < 64; i += 1) {
       const square = el('div', { class: `sq ${(Math.floor(i / 8) + (i % 8)) % 2 ? 'dark' : 'light'}` });
-      square.style.setProperty('--fog-delay', `${-Math.random() * 9}s`);
       squares.push(square);
       board.append(square);
     }
-    document.documentElement.style.setProperty('--fog-url', `url("${sprites.fogTexture('#ffffff')}")`);
   }
 
   function buildPositions(moves) {
@@ -320,10 +467,12 @@
 
   function renderBoard() {
     const position = page.positions[page.index] || { board: core.createInitialBoard(), last: null, capture: null };
+    const material = { w: 0, b: 0 };
     for (let i = 0; i < 64; i += 1) {
       const r = Math.floor(i / 8);
       const c = i % 8;
       const piece = position.board[r][c];
+      if (piece) material[piece.color] += PIECE_VALUES[piece.type];
       const visible = piece && (page.fog === 'all' || piece.color === page.fog);
       const square = squares[i];
       square.className = `sq ${(r + c) % 2 ? 'dark' : 'light'}`;
@@ -339,85 +488,117 @@
       if (c === 0) children.push(el('span', { class: 'coord rank', text: String(8 - r) }));
       square.replaceChildren(...children);
     }
+    const lead = material.w - material.b;
+    $('matWhite').textContent = page.game ? `material ${material.w}${lead > 0 ? ` (+${lead})` : ''}` : '';
+    $('matBlack').textContent = page.game ? `material ${material.b}${lead < 0 ? ` (+${-lead})` : ''}` : '';
   }
 
-  function tryLine(attempt) {
-    const move = attempt.move || '(nothing)';
-    if (attempt.outcome === 'played') return el('p', { text: `${move} played${attempt.san ? ` (${attempt.san})` : ''}` });
-    if (attempt.outcome === 'illegal') return el('p', { class: 'refused', text: `${move} refused` });
-    if (attempt.outcome === 'forfeit') return el('p', { class: 'refused', text: attempt.by === 'umpire' ? 'out of tries: turn lost' : `${move} refused: turn lost` });
-    if (attempt.outcome === 'invalid' && attempt.late) return el('p', { class: 'refused', text: 'no answer inside the time limit' });
-    if (attempt.outcome === 'invalid' && attempt.violation) return el('p', { class: 'refused', text: `answer thrown away: ${attempt.violation}` });
-    if (attempt.outcome === 'invalid') return el('p', { class: 'refused', text: `"${move}" is not a possible move` });
-    if (attempt.outcome === 'umpire') return el('p', { text: `the umpire played ${move} for them` });
-    if (attempt.outcome === 'resign') return el('p', { text: 'resigned' });
-    return el('p', { text: `${move} ${attempt.outcome}` });
+  function tryItem(attempt) {
+    const move = attempt.move ? el('span', { class: 'mv', text: attempt.move }) : null;
+    if (attempt.outcome === 'played') return el('li', { class: 'played' }, el('span', {}, move, ` played${attempt.san ? ` (${attempt.san})` : ''}`));
+    if (attempt.outcome === 'illegal') return el('li', { class: 'illegal' }, el('span', {}, move, ' illegal: told so, chooses again'));
+    if (attempt.outcome === 'forfeit') {
+      return el('li', { class: 'lost' }, el('span', {}, attempt.by === 'umpire' ? 'out of attempts: the turn is lost' : [move, ' illegal: the turn is lost']));
+    }
+    if (attempt.outcome === 'invalid' && attempt.late) return el('li', { class: 'unusable' }, 'no answer inside the time limit');
+    if (attempt.outcome === 'invalid' && attempt.violation) return el('li', { class: 'unusable' }, `answer thrown away: ${attempt.violation}`);
+    if (attempt.outcome === 'invalid' && attempt.declined) return el('li', { class: 'unusable' }, 'the model\'s service declined the request');
+    if (attempt.outcome === 'invalid') return el('li', { class: 'unusable' }, el('span', {}, attempt.move ? ['“', move, '” is not a possible move'] : 'no move in the answer'));
+    if (attempt.outcome === 'umpire') return el('li', { class: 'played' }, el('span', {}, 'out of attempts while in check: the umpire played ', move));
+    if (attempt.outcome === 'resign') return el('li', { class: 'lost' }, 'resigned');
+    return el('li', {}, `${attempt.move} ${attempt.outcome}`);
   }
 
   function renderTurn() {
     const game = page.game;
     const box = $('turnInfo');
     if (!game) {
-      box.replaceChildren();
+      box.replaceChildren(el('p', { class: 'note', text: 'The attempts of each turn and the note the model left for itself show up here.' }));
       return;
     }
+    const atEnd = page.index === page.positions.length - 1;
+    const outcome = !game.live && atEnd && game.outcome && game.outcome.points
+      ? el('p', { class: 'outcome', text: `Game over: ${scoreText(game.outcome.points)}, ${reasonText({ reason: game.outcome.reason, adjudicated: game.outcome.adjudicated })}.` })
+      : null;
     if (page.index === 0) {
-      box.replaceChildren(el('p', { class: 'who', text: 'START' }), el('p', { text: `${game.white.name} has White, ${game.black.name} has Black. ${game.mode === 'hard' ? 'Hard rules: a refused move costs the turn.' : 'Easy rules: a refused move can be tried again.'}` }));
+      fill(box, el('p', { class: 'who', text: 'Start position' }),
+        el('p', { text: `${game.white.name} has White, ${game.black.name} has Black. ${game.mode === 'hard' ? 'Hard rules: an illegal move costs the turn.' : 'After an illegal move the player is told and chooses again.'}` }),
+        outcome);
       return;
     }
     const turn = game.turns[page.index - 1];
     if (!turn) {
-      box.replaceChildren();
+      fill(box, outcome);
       return;
     }
     const seat = turn.color === 'w' ? game.white : game.black;
-    const notes = [...turn.tries].reverse().find((attempt) => attempt.notes);
-    const lines = [
-      el('p', { class: 'who', text: `${Math.ceil(turn.ply / 2)}. ${seat.name} (${turn.color === 'w' ? 'White' : 'Black'})` }),
-      ...turn.tries.map(tryLine),
-    ];
-    if (notes) lines.push(el('p', { class: 'notes', text: `Notes: ${notes.notes}` }));
-    box.replaceChildren(...lines);
+    const noted = [...turn.tries].reverse().find((attempt) => attempt.notes);
+    fill(box,
+      el('p', { class: 'who' }, `Move ${Math.ceil(turn.ply / 2)} · ${seat.name} (${turn.color === 'w' ? 'White' : 'Black'})`,
+        turn.ms && seat.kind !== 'bot' ? el('span', { class: 'took-time', text: ` · ${duration(turn.ms / 1000)}` }) : null),
+      el('ol', { class: 'tries' }, ...turn.tries.map(tryItem)),
+      noted ? el('p', { class: 'notes' }, el('b', { text: 'Note to itself' }), noted.notes) : null,
+      outcome);
   }
 
   function renderPlies() {
     const game = page.game;
     const list = $('plyList');
     if (!game) {
-      list.replaceChildren(el('li', { class: 'empty-note', text: 'No game open.' }));
+      list.replaceChildren(el('li', {}, el('span', { class: 'empty', text: 'No game open.' })));
+      return;
+    }
+    if (!game.moves.length) {
+      list.replaceChildren(el('li', {}, el('span', { class: 'empty', text: 'No move has been played yet.' })));
       return;
     }
     const rows = [];
     game.moves.forEach((ply, index) => {
-      if (index % 2 === 0) rows.push(el('li', {}, el('span', { class: 'move-num', text: `${index / 2 + 1}.` })));
+      if (index % 2 === 0) rows.push(el('li', {}, el('span', { class: 'num', text: `${index / 2 + 1}.` })));
       rows[rows.length - 1].append(el('button', {
-        class: `ply ply-button${ply.forfeit ? ' forfeit' : ''}${page.index === index + 1 ? ' current' : ''}`,
+        class: `${ply.forfeit ? 'lost' : ''}${page.index === index + 1 ? ' current' : ''}`.trim() || null,
         type: 'button',
-        text: ply.forfeit ? '--' : ply.san,
+        title: ply.forfeit ? 'Turn lost' : null,
+        text: ply.forfeit ? '–' : ply.san,
         onclick: () => step(index + 1),
       }));
     });
     list.replaceChildren(...rows);
     const current = list.querySelector('.current');
-    if (current) current.scrollIntoView({ block: 'nearest' });
+    if (current) {
+      // Keep the current move in sight without moving the page itself.
+      const top = current.offsetTop - list.offsetTop;
+      if (top < list.scrollTop || top + current.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = Math.max(0, top - list.clientHeight / 2);
+    }
   }
 
-  function renderReplay() {
+  function renderViewer() {
     const game = page.game;
-    if (game && game.live) {
-      const mover = game.toMove === 'w' ? game.white.name : game.toMove === 'b' ? game.black.name : '';
+    const last = Math.max(0, page.positions.length - 1);
+    $('seatWhite').textContent = game ? game.white.name : 'White';
+    $('seatBlack').textContent = game ? game.black.name : 'Black';
+    const toMove = game && game.live && page.index === last ? game.toMove : '';
+    $('seatWhite').parentElement.classList.toggle('to-move', toMove === 'w');
+    $('seatBlack').parentElement.classList.toggle('to-move', toMove === 'b');
+    if (!game) {
+      $('viewerTitle').textContent = 'Replay';
+      $('viewerMeta').textContent = 'Pick a game from the list.';
+    } else if (game.live) {
       const minutes = Math.floor((Date.now() - (game.updatedAt || Date.now())) / 60000);
-      const thinking = mover ? ` · ${mover} to move${minutes >= 1 ? `, thinking for ${minutes} min` : ''}` : '';
-      $('replayHeader').replaceChildren(el('span', { class: 'live-badge', text: 'LIVE' }),
-        ` ${game.white.name} (White) vs ${game.black.name} (Black) · ${game.mode} rules · ply ${game.moves.length}${thinking}`);
-    } else if (!game) {
-      $('replayHeader').textContent = 'Pick a game on the left.';
+      const mover = game.toMove === 'w' ? game.white.name : game.toMove === 'b' ? game.black.name : '';
+      $('viewerTitle').replaceChildren(`${game.white.name} vs ${game.black.name} `, el('span', { class: 'badge live', text: 'Live' }));
+      $('viewerMeta').textContent = `${game.mode} rules · ply ${game.moves.length}${mover ? ` · ${mover} to move${minutes >= 1 ? `, thinking for ${minutes} min` : ''}` : ''}`;
     } else {
       const outcome = game.outcome;
-      const score = `${pointText(outcome.points.w)}-${pointText(outcome.points.b)}`;
-      $('replayHeader').textContent = `${game.white.name} (White) vs ${game.black.name} (Black) · ${game.mode} rules · ${score}, ${reasonText({ reason: outcome.reason, adjudicated: outcome.adjudicated })}`;
+      $('viewerTitle').textContent = `${game.white.name} vs ${game.black.name}`;
+      $('viewerMeta').textContent = `${scoreText(outcome.points)} · ${reasonText({ reason: outcome.reason, adjudicated: outcome.adjudicated })} · ${Math.ceil(outcome.plies / 2)} moves · ${game.mode} rules`;
     }
-    $('replayLabel').textContent = `${page.index} / ${Math.max(0, page.positions.length - 1)}`;
+    $('replayLabel').textContent = `${page.index} / ${last}`;
+    for (const button of document.querySelectorAll('[data-step]')) {
+      const back = button.dataset.step === 'first' || button.dataset.step === 'prev';
+      button.disabled = !game || (back ? page.index <= 0 : page.index >= last);
+    }
+    $('replayPlay').disabled = !game || last < 1;
     renderBoard();
     renderTurn();
     renderPlies();
@@ -429,16 +610,16 @@
     const last = page.positions.length - 1;
     const target = { first: 0, prev: page.index - 1, next: page.index + 1, last }[where];
     page.index = Math.max(0, Math.min(last, typeof where === 'number' ? where : target));
-    renderReplay();
+    renderViewer();
   }
 
-  // --- Autoplay: the open game runs by itself, one move per tick -------------------------------
+  // --- Autoplay: the open game runs by itself, one move per tick --------------------------------
 
   let autoplayTimer = null;
 
   function showAutoplay() {
     const button = $('replayPlay');
-    button.textContent = autoplayTimer ? 'PAUSE' : 'PLAY';
+    button.textContent = autoplayTimer ? 'Pause' : 'Play';
     button.setAttribute('aria-pressed', autoplayTimer ? 'true' : 'false');
   }
 
@@ -451,10 +632,10 @@
   function startAutoplay() {
     if (!page.game || page.positions.length < 2) return;
     stopAutoplay();
-    // From the final position, PLAY starts the game over.
+    // From the final position, Play starts the game over.
     if (page.index >= page.positions.length - 1) {
       page.index = 0;
-      renderReplay();
+      renderViewer();
     }
     autoplayTimer = setInterval(() => {
       if (page.index >= page.positions.length - 1) {
@@ -514,9 +695,9 @@
     }
     if (!next.live) {
       stopWatching();
-      renderGames();
+      refresh();
     }
-    renderReplay();
+    renderViewer();
   }
 
   async function openGame(id, { show = false } = {}) {
@@ -524,7 +705,7 @@
     stopWatching();
     const game = await loadGame(id);
     if (!game) {
-      $('replayHeader').textContent = 'That game file could not be loaded.';
+      $('viewerMeta').textContent = 'That game file could not be loaded.';
       return;
     }
     page.game = game;
@@ -534,12 +715,20 @@
     if (game.live) liveTimer = setInterval(followLive, 4000);
     setUrl();
     renderGames();
-    renderMatrix();
-    renderReplay();
-    if (show) $('replayTitle').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    renderViewer();
+    if (show) $('viewer').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  // --- Runs --------------------------------------------------------------------------------------
+  // --- Runs -------------------------------------------------------------------------------------
+
+  function renderAll() {
+    renderHero();
+    renderFilters();
+    renderStandings();
+    renderStats();
+    renderMatrix();
+    renderGames();
+  }
 
   async function openRun(name, gameId = '') {
     page.run = name;
@@ -553,13 +742,23 @@
     } catch {
       page.summary = null;
     }
-    renderPlayerFilter();
-    renderLeaderboard();
-    renderMatrix();
-    renderGames();
-    renderReplay();
-    if (gameId) await openGame(gameId);
-    else setUrl();
+    renderAll();
+    renderViewer();
+    if (gameId) {
+      await openGame(gameId);
+      return;
+    }
+    setUrl();
+    // Nothing was asked for: put a game on the board, so the page shows what the benchmark is.
+    // A game in play if there is one, else the newest finished game.
+    const state = progress();
+    const onBoards = isLive() ? state.running.filter((game) => game.live) : [];
+    const done = finished();
+    const first = onBoards[0] || done[done.length - 1];
+    if (first) {
+      await openGame(first.id);
+      setUrl();
+    }
   }
 
   // While a run is being played its summary keeps changing: fetch it again now and then, without
@@ -574,19 +773,29 @@
     }
     if (!fresh || (page.summary && fresh.updatedAt === page.summary.updatedAt)) return;
     page.summary = fresh;
-    renderPlayerFilter();
-    renderLeaderboard();
-    renderMatrix();
-    renderGames();
+    renderAll();
+  }
+
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    try {
+      localStorage.setItem('foggy-theme', theme);
+    } catch {
+      // private browsing: the choice lasts for this visit only
+    }
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#f6f4fc' : '#0e0a1c');
   }
 
   async function boot() {
     initBoard();
-    renderBoard();
+    renderViewer();
+    $('themeToggle').addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'));
     document.querySelectorAll('[data-scope]').forEach((button) => button.addEventListener('click', () => {
       page.scope = button.dataset.scope;
       document.querySelectorAll('[data-scope]').forEach((other) => other.classList.toggle('active', other === button));
-      renderLeaderboard();
+      renderStandings();
+      renderStats();
       renderMatrix();
       renderGames();
     }));
@@ -597,10 +806,10 @@
     }));
     document.querySelectorAll('[data-step]').forEach((button) => button.addEventListener('click', () => step(button.dataset.step)));
     document.addEventListener('keydown', (event) => {
-      if (event.target.tagName === 'SELECT') return;
+      if (event.target.tagName === 'SELECT' || event.target.tagName === 'INPUT' || !page.game) return;
       if (event.key === 'ArrowLeft') step('prev');
       else if (event.key === 'ArrowRight') step('next');
-      else if (event.key === ' ' && page.game && event.target.tagName !== 'BUTTON') {
+      else if (event.key === ' ' && event.target.tagName !== 'BUTTON' && event.target.tagName !== 'SUMMARY' && event.target.tagName !== 'A') {
         event.preventDefault();
         toggleAutoplay();
       }
@@ -618,7 +827,7 @@
       renderGames();
     });
     $('runSelect').addEventListener('change', (event) => openRun(event.target.value));
-    setInterval(refresh, 30000);
+    setInterval(refresh, 15000);
 
     let runs = [];
     try {
@@ -626,10 +835,11 @@
     } catch {
       runs = [];
     }
-    $('runSelect').replaceChildren(...runs.map((run) => el('option', { value: run.name, text: `${run.name} (${run.games} games)` })));
+    $('runSelect').replaceChildren(...runs.map((run) => el('option', { value: run.name, text: run.title || run.name })));
+    $('runSelect').parentElement.classList.toggle('hidden', runs.length < 2);
     if (!runs.length) {
+      renderAll();
       $('boardEmpty').classList.remove('hidden');
-      renderPlies();
       return;
     }
     const params = new URLSearchParams(window.location.search);

@@ -1,11 +1,12 @@
 {
  "name": "arena",
- "updatedAt": 1796775640946,
+ "updatedAt": 1796823005093,
  "progress": {
   "scheduled": 240,
-  "played": 30,
-  "left": 187,
+  "played": 68,
+  "left": 159,
   "running": [],
+  "upcoming": [],
   "parked": {}
  },
  "modes": [
@@ -117,51 +118,152 @@
  "arena": true,
  "leaderboard": [
   {
-   "name": "gpt-6.2-sol",
-   "games": 3,
-   "points": 3,
+   "name": "gemini-4-neon",
+   "games": 1,
+   "points": 1,
    "percent": 100,
-   "foggy": 100,
-   "wins": 3,
+   "foggy": null,
+   "wins": 1,
    "draws": 0,
    "losses": 0,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 3,
+   "mates": 1,
    "mated": 0,
-   "avgPlies": 58,
-   "illegalPerTurn": 0.13793103448275862,
+   "avgPlies": 90,
+   "illegalPerTurn": 0.7555555555555555,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
-   "forfeitsPer100": 2.2988505747126435,
-   "capturesPerGame": 9.666666666666666,
-   "secondsPerTurn": 78.27681609195402,
-   "tokensIn": 650284,
-   "tokensOut": 324119,
-   "tokensThink": 313473,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 14,
+   "secondsPerTurn": 206.95877777777778,
+   "tokensIn": 951355,
+   "tokensOut": 1179796,
+   "tokensThink": 1156023,
    "costUsd": 0,
-   "calls": 97,
-   "turns": 87,
+   "calls": 79,
+   "turns": 45,
    "violations": 0,
    "late": 0,
    "versus": {
-    "tracker": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "hunter": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "random": {
+    "gpt-6.2-astra": {
      "games": 1,
      "points": 1,
      "percent": 100
     }
    },
-   "rating": 943,
+   "rating": 990,
+   "kind": "model",
+   "reference": false,
+   "model": "gemini-4-neon-high",
+   "provider": "agy",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "gemini-4-neon",
+     "games": 1,
+     "points": 1,
+     "percent": 100,
+     "foggy": null,
+     "wins": 1,
+     "draws": 0,
+     "losses": 0,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 1,
+     "mated": 0,
+     "avgPlies": 90,
+     "illegalPerTurn": 0.7555555555555555,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 14,
+     "secondsPerTurn": 206.95877777777778,
+     "tokensIn": 951355,
+     "tokensOut": 1179796,
+     "tokensThink": 1156023,
+     "costUsd": 0,
+     "calls": 79,
+     "turns": 45,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "gpt-6.2-sol",
+   "games": 13,
+   "points": 11.75,
+   "percent": 90.38461538461539,
+   "foggy": 95.83333333333334,
+   "wins": 10,
+   "draws": 0,
+   "losses": 0,
+   "onMaterialWon": 2,
+   "onMaterialLost": 1,
+   "mates": 10,
+   "mated": 0,
+   "avgPlies": 66.53846153846153,
+   "illegalPerTurn": 0.19080459770114944,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 2.0689655172413794,
+   "capturesPerGame": 9.846153846153847,
+   "secondsPerTurn": 77.4996367816092,
+   "tokensIn": 3443522,
+   "tokensOut": 1597401,
+   "tokensThink": 1544942,
+   "costUsd": 0,
+   "calls": 509,
+   "turns": 435,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "hunter": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "inkling-2-mini": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "opus-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "random": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "tracker": {
+     "games": 2,
+     "points": 1.75,
+     "percent": 87.5
+    }
+   },
+   "rating": 1098,
    "kind": "model",
    "reference": false,
    "model": "gpt-6.2-sol",
@@ -170,33 +272,63 @@
    "byMode": {
     "easy": {
      "name": "gpt-6.2-sol",
-     "games": 1,
-     "points": 1,
-     "percent": 100,
+     "games": 7,
+     "points": 6.75,
+     "percent": 96.42857142857143,
      "foggy": 100,
-     "wins": 1,
+     "wins": 6,
      "draws": 0,
      "losses": 0,
-     "onMaterialWon": 0,
+     "onMaterialWon": 1,
      "onMaterialLost": 0,
-     "mates": 1,
+     "mates": 6,
      "mated": 0,
-     "avgPlies": 54,
-     "illegalPerTurn": 0.37037037037037035,
+     "avgPlies": 60.857142857142854,
+     "illegalPerTurn": 0.3395348837209302,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10,
-     "secondsPerTurn": 82.1192962962963,
-     "tokensIn": 247084,
-     "tokensOut": 104181,
-     "tokensThink": 100315,
+     "capturesPerGame": 9.857142857142858,
+     "secondsPerTurn": 84.54336744186047,
+     "tokensIn": 1953859,
+     "tokensOut": 857411,
+     "tokensThink": 828475,
      "costUsd": 0,
-     "calls": 37,
-     "turns": 27,
+     "calls": 288,
+     "turns": 215,
      "violations": 0,
      "late": 0,
      "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
+      "hunter": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "inkling-2-mini": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "opus-5.5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "random": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
       "tracker": {
        "games": 1,
        "points": 1,
@@ -206,34 +338,54 @@
     },
     "hard": {
      "name": "gpt-6.2-sol",
-     "games": 2,
-     "points": 2,
-     "percent": 100,
-     "foggy": 100,
-     "wins": 2,
+     "games": 6,
+     "points": 5,
+     "percent": 83.33333333333333,
+     "foggy": 91.66666666666667,
+     "wins": 4,
      "draws": 0,
      "losses": 0,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 2,
+     "onMaterialWon": 1,
+     "onMaterialLost": 1,
+     "mates": 4,
      "mated": 0,
-     "avgPlies": 60,
-     "illegalPerTurn": 0.03333333333333333,
+     "avgPlies": 73.16666666666667,
+     "illegalPerTurn": 0.045454545454545456,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
-     "forfeitsPer100": 3.3333333333333335,
-     "capturesPerGame": 9.5,
-     "secondsPerTurn": 76.54769999999999,
-     "tokensIn": 403200,
-     "tokensOut": 219938,
-     "tokensThink": 213158,
+     "forfeitsPer100": 4.090909090909091,
+     "capturesPerGame": 9.833333333333334,
+     "secondsPerTurn": 70.61599090909091,
+     "tokensIn": 1489663,
+     "tokensOut": 739990,
+     "tokensThink": 716467,
      "costUsd": 0,
-     "calls": 60,
-     "turns": 60,
+     "calls": 221,
+     "turns": 220,
      "violations": 0,
      "late": 0,
      "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "tracker": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
       "hunter": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "opus-5.5": {
        "games": 1,
        "points": 1,
        "percent": 100
@@ -249,37 +401,67 @@
   },
   {
    "name": "gpt-6.2-astra",
-   "games": 7,
-   "points": 6,
-   "percent": 85.71428571428571,
+   "games": 18,
+   "points": 12.75,
+   "percent": 70.83333333333333,
    "foggy": 83.33333333333334,
-   "wins": 3,
-   "draws": 0,
-   "losses": 0,
-   "onMaterialWon": 4,
-   "onMaterialLost": 0,
-   "mates": 3,
-   "mated": 0,
-   "avgPlies": 70.28571428571429,
-   "illegalPerTurn": 0.5951417004048583,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 9.7165991902834,
-   "capturesPerGame": 8.857142857142858,
-   "secondsPerTurn": 38.056242914979755,
-   "tokensIn": 2589615,
-   "tokensOut": 215592,
-   "tokensThink": 189468,
+   "wins": 7,
+   "draws": 2,
+   "losses": 2,
+   "onMaterialWon": 6,
+   "onMaterialLost": 1,
+   "mates": 7,
+   "mated": 2,
+   "avgPlies": 77.05555555555556,
+   "illegalPerTurn": 0.5223021582733813,
+   "invalidPerTurn": 0.0014388489208633094,
+   "umpirePer100": 0.5755395683453237,
+   "forfeitsPer100": 6.618705035971223,
+   "capturesPerGame": 10.5,
+   "secondsPerTurn": 39.06441007194245,
+   "tokensIn": 6992402,
+   "tokensOut": 548838,
+   "tokensThink": 478092,
    "costUsd": 0,
-   "calls": 370,
-   "turns": 247,
+   "calls": 1009,
+   "turns": 695,
    "violations": 0,
    "late": 0,
    "versus": {
+    "fable-5.2": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "gemini-4-hydrogen": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "gemini-4-neon": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
     "hunter": {
      "games": 2,
      "points": 1.75,
      "percent": 87.5
+    },
+    "opus-5.5": {
+     "games": 2,
+     "points": 1.25,
+     "percent": 62.5
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
     },
     "random": {
      "games": 2,
@@ -295,9 +477,14 @@
      "games": 1,
      "points": 1,
      "percent": 100
+    },
+    "kimi-k3.1-pro": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
     }
    },
-   "rating": 909,
+   "rating": 967,
    "kind": "model",
    "reference": false,
    "model": "gpt-6.2-astra",
@@ -306,37 +493,67 @@
    "byMode": {
     "easy": {
      "name": "gpt-6.2-astra",
-     "games": 3,
-     "points": 2.25,
-     "percent": 75,
+     "games": 9,
+     "points": 6,
+     "percent": 66.66666666666667,
      "foggy": 75,
-     "wins": 0,
-     "draws": 0,
-     "losses": 0,
+     "wins": 3,
+     "draws": 1,
+     "losses": 1,
      "onMaterialWon": 3,
-     "onMaterialLost": 0,
-     "mates": 0,
-     "mated": 0,
-     "avgPlies": 100,
-     "illegalPerTurn": 0.8933333333333333,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 7.333333333333333,
-     "capturesPerGame": 14,
-     "secondsPerTurn": 38.460980000000006,
-     "tokensIn": 1934427,
-     "tokensOut": 126398,
-     "tokensThink": 107772,
+     "onMaterialLost": 1,
+     "mates": 3,
+     "mated": 1,
+     "avgPlies": 85.11111111111111,
+     "illegalPerTurn": 0.8485639686684073,
+     "invalidPerTurn": 0.0026109660574412533,
+     "umpirePer100": 1.0443864229765014,
+     "forfeitsPer100": 3.91644908616188,
+     "capturesPerGame": 12.333333333333334,
+     "secondsPerTurn": 43.70528981723238,
+     "tokensIn": 4827153,
+     "tokensOut": 324710,
+     "tokensThink": 277136,
      "costUsd": 0,
-     "calls": 273,
-     "turns": 150,
+     "calls": 690,
+     "turns": 383,
      "violations": 0,
      "late": 0,
      "versus": {
+      "fable-5.2": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "gemini-4-hydrogen": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "gemini-4-neon": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
       "hunter": {
        "games": 1,
        "points": 0.75,
        "percent": 75
+      },
+      "opus-5.5": {
+       "games": 1,
+       "points": 0.5,
+       "percent": 50
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
       },
       "random": {
        "games": 1,
@@ -352,30 +569,30 @@
     },
     "hard": {
      "name": "gpt-6.2-astra",
-     "games": 4,
-     "points": 3.75,
-     "percent": 93.75,
+     "games": 9,
+     "points": 6.75,
+     "percent": 75,
      "foggy": 91.66666666666667,
-     "wins": 3,
-     "draws": 0,
-     "losses": 0,
-     "onMaterialWon": 1,
+     "wins": 4,
+     "draws": 1,
+     "losses": 1,
+     "onMaterialWon": 3,
      "onMaterialLost": 0,
-     "mates": 3,
-     "mated": 0,
-     "avgPlies": 48,
-     "illegalPerTurn": 0.13402061855670103,
+     "mates": 4,
+     "mated": 1,
+     "avgPlies": 69,
+     "illegalPerTurn": 0.12179487179487179,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
-     "forfeitsPer100": 13.402061855670103,
-     "capturesPerGame": 5,
-     "secondsPerTurn": 37.430360824742266,
-     "tokensIn": 655188,
-     "tokensOut": 89194,
-     "tokensThink": 81696,
+     "forfeitsPer100": 9.935897435897436,
+     "capturesPerGame": 8.666666666666666,
+     "secondsPerTurn": 33.367432692307695,
+     "tokensIn": 2165249,
+     "tokensOut": 224128,
+     "tokensThink": 200956,
      "costUsd": 0,
-     "calls": 97,
-     "turns": 97,
+     "calls": 319,
+     "turns": 312,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -383,6 +600,16 @@
        "games": 1,
        "points": 1,
        "percent": 100
+      },
+      "fable-5.2": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 0.5,
+       "percent": 50
       },
       "random": {
        "games": 1,
@@ -394,7 +621,203 @@
        "points": 0.75,
        "percent": 75
       },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
       "hunter": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "kimi-k3.1-pro": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "opus-5.5": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "fable-5.2",
+   "games": 10,
+   "points": 7,
+   "percent": 70,
+   "foggy": 87.5,
+   "wins": 5,
+   "draws": 1,
+   "losses": 2,
+   "onMaterialWon": 2,
+   "onMaterialLost": 0,
+   "mates": 5,
+   "mated": 2,
+   "avgPlies": 66.2,
+   "illegalPerTurn": 0.3504531722054381,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 2.719033232628399,
+   "capturesPerGame": 7.9,
+   "secondsPerTurn": 28.089758308157098,
+   "tokensIn": 1254427,
+   "tokensOut": 810088,
+   "tokensThink": 692092,
+   "costUsd": 52.237548800000006,
+   "calls": 438,
+   "turns": 331,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "tracker": {
+     "games": 2,
+     "points": 1.75,
+     "percent": 87.5
+    },
+    "haiku-5.5": {
+     "games": 1,
+     "points": 0.75,
+     "percent": 75
+    },
+    "hunter": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "kimi-k3.1-pro": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "random": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    }
+   },
+   "rating": 900,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-fable-5-2",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "fable-5.2",
+     "games": 6,
+     "points": 3.5,
+     "percent": 58.333333333333336,
+     "foggy": 91.66666666666667,
+     "wins": 2,
+     "draws": 0,
+     "losses": 2,
+     "onMaterialWon": 2,
+     "onMaterialLost": 0,
+     "mates": 2,
+     "mated": 2,
+     "avgPlies": 65.83333333333333,
+     "illegalPerTurn": 0.5380710659898477,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 8.666666666666666,
+     "secondsPerTurn": 28.73180203045685,
+     "tokensIn": 884811,
+     "tokensOut": 491415,
+     "tokensThink": 411937,
+     "costUsd": 33.6563212,
+     "calls": 303,
+     "turns": 197,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "tracker": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
+      "hunter": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "kimi-k3.1-pro": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "random": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      }
+     }
+    },
+    "hard": {
+     "name": "fable-5.2",
+     "games": 4,
+     "points": 3.5,
+     "percent": 87.5,
+     "foggy": 83.33333333333333,
+     "wins": 3,
+     "draws": 1,
+     "losses": 0,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 3,
+     "mated": 0,
+     "avgPlies": 66.75,
+     "illegalPerTurn": 0.07462686567164178,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 6.7164179104477615,
+     "capturesPerGame": 6.75,
+     "secondsPerTurn": 27.145858208955225,
+     "tokensIn": 369616,
+     "tokensOut": 318673,
+     "tokensThink": 280155,
+     "costUsd": 18.581227600000002,
+     "calls": 135,
+     "turns": 134,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "hunter": {
+       "games": 1,
+       "points": 0.5,
+       "percent": 50
+      },
+      "random": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "tracker": {
        "games": 1,
        "points": 1,
        "percent": 100
@@ -405,47 +828,62 @@
   },
   {
    "name": "opus-5.5",
-   "games": 8,
-   "points": 6.25,
-   "percent": 78.125,
+   "games": 14,
+   "points": 8,
+   "percent": 57.142857142857146,
    "foggy": 75,
    "wins": 4,
-   "draws": 1,
-   "losses": 0,
-   "onMaterialWon": 2,
-   "onMaterialLost": 1,
+   "draws": 2,
+   "losses": 2,
+   "onMaterialWon": 3,
+   "onMaterialLost": 3,
    "mates": 4,
-   "mated": 0,
-   "avgPlies": 78.25,
-   "illegalPerTurn": 0.267515923566879,
-   "invalidPerTurn": 0.0031847133757961785,
+   "mated": 2,
+   "avgPlies": 80.71428571428571,
+   "illegalPerTurn": 0.21946902654867256,
+   "invalidPerTurn": 0.005309734513274336,
    "umpirePer100": 0,
-   "forfeitsPer100": 6.369426751592357,
-   "capturesPerGame": 9.375,
-   "secondsPerTurn": 14.89262738853503,
-   "tokensIn": 1110994,
-   "tokensOut": 402462,
-   "tokensThink": 308383,
-   "costUsd": 16.8367844,
-   "calls": 379,
-   "turns": 314,
+   "forfeitsPer100": 5.84070796460177,
+   "capturesPerGame": 9.214285714285714,
+   "secondsPerTurn": 13.850863716814159,
+   "tokensIn": 1913321,
+   "tokensOut": 671573,
+   "tokensThink": 507936,
+   "costUsd": 28.5784016,
+   "calls": 659,
+   "turns": 565,
    "violations": 1,
    "late": 0,
    "versus": {
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 0.75,
+     "percent": 37.5
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
     "hunter": {
      "games": 2,
      "points": 1.75,
      "percent": 87.5
     },
-    "glm-5.3": {
+    "inkling-2-mini": {
      "games": 1,
      "points": 1,
      "percent": 100
     },
-    "haiku-5.5": {
+    "kimi-k3.1-pro": {
      "games": 1,
      "points": 0.75,
      "percent": 75
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
     },
     "random": {
      "games": 2,
@@ -458,7 +896,7 @@
      "percent": 37.5
     }
    },
-   "rating": 854,
+   "rating": 848,
    "kind": "model",
    "reference": false,
    "model": "claude-opus-5-5",
@@ -467,42 +905,57 @@
    "byMode": {
     "easy": {
      "name": "opus-5.5",
-     "games": 5,
-     "points": 4.25,
-     "percent": 85,
+     "games": 8,
+     "points": 5.5,
+     "percent": 68.75,
      "foggy": 83.33333333333333,
      "wins": 3,
-     "draws": 1,
-     "losses": 0,
-     "onMaterialWon": 1,
+     "draws": 2,
+     "losses": 1,
+     "onMaterialWon": 2,
      "onMaterialLost": 0,
      "mates": 3,
-     "mated": 0,
-     "avgPlies": 71.4,
-     "illegalPerTurn": 0.3687150837988827,
-     "invalidPerTurn": 0,
+     "mated": 1,
+     "avgPlies": 74.875,
+     "illegalPerTurn": 0.3010033444816054,
+     "invalidPerTurn": 0.006688963210702341,
      "umpirePer100": 0,
-     "forfeitsPer100": 1.1173184357541899,
-     "capturesPerGame": 9.6,
-     "secondsPerTurn": 14.816709497206704,
-     "tokensIn": 712897,
-     "tokensOut": 225902,
-     "tokensThink": 168970,
-     "costUsd": 10.189569599999999,
-     "calls": 243,
-     "turns": 179,
+     "forfeitsPer100": 0.6688963210702341,
+     "capturesPerGame": 9.875,
+     "secondsPerTurn": 14.539270903010035,
+     "tokensIn": 1144943,
+     "tokensOut": 371227,
+     "tokensThink": 278417,
+     "costUsd": 16.5091654,
+     "calls": 389,
+     "turns": 299,
      "violations": 0,
      "late": 0,
      "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0.5,
+       "percent": 50
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
       "hunter": {
        "games": 1,
        "points": 1,
        "percent": 100
       },
-      "glm-5.3": {
+      "inkling-2-mini": {
        "games": 1,
        "points": 1,
        "percent": 100
+      },
+      "kimi-k3.1-pro": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
       },
       "haiku-5.5": {
        "games": 1,
@@ -523,33 +976,48 @@
     },
     "hard": {
      "name": "opus-5.5",
-     "games": 3,
-     "points": 2,
-     "percent": 66.66666666666667,
+     "games": 6,
+     "points": 2.5,
+     "percent": 41.666666666666664,
      "foggy": 66.66666666666667,
      "wins": 1,
      "draws": 0,
-     "losses": 0,
+     "losses": 1,
      "onMaterialWon": 1,
-     "onMaterialLost": 1,
+     "onMaterialLost": 3,
      "mates": 1,
-     "mated": 0,
-     "avgPlies": 89.66666666666667,
-     "illegalPerTurn": 0.13333333333333333,
-     "invalidPerTurn": 0.007407407407407408,
+     "mated": 1,
+     "avgPlies": 88.5,
+     "illegalPerTurn": 0.12781954887218044,
+     "invalidPerTurn": 0.0037593984962406013,
      "umpirePer100": 0,
-     "forfeitsPer100": 13.333333333333334,
-     "capturesPerGame": 9,
-     "secondsPerTurn": 14.993288888888888,
-     "tokensIn": 398097,
-     "tokensOut": 176560,
-     "tokensThink": 139413,
-     "costUsd": 6.6472148,
-     "calls": 136,
-     "turns": 135,
+     "forfeitsPer100": 11.654135338345863,
+     "capturesPerGame": 8.333333333333334,
+     "secondsPerTurn": 13.077052631578947,
+     "tokensIn": 768378,
+     "tokensOut": 300346,
+     "tokensThink": 229519,
+     "costUsd": 12.0692362,
+     "calls": 270,
+     "turns": 266,
      "violations": 1,
      "late": 0,
      "versus": {
+      "haiku-5.5": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
       "hunter": {
        "games": 1,
        "points": 0.75,
@@ -571,40 +1039,50 @@
   },
   {
    "name": "gemini-4-hydrogen",
-   "games": 1,
-   "points": 0.75,
-   "percent": 75,
-   "foggy": null,
+   "games": 3,
+   "points": 1.5,
+   "percent": 50,
+   "foggy": 75,
    "wins": 0,
    "draws": 0,
-   "losses": 0,
-   "onMaterialWon": 1,
+   "losses": 1,
+   "onMaterialWon": 2,
    "onMaterialLost": 0,
    "mates": 0,
-   "mated": 0,
-   "avgPlies": 100,
-   "illegalPerTurn": 0.88,
+   "mated": 1,
+   "avgPlies": 96,
+   "illegalPerTurn": 0.5416666666666666,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 12,
-   "secondsPerTurn": 150.95857999999998,
-   "tokensIn": 1187717,
-   "tokensOut": 1639359,
-   "tokensThink": 1620498,
+   "capturesPerGame": 10,
+   "secondsPerTurn": 126.22724305555556,
+   "tokensIn": 2803701,
+   "tokensOut": 3839897,
+   "tokensThink": 3793490,
    "costUsd": 0,
-   "calls": 94,
-   "turns": 50,
+   "calls": 222,
+   "turns": 144,
    "violations": 0,
    "late": 0,
    "versus": {
+    "gpt-6.2-astra": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
     "haiku-5.5": {
+     "games": 1,
+     "points": 0.75,
+     "percent": 75
+    },
+    "tracker": {
      "games": 1,
      "points": 0.75,
      "percent": 75
     }
    },
-   "rating": 764,
+   "rating": 827,
    "kind": "model",
    "reference": false,
    "model": "gemini-4-hydrogen-high",
@@ -613,10 +1091,51 @@
    "byMode": {
     "easy": {
      "name": "gemini-4-hydrogen",
+     "games": 2,
+     "points": 0.75,
+     "percent": 37.5,
+     "foggy": null,
+     "wins": 0,
+     "draws": 0,
+     "losses": 1,
+     "onMaterialWon": 1,
+     "onMaterialLost": 0,
+     "mates": 0,
+     "mated": 1,
+     "avgPlies": 94,
+     "illegalPerTurn": 0.8191489361702128,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 12,
+     "secondsPerTurn": 143.88813829787233,
+     "tokensIn": 2169809,
+     "tokensOut": 2861016,
+     "tokensThink": 2826428,
+     "costUsd": 0,
+     "calls": 171,
+     "turns": 94,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      }
+     }
+    },
+    "hard": {
+     "name": "gemini-4-hydrogen",
      "games": 1,
      "points": 0.75,
      "percent": 75,
-     "foggy": null,
+     "foggy": 75,
      "wins": 0,
      "draws": 0,
      "losses": 0,
@@ -625,60 +1144,64 @@
      "mates": 0,
      "mated": 0,
      "avgPlies": 100,
-     "illegalPerTurn": 0.88,
+     "illegalPerTurn": 0.02,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 12,
-     "secondsPerTurn": 150.95857999999998,
-     "tokensIn": 1187717,
-     "tokensOut": 1639359,
-     "tokensThink": 1620498,
+     "capturesPerGame": 6,
+     "secondsPerTurn": 93.02476,
+     "tokensIn": 633892,
+     "tokensOut": 978881,
+     "tokensThink": 967062,
      "costUsd": 0,
-     "calls": 94,
+     "calls": 51,
      "turns": 50,
      "violations": 0,
      "late": 0,
      "versus": {
-      "haiku-5.5": {
+      "tracker": {
        "games": 1,
        "points": 0.75,
        "percent": 75
       }
      }
-    },
-    "hard": null
+    }
    }
   },
   {
    "name": "tracker",
-   "games": 10,
-   "points": 5.75,
-   "percent": 57.5,
+   "games": 16,
+   "points": 7.5,
+   "percent": 46.875,
    "foggy": 81.25,
-   "wins": 1,
+   "wins": 2,
    "draws": 1,
-   "losses": 1,
+   "losses": 3,
    "onMaterialWon": 5,
-   "onMaterialLost": 2,
-   "mates": 1,
-   "mated": 1,
-   "avgPlies": 90.9,
-   "illegalPerTurn": 0.367032967032967,
+   "onMaterialLost": 5,
+   "mates": 2,
+   "mated": 3,
+   "avgPlies": 89.375,
+   "illegalPerTurn": 0.36312849162011174,
    "invalidPerTurn": 0,
-   "umpirePer100": 1.7582417582417582,
-   "forfeitsPer100": 6.373626373626373,
-   "capturesPerGame": 11,
-   "secondsPerTurn": 0.007430769230769231,
+   "umpirePer100": 1.2569832402234637,
+   "forfeitsPer100": 6.145251396648044,
+   "capturesPerGame": 10.0625,
+   "secondsPerTurn": 0.006835195530726258,
    "tokensIn": 0,
    "tokensOut": 0,
    "tokensThink": 0,
    "costUsd": 0,
    "calls": 0,
-   "turns": 455,
+   "turns": 716,
    "violations": 0,
    "late": 0,
    "versus": {
+    "fable-5.2": {
+     "games": 2,
+     "points": 0.25,
+     "percent": 12.5
+    },
     "hunter": {
      "games": 2,
      "points": 1.5,
@@ -690,6 +1213,16 @@
      "percent": 25
     },
     "gpt-6.2-sol": {
+     "games": 2,
+     "points": 0.25,
+     "percent": 12.5
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 1.75,
+     "percent": 87.5
+    },
+    "kimi-k3.1-pro": {
      "games": 1,
      "points": 0,
      "percent": 0
@@ -704,13 +1237,13 @@
      "points": 1.75,
      "percent": 87.5
     },
-    "haiku-5.5": {
+    "gemini-4-hydrogen": {
      "games": 1,
-     "points": 0.75,
-     "percent": 75
+     "points": 0.25,
+     "percent": 25
     }
    },
-   "rating": 799,
+   "rating": 801,
    "kind": "bot",
    "reference": true,
    "model": "",
@@ -719,33 +1252,38 @@
    "byMode": {
     "easy": {
      "name": "tracker",
-     "games": 5,
-     "points": 2.5,
-     "percent": 50,
+     "games": 8,
+     "points": 3.75,
+     "percent": 46.875,
      "foggy": 87.5,
-     "wins": 1,
+     "wins": 2,
      "draws": 1,
-     "losses": 1,
+     "losses": 2,
      "onMaterialWon": 1,
-     "onMaterialLost": 1,
-     "mates": 1,
-     "mated": 1,
-     "avgPlies": 81.8,
-     "illegalPerTurn": 0.6097560975609756,
+     "onMaterialLost": 2,
+     "mates": 2,
+     "mated": 2,
+     "avgPlies": 82.75,
+     "illegalPerTurn": 0.5903614457831325,
      "invalidPerTurn": 0,
-     "umpirePer100": 2.4390243902439024,
-     "forfeitsPer100": 0.975609756097561,
-     "capturesPerGame": 10.4,
-     "secondsPerTurn": 0.007131707317073171,
+     "umpirePer100": 1.8072289156626504,
+     "forfeitsPer100": 0.6024096385542169,
+     "capturesPerGame": 10.25,
+     "secondsPerTurn": 0.007057228915662651,
      "tokensIn": 0,
      "tokensOut": 0,
      "tokensThink": 0,
      "costUsd": 0,
      "calls": 0,
-     "turns": 205,
+     "turns": 332,
      "violations": 0,
      "late": 0,
      "versus": {
+      "fable-5.2": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
       "hunter": {
        "games": 1,
        "points": 0.75,
@@ -757,6 +1295,16 @@
        "percent": 25
       },
       "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "kimi-k3.1-pro": {
        "games": 1,
        "points": 0,
        "percent": 0
@@ -775,34 +1323,39 @@
     },
     "hard": {
      "name": "tracker",
-     "games": 5,
-     "points": 3.25,
-     "percent": 65,
+     "games": 8,
+     "points": 3.75,
+     "percent": 46.875,
      "foggy": 75,
      "wins": 0,
      "draws": 0,
-     "losses": 0,
+     "losses": 1,
      "onMaterialWon": 4,
-     "onMaterialLost": 1,
+     "onMaterialLost": 3,
      "mates": 0,
-     "mated": 0,
-     "avgPlies": 100,
-     "illegalPerTurn": 0.168,
+     "mated": 1,
+     "avgPlies": 96,
+     "illegalPerTurn": 0.16666666666666666,
      "invalidPerTurn": 0,
-     "umpirePer100": 1.2,
-     "forfeitsPer100": 10.8,
-     "capturesPerGame": 11.6,
-     "secondsPerTurn": 0.0076760000000000005,
+     "umpirePer100": 0.78125,
+     "forfeitsPer100": 10.9375,
+     "capturesPerGame": 9.875,
+     "secondsPerTurn": 0.006643229166666667,
      "tokensIn": 0,
      "tokensOut": 0,
      "tokensThink": 0,
      "costUsd": 0,
      "calls": 0,
-     "turns": 250,
+     "turns": 384,
      "violations": 0,
      "late": 0,
      "versus": {
       "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
+      "gpt-6.2-sol": {
        "games": 1,
        "points": 0.25,
        "percent": 25
@@ -822,6 +1375,16 @@
        "points": 0.75,
        "percent": 75
       },
+      "fable-5.2": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "gemini-4-hydrogen": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
       "hunter": {
        "games": 1,
        "points": 0.75,
@@ -832,152 +1395,81 @@
    }
   },
   {
-   "name": "kimi-k3.1-pro",
-   "games": 2,
-   "points": 1,
-   "percent": 50,
-   "foggy": 0,
-   "wins": 1,
-   "draws": 0,
-   "losses": 1,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 1,
-   "mated": 1,
-   "avgPlies": 53,
-   "illegalPerTurn": 0.05660377358490566,
+   "name": "haiku-5.5",
+   "games": 15,
+   "points": 5.75,
+   "percent": 38.333333333333336,
+   "foggy": 45.83333333333333,
+   "wins": 3,
+   "draws": 1,
+   "losses": 4,
+   "onMaterialWon": 1,
+   "onMaterialLost": 6,
+   "mates": 3,
+   "mated": 4,
+   "avgPlies": 84.33333333333333,
+   "illegalPerTurn": 0.14240506329113925,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 4,
-   "secondsPerTurn": 117.05794339622642,
-   "tokensIn": 102623,
-   "tokensOut": 215392,
-   "tokensThink": 210792,
-   "costUsd": 0,
-   "calls": 56,
-   "turns": 53,
+   "forfeitsPer100": 4.430379746835443,
+   "capturesPerGame": 9.133333333333333,
+   "secondsPerTurn": 15.222196202531647,
+   "tokensIn": 1978068,
+   "tokensOut": 1728576,
+   "tokensThink": 1647050,
+   "costUsd": 1.2569698000000002,
+   "calls": 694,
+   "turns": 632,
    "violations": 0,
    "late": 0,
    "versus": {
-    "hunter": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    },
     "fable-5.2": {
      "games": 1,
-     "points": 1,
-     "percent": 100
-    }
-   },
-   "rating": 680,
-   "kind": "model",
-   "reference": false,
-   "model": "kimi-k3.1-pro",
-   "provider": "opencode",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "kimi-k3.1-pro",
-     "games": 2,
-     "points": 1,
-     "percent": 50,
-     "foggy": 0,
-     "wins": 1,
-     "draws": 0,
-     "losses": 1,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 1,
-     "mated": 1,
-     "avgPlies": 53,
-     "illegalPerTurn": 0.05660377358490566,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 4,
-     "secondsPerTurn": 117.05794339622642,
-     "tokensIn": 102623,
-     "tokensOut": 215392,
-     "tokensThink": 210792,
-     "costUsd": 0,
-     "calls": 56,
-     "turns": 53,
-     "violations": 0,
-     "late": 0,
-     "versus": {
-      "hunter": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
-      },
-      "fable-5.2": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      }
-     }
+     "points": 0.25,
+     "percent": 25
     },
-    "hard": null
-   }
-  },
-  {
-   "name": "haiku-5.5",
-   "games": 5,
-   "points": 2,
-   "percent": 40,
-   "foggy": 62.5,
-   "wins": 1,
-   "draws": 0,
-   "losses": 0,
-   "onMaterialWon": 0,
-   "onMaterialLost": 4,
-   "mates": 1,
-   "mated": 0,
-   "avgPlies": 89.4,
-   "illegalPerTurn": 0.1875,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 5.357142857142857,
-   "capturesPerGame": 9.2,
-   "secondsPerTurn": 15.337160714285714,
-   "tokensIn": 736544,
-   "tokensOut": 615247,
-   "tokensThink": 585332,
-   "costUsd": 0.45414886,
-   "calls": 254,
-   "turns": 224,
-   "violations": 0,
-   "late": 0,
-   "versus": {
     "gemini-4-hydrogen": {
      "games": 1,
      "points": 0.25,
      "percent": 25
     },
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "hunter": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
+    },
     "random": {
-     "games": 1,
-     "points": 1,
+     "games": 2,
+     "points": 2,
      "percent": 100
     },
     "opus-5.5": {
-     "games": 1,
-     "points": 0.25,
-     "percent": 25
+     "games": 2,
+     "points": 1,
+     "percent": 50
     },
     "tracker": {
-     "games": 1,
+     "games": 2,
      "points": 0.25,
-     "percent": 25
+     "percent": 12.5
     },
-    "hunter": {
+    "kimi-k3.1-pro": {
      "games": 1,
-     "points": 0.25,
-     "percent": 25
+     "points": 1,
+     "percent": 100
     }
    },
-   "rating": 670,
+   "rating": 742,
    "kind": "model",
    "reference": false,
    "model": "claude-haiku-5-5",
@@ -986,34 +1478,54 @@
    "byMode": {
     "easy": {
      "name": "haiku-5.5",
-     "games": 3,
-     "points": 1.5,
-     "percent": 50,
-     "foggy": 100,
+     "games": 8,
+     "points": 2,
+     "percent": 25,
+     "foggy": 41.666666666666664,
      "wins": 1,
      "draws": 0,
-     "losses": 0,
+     "losses": 3,
      "onMaterialWon": 0,
-     "onMaterialLost": 2,
+     "onMaterialLost": 4,
      "mates": 1,
-     "mated": 0,
-     "avgPlies": 82.33333333333333,
-     "illegalPerTurn": 0.25806451612903225,
+     "mated": 3,
+     "avgPlies": 83.25,
+     "illegalPerTurn": 0.1921921921921922,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
-     "forfeitsPer100": 1.6129032258064515,
-     "capturesPerGame": 8.666666666666666,
-     "secondsPerTurn": 16.067814516129033,
-     "tokensIn": 453447,
-     "tokensOut": 354015,
-     "tokensThink": 335143,
-     "costUsd": 0.26729864,
-     "calls": 154,
-     "turns": 124,
+     "forfeitsPer100": 0.6006006006006006,
+     "capturesPerGame": 9.125,
+     "secondsPerTurn": 15.321207207207207,
+     "tokensIn": 1145853,
+     "tokensOut": 906184,
+     "tokensThink": 858940,
+     "costUsd": 0.6804861400000001,
+     "calls": 395,
+     "turns": 333,
      "violations": 0,
      "late": 0,
      "versus": {
+      "fable-5.2": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
       "gemini-4-hydrogen": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "hunter": {
        "games": 1,
        "points": 0.25,
        "percent": 25
@@ -1027,38 +1539,63 @@
        "games": 1,
        "points": 0.25,
        "percent": 25
+      },
+      "tracker": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
       }
      }
     },
     "hard": {
      "name": "haiku-5.5",
-     "games": 2,
-     "points": 0.5,
-     "percent": 25,
-     "foggy": 25,
-     "wins": 0,
-     "draws": 0,
-     "losses": 0,
-     "onMaterialWon": 0,
+     "games": 7,
+     "points": 3.75,
+     "percent": 53.57142857142857,
+     "foggy": 50,
+     "wins": 2,
+     "draws": 1,
+     "losses": 1,
+     "onMaterialWon": 1,
      "onMaterialLost": 2,
-     "mates": 0,
-     "mated": 0,
-     "avgPlies": 100,
-     "illegalPerTurn": 0.1,
+     "mates": 2,
+     "mated": 1,
+     "avgPlies": 85.57142857142857,
+     "illegalPerTurn": 0.08695652173913043,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
-     "forfeitsPer100": 10,
-     "capturesPerGame": 10,
-     "secondsPerTurn": 14.431149999999999,
-     "tokensIn": 283097,
-     "tokensOut": 261232,
-     "tokensThink": 250189,
-     "costUsd": 0.18685022000000004,
-     "calls": 100,
-     "turns": 100,
+     "forfeitsPer100": 8.695652173913043,
+     "capturesPerGame": 9.142857142857142,
+     "secondsPerTurn": 15.111926421404682,
+     "tokensIn": 832215,
+     "tokensOut": 822392,
+     "tokensThink": 788110,
+     "costUsd": 0.5764836600000001,
+     "calls": 299,
+     "turns": 299,
      "violations": 0,
      "late": 0,
      "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0.5,
+       "percent": 50
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "kimi-k3.1-pro": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "opus-5.5": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
       "tracker": {
        "games": 1,
        "points": 0.25,
@@ -1068,6 +1605,172 @@
        "games": 1,
        "points": 0.25,
        "percent": 25
+      },
+      "random": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "kimi-k3.1-pro",
+   "games": 6,
+   "points": 2.25,
+   "percent": 37.5,
+   "foggy": 50,
+   "wins": 2,
+   "draws": 0,
+   "losses": 3,
+   "onMaterialWon": 0,
+   "onMaterialLost": 1,
+   "mates": 2,
+   "mated": 3,
+   "avgPlies": 68.83333333333333,
+   "illegalPerTurn": 0.15048543689320387,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 2.912621359223301,
+   "capturesPerGame": 7,
+   "secondsPerTurn": 285.5642281553398,
+   "tokensIn": 432950,
+   "tokensOut": 1041787,
+   "tokensThink": 1022771,
+   "costUsd": 0,
+   "calls": 231,
+   "turns": 206,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "hunter": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "fable-5.2": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "opus-5.5": {
+     "games": 1,
+     "points": 0.25,
+     "percent": 25
+    },
+    "tracker": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "haiku-5.5": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "gpt-6.2-astra": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    }
+   },
+   "rating": 759,
+   "kind": "model",
+   "reference": false,
+   "model": "kimi-k3.1-pro",
+   "provider": "opencode",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "kimi-k3.1-pro",
+     "games": 4,
+     "points": 2.25,
+     "percent": 56.25,
+     "foggy": 50,
+     "wins": 2,
+     "draws": 0,
+     "losses": 1,
+     "onMaterialWon": 0,
+     "onMaterialLost": 1,
+     "mates": 2,
+     "mated": 1,
+     "avgPlies": 66,
+     "illegalPerTurn": 0.15151515151515152,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 6.5,
+     "secondsPerTurn": 286.8126666666667,
+     "tokensIn": 287322,
+     "tokensOut": 653336,
+     "tokensThink": 640946,
+     "costUsd": 0,
+     "calls": 152,
+     "turns": 132,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "hunter": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "fable-5.2": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "opus-5.5": {
+       "games": 1,
+       "points": 0.25,
+       "percent": 25
+      },
+      "tracker": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      }
+     }
+    },
+    "hard": {
+     "name": "kimi-k3.1-pro",
+     "games": 2,
+     "points": 0,
+     "percent": 0,
+     "foggy": null,
+     "wins": 0,
+     "draws": 0,
+     "losses": 2,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 0,
+     "mated": 2,
+     "avgPlies": 74.5,
+     "illegalPerTurn": 0.14864864864864866,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 8.108108108108109,
+     "capturesPerGame": 8,
+     "secondsPerTurn": 283.3372837837838,
+     "tokensIn": 145628,
+     "tokensOut": 388451,
+     "tokensThink": 381825,
+     "costUsd": 0,
+     "calls": 79,
+     "turns": 74,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "haiku-5.5": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
       }
      }
     }
@@ -1075,30 +1778,30 @@
   },
   {
    "name": "hunter",
-   "games": 11,
-   "points": 4.25,
-   "percent": 38.63636363636363,
+   "games": 15,
+   "points": 5.5,
+   "percent": 36.666666666666664,
    "foggy": 50,
    "wins": 1,
-   "draws": 0,
-   "losses": 3,
-   "onMaterialWon": 3,
+   "draws": 1,
+   "losses": 5,
+   "onMaterialWon": 4,
    "onMaterialLost": 4,
    "mates": 1,
-   "mated": 3,
-   "avgPlies": 92.0909090909091,
-   "illegalPerTurn": 0.6587771203155819,
+   "mated": 5,
+   "avgPlies": 89.73333333333333,
+   "illegalPerTurn": 0.6775631500742942,
    "invalidPerTurn": 0,
-   "umpirePer100": 1.9723865877712032,
-   "forfeitsPer100": 17.554240631163708,
+   "umpirePer100": 1.9316493313521546,
+   "forfeitsPer100": 16.196136701337295,
    "capturesPerGame": 7,
-   "secondsPerTurn": 0.0021183431952662723,
+   "secondsPerTurn": 0.0016166419019316494,
    "tokensIn": 0,
    "tokensOut": 0,
    "tokensThink": 0,
    "costUsd": 0,
    "calls": 0,
-   "turns": 507,
+   "turns": 673,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -1106,6 +1809,21 @@
      "games": 2,
      "points": 0.25,
      "percent": 12.5
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "fable-5.2": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
     },
     "kimi-k3.1-pro": {
      "games": 1,
@@ -1126,19 +1844,9 @@
      "games": 2,
      "points": 0.5,
      "percent": 25
-    },
-    "gpt-6.2-sol": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    },
-    "haiku-5.5": {
-     "games": 1,
-     "points": 0.75,
-     "percent": 75
     }
    },
-   "rating": 685,
+   "rating": 735,
    "kind": "bot",
    "reference": true,
    "model": "",
@@ -1147,30 +1855,30 @@
    "byMode": {
     "easy": {
      "name": "hunter",
-     "games": 5,
-     "points": 2.25,
-     "percent": 45,
+     "games": 8,
+     "points": 3,
+     "percent": 37.5,
      "foggy": 50,
      "wins": 1,
      "draws": 0,
-     "losses": 1,
-     "onMaterialWon": 1,
+     "losses": 3,
+     "onMaterialWon": 2,
      "onMaterialLost": 2,
      "mates": 1,
-     "mated": 1,
-     "avgPlies": 90.6,
-     "illegalPerTurn": 1.0572687224669604,
+     "mated": 3,
+     "avgPlies": 85.75,
+     "illegalPerTurn": 1.0145772594752187,
      "invalidPerTurn": 0,
-     "umpirePer100": 2.643171806167401,
-     "forfeitsPer100": 7.048458149779736,
-     "capturesPerGame": 8.2,
-     "secondsPerTurn": 0.0031762114537444933,
+     "umpirePer100": 2.623906705539359,
+     "forfeitsPer100": 6.41399416909621,
+     "capturesPerGame": 8,
+     "secondsPerTurn": 0.0021370262390670554,
      "tokensIn": 0,
      "tokensOut": 0,
      "tokensThink": 0,
      "costUsd": 0,
      "calls": 0,
-     "turns": 227,
+     "turns": 343,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -1178,6 +1886,21 @@
        "games": 1,
        "points": 0.25,
        "percent": 25
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "haiku-5.5": {
+       "games": 1,
+       "points": 0.75,
+       "percent": 75
+      },
+      "fable-5.2": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
       },
       "kimi-k3.1-pro": {
        "games": 1,
@@ -1203,33 +1926,38 @@
     },
     "hard": {
      "name": "hunter",
-     "games": 6,
-     "points": 2,
-     "percent": 33.333333333333336,
+     "games": 7,
+     "points": 2.5,
+     "percent": 35.714285714285715,
      "foggy": 50,
      "wins": 0,
-     "draws": 0,
+     "draws": 1,
      "losses": 2,
      "onMaterialWon": 2,
      "onMaterialLost": 2,
      "mates": 0,
      "mated": 2,
-     "avgPlies": 93.33333333333333,
-     "illegalPerTurn": 0.3357142857142857,
+     "avgPlies": 94.28571428571429,
+     "illegalPerTurn": 0.32727272727272727,
      "invalidPerTurn": 0,
-     "umpirePer100": 1.4285714285714286,
-     "forfeitsPer100": 26.071428571428573,
-     "capturesPerGame": 6,
-     "secondsPerTurn": 0.0012607142857142856,
+     "umpirePer100": 1.2121212121212122,
+     "forfeitsPer100": 26.36363636363636,
+     "capturesPerGame": 5.857142857142857,
+     "secondsPerTurn": 0.0010757575757575756,
      "tokensIn": 0,
      "tokensOut": 0,
      "tokensThink": 0,
      "costUsd": 0,
      "calls": 0,
-     "turns": 280,
+     "turns": 330,
      "violations": 0,
      "late": 0,
      "versus": {
+      "fable-5.2": {
+       "games": 1,
+       "points": 0.5,
+       "percent": 50
+      },
       "gpt-6.2-astra": {
        "games": 1,
        "points": 0,
@@ -1266,35 +1994,40 @@
   },
   {
    "name": "random",
-   "games": 10,
+   "games": 14,
    "points": 1,
-   "percent": 10,
+   "percent": 7.142857142857143,
    "foggy": 18.75,
    "wins": 0,
    "draws": 0,
-   "losses": 6,
+   "losses": 10,
    "onMaterialWon": 0,
    "onMaterialLost": 4,
    "mates": 0,
-   "mated": 6,
-   "avgPlies": 68,
-   "illegalPerTurn": 0.5266272189349113,
+   "mated": 10,
+   "avgPlies": 69.14285714285714,
+   "illegalPerTurn": 0.58004158004158,
    "invalidPerTurn": 0,
-   "umpirePer100": 5.325443786982249,
-   "forfeitsPer100": 17.45562130177515,
-   "capturesPerGame": 3,
-   "secondsPerTurn": 0.0021183431952662723,
+   "umpirePer100": 7.0686070686070686,
+   "forfeitsPer100": 17.671517671517673,
+   "capturesPerGame": 2.642857142857143,
+   "secondsPerTurn": 0.001498960498960499,
    "tokensIn": 0,
    "tokensOut": 0,
    "tokensThink": 0,
    "costUsd": 0,
    "calls": 0,
-   "turns": 338,
+   "turns": 481,
    "violations": 0,
    "late": 0,
    "versus": {
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
     "haiku-5.5": {
-     "games": 1,
+     "games": 2,
      "points": 0,
      "percent": 0
     },
@@ -1302,6 +2035,11 @@
      "games": 2,
      "points": 0.5,
      "percent": 25
+    },
+    "fable-5.2": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
     },
     "gpt-6.2-astra": {
      "games": 2,
@@ -1317,11 +2055,6 @@
      "games": 2,
      "points": 0.25,
      "percent": 12.5
-    },
-    "gpt-6.2-sol": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
     }
    },
    "rating": 500,
@@ -1333,33 +2066,38 @@
    "byMode": {
     "easy": {
      "name": "random",
-     "games": 5,
+     "games": 7,
      "points": 0.5,
-     "percent": 10,
+     "percent": 7.142857142857143,
      "foggy": 12.5,
      "wins": 0,
      "draws": 0,
-     "losses": 3,
+     "losses": 5,
      "onMaterialWon": 0,
      "onMaterialLost": 2,
      "mates": 0,
-     "mated": 3,
-     "avgPlies": 73.2,
-     "illegalPerTurn": 0.4835164835164835,
+     "mated": 5,
+     "avgPlies": 72.42857142857143,
+     "illegalPerTurn": 0.5555555555555556,
      "invalidPerTurn": 0,
-     "umpirePer100": 4.395604395604396,
-     "forfeitsPer100": 1.098901098901099,
-     "capturesPerGame": 3.4,
-     "secondsPerTurn": 0.00260989010989011,
+     "umpirePer100": 6.349206349206349,
+     "forfeitsPer100": 1.5873015873015872,
+     "capturesPerGame": 3.142857142857143,
+     "secondsPerTurn": 0.0018928571428571427,
      "tokensIn": 0,
      "tokensOut": 0,
      "tokensThink": 0,
      "costUsd": 0,
      "calls": 0,
-     "turns": 182,
+     "turns": 252,
      "violations": 0,
      "late": 0,
      "versus": {
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
       "haiku-5.5": {
        "games": 1,
        "points": 0,
@@ -1369,6 +2107,11 @@
        "games": 1,
        "points": 0.25,
        "percent": 25
+      },
+      "fable-5.2": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
       },
       "gpt-6.2-astra": {
        "games": 1,
@@ -1389,33 +2132,38 @@
     },
     "hard": {
      "name": "random",
-     "games": 5,
+     "games": 7,
      "points": 0.5,
-     "percent": 10,
+     "percent": 7.142857142857143,
      "foggy": 25,
      "wins": 0,
      "draws": 0,
-     "losses": 3,
+     "losses": 5,
      "onMaterialWon": 0,
      "onMaterialLost": 2,
      "mates": 0,
-     "mated": 3,
-     "avgPlies": 62.8,
-     "illegalPerTurn": 0.5769230769230769,
+     "mated": 5,
+     "avgPlies": 65.85714285714286,
+     "illegalPerTurn": 0.6069868995633187,
      "invalidPerTurn": 0,
-     "umpirePer100": 6.41025641025641,
-     "forfeitsPer100": 36.53846153846153,
-     "capturesPerGame": 2.6,
-     "secondsPerTurn": 0.0015448717948717949,
+     "umpirePer100": 7.860262008733625,
+     "forfeitsPer100": 35.37117903930131,
+     "capturesPerGame": 2.142857142857143,
+     "secondsPerTurn": 0.0010655021834061135,
      "tokensIn": 0,
      "tokensOut": 0,
      "tokensThink": 0,
      "costUsd": 0,
      "calls": 0,
-     "turns": 156,
+     "turns": 229,
      "violations": 0,
      "late": 0,
      "versus": {
+      "fable-5.2": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
       "gpt-6.2-astra": {
        "games": 1,
        "points": 0,
@@ -1427,6 +2175,11 @@
        "percent": 0
       },
       "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "haiku-5.5": {
        "games": 1,
        "points": 0,
        "percent": 0
@@ -1480,7 +2233,7 @@
      "percent": 0
     }
    },
-   "rating": 657,
+   "rating": 739,
    "kind": "model",
    "reference": false,
    "model": "deepseek-v4.1-flash-1017",
@@ -1527,158 +2280,87 @@
    }
   },
   {
-   "name": "glm-5.3",
-   "games": 1,
+   "name": "inkling-2-mini",
+   "games": 2,
    "points": 0,
    "percent": 0,
    "foggy": null,
    "wins": 0,
    "draws": 0,
-   "losses": 1,
+   "losses": 2,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
    "mates": 0,
-   "mated": 1,
-   "avgPlies": 13,
-   "illegalPerTurn": 0,
-   "invalidPerTurn": 0.3333333333333333,
+   "mated": 2,
+   "avgPlies": 50.5,
+   "illegalPerTurn": 0.16,
+   "invalidPerTurn": 0.44,
    "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 2,
-   "secondsPerTurn": 466.4228333333333,
-   "tokensIn": 8295,
-   "tokensOut": 77973,
-   "tokensThink": 76070,
+   "forfeitsPer100": 4,
+   "capturesPerGame": 6.5,
+   "secondsPerTurn": 479.72802,
+   "tokensIn": 121946,
+   "tokensOut": 1336911,
+   "tokensThink": 0,
    "costUsd": 0,
-   "calls": 8,
-   "turns": 6,
+   "calls": 78,
+   "turns": 50,
    "violations": 0,
-   "late": 2,
+   "late": 0,
    "versus": {
+    "gpt-6.2-sol": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
     "opus-5.5": {
      "games": 1,
      "points": 0,
      "percent": 0
     }
    },
-   "rating": 642,
+   "rating": 683,
    "kind": "model",
    "reference": false,
-   "model": "glm-5.3",
-   "provider": "opencode",
+   "model": "inkling-2-mini",
+   "provider": "openai",
    "effort": "high",
    "byMode": {
     "easy": {
-     "name": "glm-5.3",
-     "games": 1,
+     "name": "inkling-2-mini",
+     "games": 2,
      "points": 0,
      "percent": 0,
      "foggy": null,
      "wins": 0,
      "draws": 0,
-     "losses": 1,
+     "losses": 2,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
      "mates": 0,
-     "mated": 1,
-     "avgPlies": 13,
-     "illegalPerTurn": 0,
-     "invalidPerTurn": 0.3333333333333333,
+     "mated": 2,
+     "avgPlies": 50.5,
+     "illegalPerTurn": 0.16,
+     "invalidPerTurn": 0.44,
      "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 2,
-     "secondsPerTurn": 466.4228333333333,
-     "tokensIn": 8295,
-     "tokensOut": 77973,
-     "tokensThink": 76070,
+     "forfeitsPer100": 4,
+     "capturesPerGame": 6.5,
+     "secondsPerTurn": 479.72802,
+     "tokensIn": 121946,
+     "tokensOut": 1336911,
+     "tokensThink": 0,
      "costUsd": 0,
-     "calls": 8,
-     "turns": 6,
-     "violations": 0,
-     "late": 2,
-     "versus": {
-      "opus-5.5": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "fable-5.2",
-   "games": 1,
-   "points": 0,
-   "percent": 0,
-   "foggy": null,
-   "wins": 0,
-   "draws": 0,
-   "losses": 1,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 0,
-   "mated": 1,
-   "avgPlies": 33,
-   "illegalPerTurn": 0.4375,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 5,
-   "secondsPerTurn": 14.346875,
-   "tokensIn": 55467,
-   "tokensOut": 18960,
-   "tokensThink": 13378,
-   "costUsd": 1.6455039999999999,
-   "calls": 23,
-   "turns": 16,
-   "violations": 0,
-   "late": 0,
-   "versus": {
-    "kimi-k3.1-pro": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    }
-   },
-   "rating": 588,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-fable-5-2",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "fable-5.2",
-     "games": 1,
-     "points": 0,
-     "percent": 0,
-     "foggy": null,
-     "wins": 0,
-     "draws": 0,
-     "losses": 1,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 0,
-     "mated": 1,
-     "avgPlies": 33,
-     "illegalPerTurn": 0.4375,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 5,
-     "secondsPerTurn": 14.346875,
-     "tokensIn": 55467,
-     "tokensOut": 18960,
-     "tokensThink": 13378,
-     "costUsd": 1.6455039999999999,
-     "calls": 23,
-     "turns": 16,
+     "calls": 78,
+     "turns": 50,
      "violations": 0,
      "late": 0,
      "versus": {
-      "kimi-k3.1-pro": {
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "opus-5.5": {
        "games": 1,
        "points": 0,
        "percent": 0
@@ -1689,8 +2371,145 @@
    }
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "id": "easy__fable-5.2__deepseek-v4.1-flash__1",
+   "error": "fable-5.2: fable-5.2: weekly allowance 61% used: past the limit set for this run (55%)"
+  },
+  {
+   "id": "easy__gemini-4-carbon__gpt-6.2-sol__1",
+   "error": "gemini-4-carbon: gemini-4-carbon: weekly allowance 61% used: past the limit set for this run (55%)"
+  },
+  {
+   "id": "hard__gemini-4-hydrogen__inkling-2-mini__1",
+   "error": "gemini-4-hydrogen: gemini-4-hydrogen: weekly allowance 61% used: past the limit set for this run (55%)"
+  },
+  {
+   "id": "hard__inkling-2-mini__gemini-4-neon__1",
+   "error": "gemini-4-neon: gemini-4-neon: weekly allowance 61% used: past the limit set for this run (55%)"
+  }
+ ],
  "games": [
+  {
+   "id": "easy__fable-5.2__deepseek-v4.1-flash__1",
+   "mode": "easy",
+   "white": "fable-5.2",
+   "black": "deepseek-v4.1-flash",
+   "winner": null,
+   "reason": "error",
+   "adjudicated": false,
+   "plies": 52,
+   "points": null,
+   "material": {
+    "w": 39,
+    "b": 24
+   }
+  },
+  {
+   "id": "easy__fable-5.2__gpt-6.2-astra__1",
+   "mode": "easy",
+   "white": "fable-5.2",
+   "black": "gpt-6.2-astra",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 26,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 17,
+    "b": 28
+   }
+  },
+  {
+   "id": "easy__fable-5.2__tracker__1",
+   "mode": "easy",
+   "white": "fable-5.2",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 23,
+    "b": 17
+   }
+  },
+  {
+   "id": "easy__gemini-4-carbon__gpt-6.2-sol__1",
+   "mode": "easy",
+   "white": "gemini-4-carbon",
+   "black": "gpt-6.2-sol",
+   "winner": null,
+   "reason": "error",
+   "adjudicated": false,
+   "plies": 52,
+   "points": null,
+   "material": {
+    "w": 32,
+    "b": 28
+   }
+  },
+  {
+   "id": "easy__gemini-4-hydrogen__gpt-6.2-astra__1",
+   "mode": "easy",
+   "white": "gemini-4-hydrogen",
+   "black": "gpt-6.2-astra",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 88,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 15
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-astra__gemini-4-neon__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "gemini-4-neon",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 90,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 17
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-astra__gpt-6.2-sol__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6.2-sol",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 4
+   }
+  },
   {
    "id": "easy__gpt-6.2-astra__hunter__1",
    "mode": "easy",
@@ -1707,6 +2526,114 @@
    "material": {
     "w": 29,
     "b": 6
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-astra__opus-5.5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "opus-5.5",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 100,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 18,
+    "b": 18
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-sol__hunter__1",
+   "mode": "easy",
+   "white": "gpt-6.2-sol",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 65,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 39,
+    "b": 14
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-sol__inkling-2-mini__1",
+   "mode": "easy",
+   "white": "gpt-6.2-sol",
+   "black": "inkling-2-mini",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 59,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 15,
+    "b": 12
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-sol__opus-5.5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-sol",
+   "black": "opus-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 13,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 37,
+    "b": 34
+   }
+  },
+  {
+   "id": "easy__gpt-6.2-sol__random__1",
+   "mode": "easy",
+   "white": "gpt-6.2-sol",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 73,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 24,
+    "b": 7
+   }
+  },
+  {
+   "id": "easy__haiku-5.5__fable-5.2__1",
+   "mode": "easy",
+   "white": "haiku-5.5",
+   "black": "fable-5.2",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 2,
+    "b": 11
    }
   },
   {
@@ -1728,6 +2655,60 @@
    }
   },
   {
+   "id": "easy__haiku-5.5__gpt-6.2-astra__1",
+   "mode": "easy",
+   "white": "haiku-5.5",
+   "black": "gpt-6.2-astra",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 62,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 4,
+    "b": 23
+   }
+  },
+  {
+   "id": "easy__haiku-5.5__gpt-6.2-sol__1",
+   "mode": "easy",
+   "white": "haiku-5.5",
+   "black": "gpt-6.2-sol",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 62,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 4,
+    "b": 22
+   }
+  },
+  {
+   "id": "easy__haiku-5.5__hunter__1",
+   "mode": "easy",
+   "white": "haiku-5.5",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 9,
+    "b": 21
+   }
+  },
+  {
    "id": "easy__haiku-5.5__random__1",
    "mode": "easy",
    "white": "haiku-5.5",
@@ -1743,6 +2724,24 @@
    "material": {
     "w": 28,
     "b": 24
+   }
+  },
+  {
+   "id": "easy__hunter__fable-5.2__1",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "fable-5.2",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 68,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 11,
+    "b": 21
    }
   },
   {
@@ -1818,6 +2817,24 @@
    }
   },
   {
+   "id": "easy__inkling-2-mini__opus-5.5__1",
+   "mode": "easy",
+   "white": "inkling-2-mini",
+   "black": "opus-5.5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 42,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 16,
+    "b": 28
+   }
+  },
+  {
    "id": "easy__kimi-k3.1-pro__fable-5.2__1",
    "mode": "easy",
    "white": "kimi-k3.1-pro",
@@ -1836,21 +2853,21 @@
    }
   },
   {
-   "id": "easy__opus-5.5__glm-5.3__1",
+   "id": "easy__kimi-k3.1-pro__opus-5.5__1",
    "mode": "easy",
-   "white": "opus-5.5",
-   "black": "glm-5.3",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 13,
+   "white": "kimi-k3.1-pro",
+   "black": "opus-5.5",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
    "points": {
-    "w": 1,
-    "b": 0
+    "w": 0.25,
+    "b": 0.75
    },
    "material": {
-    "w": 37,
-    "b": 34
+    "w": 7,
+    "b": 17
    }
   },
   {
@@ -1869,6 +2886,24 @@
    "material": {
     "w": 15,
     "b": 1
+   }
+  },
+  {
+   "id": "easy__random__fable-5.2__1",
+   "mode": "easy",
+   "white": "random",
+   "black": "fable-5.2",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 68,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 18,
+    "b": 29
    }
   },
   {
@@ -1944,6 +2979,42 @@
    }
   },
   {
+   "id": "easy__tracker__haiku-5.5__1",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "haiku-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 95,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 15,
+    "b": 1
+   }
+  },
+  {
+   "id": "easy__tracker__kimi-k3.1-pro__1",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "kimi-k3.1-pro",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 58,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 9,
+    "b": 25
+   }
+  },
+  {
    "id": "easy__tracker__opus-5.5__1",
    "mode": "easy",
    "white": "tracker",
@@ -1980,6 +3051,57 @@
    }
   },
   {
+   "id": "hard__fable-5.2__hunter__1",
+   "mode": "hard",
+   "white": "fable-5.2",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 100,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 20,
+    "b": 19
+   }
+  },
+  {
+   "id": "hard__fable-5.2__random__1",
+   "mode": "hard",
+   "white": "fable-5.2",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 57,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 46,
+    "b": 21
+   }
+  },
+  {
+   "id": "hard__gemini-4-hydrogen__inkling-2-mini__1",
+   "mode": "hard",
+   "white": "gemini-4-hydrogen",
+   "black": "inkling-2-mini",
+   "winner": null,
+   "reason": "error",
+   "adjudicated": false,
+   "plies": 80,
+   "points": null,
+   "material": {
+    "w": 20,
+    "b": 16
+   }
+  },
+  {
    "id": "hard__gpt-6.2-astra__deepseek-v4.1-flash__1",
    "mode": "hard",
    "white": "gpt-6.2-astra",
@@ -1995,6 +3117,42 @@
    "material": {
     "w": 39,
     "b": 38
+   }
+  },
+  {
+   "id": "hard__gpt-6.2-astra__fable-5.2__1",
+   "mode": "hard",
+   "white": "gpt-6.2-astra",
+   "black": "fable-5.2",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 42,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 25,
+    "b": 29
+   }
+  },
+  {
+   "id": "hard__gpt-6.2-astra__haiku-5.5__1",
+   "mode": "hard",
+   "white": "gpt-6.2-astra",
+   "black": "haiku-5.5",
+   "winner": null,
+   "reason": "stalemate",
+   "adjudicated": false,
+   "plies": 95,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 31,
+    "b": 3
    }
   },
   {
@@ -2031,6 +3189,96 @@
    "material": {
     "w": 18,
     "b": 13
+   }
+  },
+  {
+   "id": "hard__gpt-6.2-sol__gpt-6.2-astra__1",
+   "mode": "hard",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6.2-astra",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 14
+   }
+  },
+  {
+   "id": "hard__gpt-6.2-sol__haiku-5.5__1",
+   "mode": "hard",
+   "white": "gpt-6.2-sol",
+   "black": "haiku-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 57,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 27,
+    "b": 25
+   }
+  },
+  {
+   "id": "hard__gpt-6.2-sol__tracker__1",
+   "mode": "hard",
+   "white": "gpt-6.2-sol",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 11,
+    "b": 3
+   }
+  },
+  {
+   "id": "hard__haiku-5.5__kimi-k3.1-pro__1",
+   "mode": "hard",
+   "white": "haiku-5.5",
+   "black": "kimi-k3.1-pro",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 57,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 13,
+    "b": 8
+   }
+  },
+  {
+   "id": "hard__haiku-5.5__opus-5.5__1",
+   "mode": "hard",
+   "white": "haiku-5.5",
+   "black": "opus-5.5",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 21,
+    "b": 11
    }
   },
   {
@@ -2106,6 +3354,75 @@
    }
   },
   {
+   "id": "hard__inkling-2-mini__gemini-4-neon__1",
+   "mode": "hard",
+   "white": "inkling-2-mini",
+   "black": "gemini-4-neon",
+   "winner": null,
+   "reason": "error",
+   "adjudicated": false,
+   "plies": 67,
+   "points": null,
+   "material": {
+    "w": 28,
+    "b": 20
+   }
+  },
+  {
+   "id": "hard__kimi-k3.1-pro__gpt-6.2-astra__1",
+   "mode": "hard",
+   "white": "kimi-k3.1-pro",
+   "black": "gpt-6.2-astra",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 92,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 23
+   }
+  },
+  {
+   "id": "hard__opus-5.5__gpt-6.2-astra__1",
+   "mode": "hard",
+   "white": "opus-5.5",
+   "black": "gpt-6.2-astra",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 4,
+    "b": 21
+   }
+  },
+  {
+   "id": "hard__opus-5.5__gpt-6.2-sol__1",
+   "mode": "hard",
+   "white": "opus-5.5",
+   "black": "gpt-6.2-sol",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 62,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 22,
+    "b": 28
+   }
+  },
+  {
    "id": "hard__opus-5.5__hunter__1",
    "mode": "hard",
    "white": "opus-5.5",
@@ -2178,6 +3495,24 @@
    }
   },
   {
+   "id": "hard__random__haiku-5.5__1",
+   "mode": "hard",
+   "white": "random",
+   "black": "haiku-5.5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 90,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 12,
+    "b": 33
+   }
+  },
+  {
    "id": "hard__random__hunter__1",
    "mode": "hard",
    "white": "random",
@@ -2211,6 +3546,42 @@
    "material": {
     "w": 2,
     "b": 24
+   }
+  },
+  {
+   "id": "hard__tracker__fable-5.2__1",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "fable-5.2",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 68,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 18,
+    "b": 31
+   }
+  },
+  {
+   "id": "hard__tracker__gemini-4-hydrogen__1",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "gemini-4-hydrogen",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 17,
+    "b": 28
    }
   },
   {
