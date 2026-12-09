@@ -406,13 +406,19 @@
     }
     const rounds = entries.some(({ game }) => game.round);
     if (rounds) {
-      entries.sort((a, b) => (a.game.round || 999) - (b.game.round || 999) || a.game.id.localeCompare(b.game.id));
+      // Rounds with a game on the boards come first, so a table that is being widened shows
+      // what is played now above the rounds that were finished earlier.
+      const liveRounds = new Set(entries.filter((entry) => entry.kind === 'live').map((entry) => entry.game.round));
+      const first = (entry) => (liveRounds.has(entry.game.round) ? 0 : 1);
+      entries.sort((a, b) => first(a) - first(b) || (a.game.round || 999) - (b.game.round || 999) || a.game.id.localeCompare(b.game.id));
       const nodes = [];
       let round = null;
       for (const entry of entries) {
         if (entry.game.round !== round) {
           round = entry.game.round;
-          nodes.push(el('p', { class: 'round-title', text: round ? `Round ${round}` : 'Other games' }));
+          // A round of a player who joined the table later carries a note ("haiku-5.5 joins").
+          const note = round && summary.roundNotes && summary.roundNotes[round];
+          nodes.push(el('p', { class: 'round-title', text: round ? `Round ${round}${note ? ` · ${note}` : ''}` : 'Other games' }));
         }
         nodes.push(gameButton(entry.game, entry.kind));
       }
