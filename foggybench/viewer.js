@@ -162,6 +162,7 @@
     if (modes.length) facts.push(['Rules', modes.join(' and ')]);
     if (efforts.length === 1) facts.push(['Effort', efforts[0]]);
     if (limits.maxIllegalPerTurn) facts.push(['Attempts per turn', String(limits.maxIllegalPerTurn)]);
+    else if (limits.maxIllegalPerTurn === 0) facts.push(['Attempts per turn', 'no limit']);
     facts.push(limits.maxPlies ? ['Longest game', `${Math.floor(limits.maxPlies / 2)} moves each`] : ['Length of a game', 'no limit']);
     if (limits.answerSeconds) facts.push(['Clock', `${Math.round(limits.answerSeconds / 60)} min per answer`]);
     $('runFacts').replaceChildren(...facts.map(([label, value]) => el('li', {}, `${label}: `, el('b', { text: value }))));
@@ -192,7 +193,9 @@
     $('rulesText').textContent = rules;
     $('attemptsText').textContent = limits.maxIllegalPerTurn
       ? `A player has ${limits.maxIllegalPerTurn} attempts per turn; if all of them are illegal, the turn is lost.`
-      : 'A player has a set number of attempts per turn; if all of them are illegal, the turn is lost.';
+      : limits.maxIllegalPerTurn === 0
+        ? 'There is no limit on attempts: the player chooses again until a move is legal, and no turn is ever lost. The opponent is told about every illegal attempt.'
+        : 'A player has a set number of attempts per turn; if all of them are illegal, the turn is lost.';
   }
 
   // --- Standings and statistics -----------------------------------------------------------------
@@ -273,7 +276,10 @@
     const table = $('statsTable');
     const rows = rankedRows().filter(({ part }) => part);
     $('stats').classList.toggle('hidden', rows.length === 0);
-    const heads = [
+    // A run with no limit on attempts has no lost turns, so the column is left out there.
+    const runLimits = (page.summary && page.summary.limits) || {};
+    const noLostTurns = runLimits.maxIllegalPerTurn === 0 && runLimits.outOfTries === 'interrupt' && !((page.summary.modes || []).includes('hard'));
+    const allHeads = [
       ['Player', 'left', ''],
       ['Illegal moves per turn', '', 'Moves the umpire refused, per turn'],
       ['Turns lost', '', 'Turns in which every attempt was illegal or no usable answer came. The player loses its move; when it is in check the umpire plays a random legal move for it'],
@@ -286,6 +292,7 @@
         : ['Wins by mate', '', 'Games the player won by checkmate'],
       ['Answers discarded', '', 'Answers thrown away because the model reached for a tool'],
     ];
+    const heads = noLostTurns ? allHeads.filter(([text]) => text !== 'Turns lost') : allHeads;
     table.querySelector('thead tr').replaceChildren(...heads.map(([text, cls, title]) => el('th', { class: cls || null, title: title || null, scope: 'col', text })));
     table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }) => {
       const bot = row.kind === 'bot';
@@ -296,7 +303,7 @@
       const unusable = Math.round((part.invalidPerTurn || 0) * (part.turns || 0));
       const cells = [
         fixed(part.illegalPerTurn, 2),
-        el('span', {}, String(lost), el('small', { text: ` of ${part.turns || 0}` })),
+        ...(noLostTurns ? [] : [el('span', {}, String(lost), el('small', { text: ` of ${part.turns || 0}` }))]),
         bot ? '–' : String(unusable),
         bot ? '–' : fixed(part.secondsPerTurn, 0),
         bot || !part.tokensThink ? '–' : Math.round(part.tokensThink / turns).toLocaleString('en'),
@@ -305,7 +312,7 @@
         bot ? '–' : String(part.violations || 0),
       ];
       return el('tr', {}, playerCell(row),
-        ...cells.map((value, index) => el('td', { 'data-label': heads[index + 1][0], class: index === 7 && part.violations ? 'bad' : null }, value)));
+        ...cells.map((value, index) => el('td', { 'data-label': heads[index + 1][0], class: index === cells.length - 1 && part.violations ? 'bad' : null }, value)));
     }));
   }
 
