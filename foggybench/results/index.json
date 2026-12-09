@@ -1,0 +1,24 @@
+{
+ "runs": [
+  {
+   "name": "arena",
+   "updatedAt": 1796775640946,
+   "games": 30,
+   "players": 16,
+   "schedule": "arena"
+  },
+  {
+   "name": "reference",
+   "updatedAt": 1796763244684,
+   "games": 120,
+   "players": 3,
+   "schedule": "ladder"
+  },
+  {
+   "name": "local-qwen4",
+   "updatedAt": 1796753710663,
+   "games": 72,
+   "players": 4
+  }
+ ]
+}

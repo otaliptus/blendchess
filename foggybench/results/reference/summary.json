@@ -1,0 +1,2592 @@
+{
+ "name": "reference",
+ "updatedAt": 1796763244684,
+ "progress": null,
+ "modes": [
+  "easy",
+  "hard"
+ ],
+ "gamesPerPairing": 20,
+ "schedule": "ladder",
+ "limits": {
+  "maxPlies": 160,
+  "maxIllegalPerTurn": 5,
+  "maxInvalidPerTurn": 3,
+  "adjudicationMargin": 3,
+  "answerSeconds": 0,
+  "outOfTries": "loseTurn"
+ },
+ "players": [
+  {
+   "name": "random",
+   "bot": "random"
+  },
+  {
+   "name": "hunter",
+   "bot": "hunter"
+  },
+  {
+   "name": "tracker",
+   "bot": "tracker"
+  }
+ ],
+ "arena": false,
+ "leaderboard": [
+  {
+   "name": "tracker",
+   "games": 80,
+   "points": 64.75,
+   "percent": 80.9375,
+   "foggy": 80.9375,
+   "wins": 38,
+   "draws": 5,
+   "losses": 2,
+   "onMaterialWon": 31,
+   "onMaterialLost": 4,
+   "mates": 38,
+   "mated": 2,
+   "avgPlies": 112.725,
+   "illegalPerTurn": 0.5190349712262062,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0.2656042496679947,
+   "forfeitsPer100": 5.422753430721558,
+   "capturesPerGame": 10.675,
+   "secondsPerTurn": 0.02237295263390881,
+   "tokensIn": 0,
+   "tokensOut": 0,
+   "tokensThink": 0,
+   "costUsd": 0,
+   "calls": 0,
+   "turns": 4518,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "hunter": {
+     "games": 40,
+     "points": 29,
+     "percent": 72.5
+    },
+    "random": {
+     "games": 40,
+     "points": 35.75,
+     "percent": 89.375
+    }
+   },
+   "rating": 836,
+   "kind": "bot",
+   "reference": true,
+   "model": "",
+   "provider": "",
+   "effort": "",
+   "byMode": {
+    "easy": {
+     "name": "tracker",
+     "games": 40,
+     "points": 30,
+     "percent": 75,
+     "foggy": 75,
+     "wins": 13,
+     "draws": 5,
+     "losses": 2,
+     "onMaterialWon": 19,
+     "onMaterialLost": 1,
+     "mates": 13,
+     "mated": 2,
+     "avgPlies": 119.15,
+     "illegalPerTurn": 0.8612740989103101,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0.4191114836546521,
+     "forfeitsPer100": 0.2933780385582565,
+     "capturesPerGame": 12.15,
+     "secondsPerTurn": 0.02638097233864208,
+     "tokensIn": 0,
+     "tokensOut": 0,
+     "tokensThink": 0,
+     "costUsd": 0,
+     "calls": 0,
+     "turns": 2386,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "hunter": {
+       "games": 20,
+       "points": 12.75,
+       "percent": 63.75
+      },
+      "random": {
+       "games": 20,
+       "points": 17.25,
+       "percent": 86.25
+      }
+     }
+    },
+    "hard": {
+     "name": "tracker",
+     "games": 40,
+     "points": 34.75,
+     "percent": 86.875,
+     "foggy": 86.875,
+     "wins": 25,
+     "draws": 0,
+     "losses": 0,
+     "onMaterialWon": 12,
+     "onMaterialLost": 3,
+     "mates": 25,
+     "mated": 0,
+     "avgPlies": 106.3,
+     "illegalPerTurn": 0.13602251407129456,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0.09380863039399624,
+     "forfeitsPer100": 11.163227016885553,
+     "capturesPerGame": 9.2,
+     "secondsPerTurn": 0.017887429643527207,
+     "tokensIn": 0,
+     "tokensOut": 0,
+     "tokensThink": 0,
+     "costUsd": 0,
+     "calls": 0,
+     "turns": 2132,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "hunter": {
+       "games": 20,
+       "points": 16.25,
+       "percent": 81.25
+      },
+      "random": {
+       "games": 20,
+       "points": 18.5,
+       "percent": 92.5
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "hunter",
+   "games": 80,
+   "points": 39.25,
+   "percent": 49.0625,
+   "foggy": 49.0625,
+   "wins": 14,
+   "draws": 10,
+   "losses": 15,
+   "onMaterialWon": 20,
+   "onMaterialLost": 21,
+   "mates": 14,
+   "mated": 15,
+   "avgPlies": 129.5875,
+   "illegalPerTurn": 0.757236588189888,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0.2701659590891548,
+   "forfeitsPer100": 22.713238131995368,
+   "capturesPerGame": 8.325,
+   "secondsPerTurn": 0.008774218448475493,
+   "tokensIn": 0,
+   "tokensOut": 0,
+   "tokensThink": 0,
+   "costUsd": 0,
+   "calls": 0,
+   "turns": 5182,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "random": {
+     "games": 40,
+     "points": 28.25,
+     "percent": 70.625
+    },
+    "tracker": {
+     "games": 40,
+     "points": 11,
+     "percent": 27.5
+    }
+   },
+   "rating": 660,
+   "kind": "bot",
+   "reference": true,
+   "model": "",
+   "provider": "",
+   "effort": "",
+   "byMode": {
+    "easy": {
+     "name": "hunter",
+     "games": 40,
+     "points": 24.25,
+     "percent": 60.625,
+     "foggy": 60.625,
+     "wins": 13,
+     "draws": 7,
+     "losses": 3,
+     "onMaterialWon": 7,
+     "onMaterialLost": 10,
+     "mates": 13,
+     "mated": 3,
+     "avgPlies": 128.05,
+     "illegalPerTurn": 1.03862660944206,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0.3121342177136169,
+     "forfeitsPer100": 1.5996878657822864,
+     "capturesPerGame": 11.025,
+     "secondsPerTurn": 0.010458447132266874,
+     "tokensIn": 0,
+     "tokensOut": 0,
+     "tokensThink": 0,
+     "costUsd": 0,
+     "calls": 0,
+     "turns": 2563,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "random": {
+       "games": 20,
+       "points": 17,
+       "percent": 85
+      },
+      "tracker": {
+       "games": 20,
+       "points": 7.25,
+       "percent": 36.25
+      }
+     }
+    },
+    "hard": {
+     "name": "hunter",
+     "games": 40,
+     "points": 15,
+     "percent": 37.5,
+     "foggy": 37.5,
+     "wins": 1,
+     "draws": 3,
+     "losses": 12,
+     "onMaterialWon": 13,
+     "onMaterialLost": 11,
+     "mates": 1,
+     "mated": 12,
+     "avgPlies": 131.125,
+     "illegalPerTurn": 0.48186330660557464,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0.22909507445589922,
+     "forfeitsPer100": 43.37533409698358,
+     "capturesPerGame": 5.625,
+     "secondsPerTurn": 0.007126002290950745,
+     "tokensIn": 0,
+     "tokensOut": 0,
+     "tokensThink": 0,
+     "costUsd": 0,
+     "calls": 0,
+     "turns": 2619,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "random": {
+       "games": 20,
+       "points": 11.25,
+       "percent": 56.25
+      },
+      "tracker": {
+       "games": 20,
+       "points": 3.75,
+       "percent": 18.75
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "random",
+   "games": 80,
+   "points": 16,
+   "percent": 20,
+   "foggy": 20,
+   "wins": 1,
+   "draws": 7,
+   "losses": 36,
+   "onMaterialWon": 5,
+   "onMaterialLost": 31,
+   "mates": 1,
+   "mated": 36,
+   "avgPlies": 116.6875,
+   "illegalPerTurn": 0.8439914163090129,
+   "invalidPerTurn": 0,
+   "umpirePer100": 5,
+   "forfeitsPer100": 20.386266094420602,
+   "capturesPerGame": 5.2125,
+   "secondsPerTurn": 0.008976824034334764,
+   "tokensIn": 0,
+   "tokensOut": 0,
+   "tokensThink": 0,
+   "costUsd": 0,
+   "calls": 0,
+   "turns": 4660,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "hunter": {
+     "games": 40,
+     "points": 11.75,
+     "percent": 29.375
+    },
+    "tracker": {
+     "games": 40,
+     "points": 4.25,
+     "percent": 10.625
+    }
+   },
+   "rating": 500,
+   "kind": "bot",
+   "reference": true,
+   "model": "",
+   "provider": "",
+   "effort": "",
+   "byMode": {
+    "easy": {
+     "name": "random",
+     "games": 40,
+     "points": 5.75,
+     "percent": 14.375,
+     "foggy": 14.375,
+     "wins": 0,
+     "draws": 4,
+     "losses": 21,
+     "onMaterialWon": 0,
+     "onMaterialLost": 15,
+     "mates": 0,
+     "mated": 21,
+     "avgPlies": 110.65,
+     "illegalPerTurn": 1.1322463768115942,
+     "invalidPerTurn": 0,
+     "umpirePer100": 6.521739130434782,
+     "forfeitsPer100": 3.0344202898550723,
+     "capturesPerGame": 5.375,
+     "secondsPerTurn": 0.010815217391304349,
+     "tokensIn": 0,
+     "tokensOut": 0,
+     "tokensThink": 0,
+     "costUsd": 0,
+     "calls": 0,
+     "turns": 2208,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "hunter": {
+       "games": 20,
+       "points": 3,
+       "percent": 15
+      },
+      "tracker": {
+       "games": 20,
+       "points": 2.75,
+       "percent": 13.75
+      }
+     }
+    },
+    "hard": {
+     "name": "random",
+     "games": 40,
+     "points": 10.25,
+     "percent": 25.625,
+     "foggy": 25.625,
+     "wins": 1,
+     "draws": 3,
+     "losses": 15,
+     "onMaterialWon": 5,
+     "onMaterialLost": 16,
+     "mates": 1,
+     "mated": 15,
+     "avgPlies": 122.725,
+     "illegalPerTurn": 0.5844208809135399,
+     "invalidPerTurn": 0,
+     "umpirePer100": 3.6296900489396413,
+     "forfeitsPer100": 36.011419249592166,
+     "capturesPerGame": 5.05,
+     "secondsPerTurn": 0.00732137030995106,
+     "tokensIn": 0,
+     "tokensOut": 0,
+     "tokensThink": 0,
+     "costUsd": 0,
+     "calls": 0,
+     "turns": 2452,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "hunter": {
+       "games": 20,
+       "points": 8.75,
+       "percent": 43.75
+      },
+      "tracker": {
+       "games": 20,
+       "points": 1.5,
+       "percent": 7.5
+      }
+     }
+    }
+   }
+  }
+ ],
+ "errors": [],
+ "games": [
+  {
+   "id": "easy__hunter__random__1",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 75,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 36,
+    "b": 7
+   }
+  },
+  {
+   "id": "easy__hunter__random__10",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 23,
+    "b": 4
+   }
+  },
+  {
+   "id": "easy__hunter__random__2",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 23,
+    "b": 6
+   }
+  },
+  {
+   "id": "easy__hunter__random__3",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "stalemate",
+   "adjudicated": false,
+   "plies": 77,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 47,
+    "b": 1
+   }
+  },
+  {
+   "id": "easy__hunter__random__4",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 21,
+    "b": 9
+   }
+  },
+  {
+   "id": "easy__hunter__random__5",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 119,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 31,
+    "b": 3
+   }
+  },
+  {
+   "id": "easy__hunter__random__6",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 9,
+    "b": 2
+   }
+  },
+  {
+   "id": "easy__hunter__random__7",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 18,
+    "b": 6
+   }
+  },
+  {
+   "id": "easy__hunter__random__8",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 85,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 25,
+    "b": 4
+   }
+  },
+  {
+   "id": "easy__hunter__random__9",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 123,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 57,
+    "b": 4
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__1",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 12,
+    "b": 16
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__10",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "stalemate",
+   "adjudicated": false,
+   "plies": 106,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 0,
+    "b": 10
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__2",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 9
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__3",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 3,
+    "b": 11
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__4",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 86,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 20
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__5",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 6
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__6",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 10
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__7",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 9
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__8",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 51,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 23,
+    "b": 14
+   }
+  },
+  {
+   "id": "easy__hunter__tracker__9",
+   "mode": "easy",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 7
+   }
+  },
+  {
+   "id": "easy__random__hunter__1",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 40,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 22,
+    "b": 27
+   }
+  },
+  {
+   "id": "easy__random__hunter__10",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 96,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 11,
+    "b": 43
+   }
+  },
+  {
+   "id": "easy__random__hunter__2",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 7,
+    "b": 41
+   }
+  },
+  {
+   "id": "easy__random__hunter__3",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 118,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 3,
+    "b": 55
+   }
+  },
+  {
+   "id": "easy__random__hunter__4",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 96,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 8,
+    "b": 37
+   }
+  },
+  {
+   "id": "easy__random__hunter__5",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 80,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 17,
+    "b": 39
+   }
+  },
+  {
+   "id": "easy__random__hunter__6",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 68,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 13,
+    "b": 31
+   }
+  },
+  {
+   "id": "easy__random__hunter__7",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 160,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 5,
+    "b": 5
+   }
+  },
+  {
+   "id": "easy__random__hunter__8",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 150,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 0,
+    "b": 59
+   }
+  },
+  {
+   "id": "easy__random__hunter__9",
+   "mode": "easy",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "stalemate",
+   "adjudicated": false,
+   "plies": 144,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 1,
+    "b": 39
+   }
+  },
+  {
+   "id": "easy__random__tracker__1",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 28,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 29,
+    "b": 38
+   }
+  },
+  {
+   "id": "easy__random__tracker__10",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 1,
+    "b": 9
+   }
+  },
+  {
+   "id": "easy__random__tracker__2",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 118,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 5,
+    "b": 20
+   }
+  },
+  {
+   "id": "easy__random__tracker__3",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": null,
+   "reason": "stalemate",
+   "adjudicated": false,
+   "plies": 100,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 0,
+    "b": 28
+   }
+  },
+  {
+   "id": "easy__random__tracker__4",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 20,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 37,
+    "b": 39
+   }
+  },
+  {
+   "id": "easy__random__tracker__5",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 26,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 29,
+    "b": 36
+   }
+  },
+  {
+   "id": "easy__random__tracker__6",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 44,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 15,
+    "b": 46
+   }
+  },
+  {
+   "id": "easy__random__tracker__7",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 3,
+    "b": 13
+   }
+  },
+  {
+   "id": "easy__random__tracker__8",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 10
+   }
+  },
+  {
+   "id": "easy__random__tracker__9",
+   "mode": "easy",
+   "white": "random",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 20
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__1",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 113,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 16,
+    "b": 3
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__10",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 0,
+    "b": 22
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__2",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 160,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 5,
+    "b": 3
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__3",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 160,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 21,
+    "b": 21
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__4",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 21,
+    "b": 1
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__5",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 42,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 21,
+    "b": 20
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__6",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 13,
+    "b": 1
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__7",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 93,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 21,
+    "b": 2
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__8",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 7,
+    "b": 0
+   }
+  },
+  {
+   "id": "easy__tracker__hunter__9",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 160,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 2,
+    "b": 3
+   }
+  },
+  {
+   "id": "easy__tracker__random__1",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 20,
+    "b": 5
+   }
+  },
+  {
+   "id": "easy__tracker__random__10",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 37,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 32,
+    "b": 11
+   }
+  },
+  {
+   "id": "easy__tracker__random__2",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 61,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 37,
+    "b": 9
+   }
+  },
+  {
+   "id": "easy__tracker__random__3",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 37,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 47,
+    "b": 16
+   }
+  },
+  {
+   "id": "easy__tracker__random__4",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 27,
+    "b": 1
+   }
+  },
+  {
+   "id": "easy__tracker__random__5",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 11,
+    "b": 0
+   }
+  },
+  {
+   "id": "easy__tracker__random__6",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 28,
+    "b": 0
+   }
+  },
+  {
+   "id": "easy__tracker__random__7",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 11,
+    "b": 3
+   }
+  },
+  {
+   "id": "easy__tracker__random__8",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 65,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 31,
+    "b": 11
+   }
+  },
+  {
+   "id": "easy__tracker__random__9",
+   "mode": "easy",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 59,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 28,
+    "b": 3
+   }
+  },
+  {
+   "id": "hard__hunter__random__1",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": false,
+   "plies": 33,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 39,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__hunter__random__10",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 30,
+    "b": 19
+   }
+  },
+  {
+   "id": "hard__hunter__random__2",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 31,
+    "b": 17
+   }
+  },
+  {
+   "id": "hard__hunter__random__3",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 23,
+    "b": 11
+   }
+  },
+  {
+   "id": "hard__hunter__random__4",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 15,
+    "b": 27
+   }
+  },
+  {
+   "id": "hard__hunter__random__5",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 25,
+    "b": 4
+   }
+  },
+  {
+   "id": "hard__hunter__random__6",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": false,
+   "plies": 130,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 37,
+    "b": 35
+   }
+  },
+  {
+   "id": "hard__hunter__random__7",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": false,
+   "plies": 160,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 29,
+    "b": 29
+   }
+  },
+  {
+   "id": "hard__hunter__random__8",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 27,
+    "b": 36
+   }
+  },
+  {
+   "id": "hard__hunter__random__9",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 32,
+    "b": 26
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__1",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 98,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 7,
+    "b": 21
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__10",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": true,
+   "plies": 89,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 26,
+    "b": 17
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__2",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 15,
+    "b": 6
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__3",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": true,
+   "plies": 130,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 3,
+    "b": 23
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__4",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 5,
+    "b": 23
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__5",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 18,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 38,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__6",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 3,
+    "b": 27
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__7",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 8,
+    "b": 19
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__8",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 20,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 38,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__hunter__tracker__9",
+   "mode": "hard",
+   "white": "hunter",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 152,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 4,
+    "b": 12
+   }
+  },
+  {
+   "id": "hard__random__hunter__1",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 150,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 17,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__random__hunter__10",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 27,
+    "b": 10
+   }
+  },
+  {
+   "id": "hard__random__hunter__2",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 7,
+    "b": 18
+   }
+  },
+  {
+   "id": "hard__random__hunter__3",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 6,
+    "b": 21
+   }
+  },
+  {
+   "id": "hard__random__hunter__4",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 21,
+    "b": 10
+   }
+  },
+  {
+   "id": "hard__random__hunter__5",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 107,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 37,
+    "b": 31
+   }
+  },
+  {
+   "id": "hard__random__hunter__6",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": true,
+   "plies": 131,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 30,
+    "b": 34
+   }
+  },
+  {
+   "id": "hard__random__hunter__7",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 27,
+    "b": 30
+   }
+  },
+  {
+   "id": "hard__random__hunter__8",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 24,
+    "b": 30
+   }
+  },
+  {
+   "id": "hard__random__hunter__9",
+   "mode": "hard",
+   "white": "random",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 31,
+    "b": 15
+   }
+  },
+  {
+   "id": "hard__random__tracker__1",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 140,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 12,
+    "b": 26
+   }
+  },
+  {
+   "id": "hard__random__tracker__10",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 132,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 6,
+    "b": 28
+   }
+  },
+  {
+   "id": "hard__random__tracker__2",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 16,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 35,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__random__tracker__3",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 56,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 17,
+    "b": 37
+   }
+  },
+  {
+   "id": "hard__random__tracker__4",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 142,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 2,
+    "b": 32
+   }
+  },
+  {
+   "id": "hard__random__tracker__5",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 2,
+    "b": 13
+   }
+  },
+  {
+   "id": "hard__random__tracker__6",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 16,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 38,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__random__tracker__7",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 34,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 22,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__random__tracker__8",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 20,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 37,
+    "b": 39
+   }
+  },
+  {
+   "id": "hard__random__tracker__9",
+   "mode": "hard",
+   "white": "random",
+   "black": "tracker",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 148,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 10,
+    "b": 35
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__1",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 143,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 14,
+    "b": 17
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__10",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 75,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 25,
+    "b": 19
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__2",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 22,
+    "b": 11
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__3",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 19,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 39,
+    "b": 38
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__4",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.25,
+    "b": 0.75
+   },
+   "material": {
+    "w": 6,
+    "b": 13
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__5",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 123,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 19,
+    "b": 2
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__6",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 26,
+    "b": 6
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__7",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 137,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 27,
+    "b": 2
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__8",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 151,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 24,
+    "b": 1
+   }
+  },
+  {
+   "id": "hard__tracker__hunter__9",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "hunter",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 19,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 36,
+    "b": 32
+   }
+  },
+  {
+   "id": "hard__tracker__random__1",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 145,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 15,
+    "b": 0
+   }
+  },
+  {
+   "id": "hard__tracker__random__10",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 18,
+    "b": 9
+   }
+  },
+  {
+   "id": "hard__tracker__random__2",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 65,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 36,
+    "b": 13
+   }
+  },
+  {
+   "id": "hard__tracker__random__3",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 65,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 29,
+    "b": 15
+   }
+  },
+  {
+   "id": "hard__tracker__random__4",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": true,
+   "plies": 147,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 25,
+    "b": 1
+   }
+  },
+  {
+   "id": "hard__tracker__random__5",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 25,
+    "b": 0
+   }
+  },
+  {
+   "id": "hard__tracker__random__6",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 20,
+    "b": 1
+   }
+  },
+  {
+   "id": "hard__tracker__random__7",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 17,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 38,
+    "b": 35
+   }
+  },
+  {
+   "id": "hard__tracker__random__8",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 15,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 39,
+    "b": 38
+   }
+  },
+  {
+   "id": "hard__tracker__random__9",
+   "mode": "hard",
+   "white": "tracker",
+   "black": "random",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 160,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 19,
+    "b": 3
+   }
+  }
+ ]
+}
