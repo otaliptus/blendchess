@@ -1,0 +1,364 @@
+/* Foggy Bench results page. Everything else comes from the game's style.css. */
+
+.bench {
+  max-width: 1180px;
+  margin: 0 auto;
+  width: 100%;
+}
+.bench a.brand,
+.bench a.chip-btn {
+  text-decoration: none;
+  display: inline-block;
+}
+.bench-logo {
+  font-size: clamp(22px, 6vw, 52px);
+}
+.bench-panel {
+  margin: 12px 4px;
+}
+.bench-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.bench-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.bench-select {
+  font-family: 'VT323', ui-monospace, monospace;
+  font-size: 20px;
+  color: var(--text);
+  background: var(--well);
+  border: 0;
+  padding: 6px 10px;
+  box-shadow: 0 0 0 4px var(--ink);
+  max-width: 100%;
+}
+.bench-tabs {
+  display: flex;
+  gap: 4px;
+  margin: 0 0 10px;
+}
+.bench-controls .bench-tabs {
+  margin: 0;
+}
+.bench-tabs .tab {
+  flex: 0 0 auto;
+  padding: 8px 10px;
+}
+.bench-scroll {
+  overflow-x: auto;
+  background: var(--well);
+  box-shadow: 0 0 0 4px var(--ink);
+}
+.bench-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 880px;
+  font-size: 20px;
+}
+.bench-table th {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  line-height: 1.5;
+  color: var(--accent-2);
+  text-align: right;
+  padding: 10px 8px;
+  white-space: normal;
+  max-width: 96px;
+  vertical-align: bottom;
+}
+.bench-table td {
+  text-align: right;
+  padding: 6px 8px;
+  white-space: nowrap;
+  border-top: 2px solid var(--panel);
+  font-variant-numeric: tabular-nums;
+}
+.bench-table .left {
+  text-align: left;
+}
+.bench-table tr.reference td {
+  color: var(--muted);
+}
+.bench-table td.score {
+  color: var(--warn);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+}
+.bench-table td small {
+  color: var(--muted);
+  font-size: 16px;
+}
+.bench-tag {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: var(--ink);
+  background: var(--muted);
+  padding: 2px 4px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+.bench-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, 2fr);
+  gap: 0;
+  align-items: start;
+}
+.bench-games {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 620px;
+  overflow-y: auto;
+  background: var(--well);
+  box-shadow: 0 0 0 4px var(--ink);
+}
+.bench-game {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-top: 2px solid var(--panel);
+  background: none;
+  color: var(--text);
+  text-align: left;
+  font-family: 'VT323', ui-monospace, monospace;
+  font-size: 19px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.bench-game:hover,
+.bench-game[aria-current='true'] {
+  background: var(--panel-2);
+}
+.bench-game .result {
+  color: var(--warn);
+  float: right;
+  margin-left: 8px;
+}
+.bench-game small {
+  display: block;
+  color: var(--muted);
+  font-size: 16px;
+}
+.bench-replay {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.bench-frame {
+  --board-size: min(420px, calc(100vw - 72px));
+  flex: 0 0 auto;
+}
+.bench-side {
+  flex: 1 1 240px;
+  min-width: 0;
+  padding-left: 10px;
+}
+.bench-side .replay-bar {
+  margin: 0 0 10px;
+}
+.bench-turn {
+  min-height: 92px;
+  background: var(--well);
+  box-shadow: 0 0 0 4px var(--ink);
+  padding: 8px 10px;
+  margin: 0 4px 12px;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+.bench-turn .who {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  color: var(--accent);
+  margin: 0 0 6px;
+}
+.bench-turn p {
+  margin: 0 0 4px;
+}
+.bench-turn .refused {
+  color: var(--bad);
+}
+.bench-turn .notes {
+  color: var(--muted);
+}
+.bench-plies {
+  max-height: 300px;
+  margin: 0 4px;
+}
+.bench-about p {
+  margin: 0 0 10px;
+}
+.bench .sq.last {
+  box-shadow: inset 0 0 0 4px var(--hl);
+}
+.bench .sq.took {
+  box-shadow: inset 0 0 0 4px var(--bad);
+}
+
+@media (max-width: 820px) {
+  .bench-grid {
+    grid-template-columns: 1fr;
+  }
+  .bench-games {
+    max-height: 260px;
+  }
+}
+
+.bench .replay-bar {
+  flex-wrap: nowrap;
+  gap: 4px;
+  justify-content: space-between;
+  padding-right: 6px;
+}
+.bench .replay-bar .replay-label {
+  min-width: 0;
+  flex: 1 1 auto;
+  font-size: 9px;
+  white-space: nowrap;
+}
+.bench .replay-bar .px-btn.small {
+  white-space: nowrap;
+  flex: 0 0 auto;
+  min-width: 34px;
+  padding-left: 6px;
+  padding-right: 6px;
+}
+
+/* Arena matrix: one row and one column per player. */
+.bench-progress {
+  margin: 0 0 6px;
+  color: var(--good);
+}
+.bench-live {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.bench-live li {
+  background: var(--well);
+  box-shadow: 0 0 0 2px var(--ink);
+  padding: 2px 8px;
+  font-size: 17px;
+  white-space: nowrap;
+}
+.bench-live li small {
+  color: var(--muted);
+}
+.bench-matrix tr.waiting td {
+  color: var(--muted);
+}
+.bench-matrix {
+  min-width: 0;
+  width: auto;
+}
+.bench-matrix th,
+.bench-matrix td {
+  text-align: center;
+  padding: 4px 6px;
+}
+.bench-matrix td.left {
+  padding-right: 14px;
+}
+.bench-matrix td.cell {
+  min-width: 44px;
+  padding: 0;
+  border-left: 2px solid var(--panel);
+}
+.bench-matrix td.cell button {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+.bench-matrix td.cell button:hover {
+  outline: 2px solid var(--hl);
+  outline-offset: -2px;
+}
+.bench-matrix td.cell.win {
+  color: var(--good);
+  background: color-mix(in srgb, var(--good) 16%, transparent);
+}
+.bench-matrix td.cell.loss {
+  color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 14%, transparent);
+}
+.bench-matrix td.cell.even {
+  color: var(--warn);
+}
+.bench-matrix td.cell.self {
+  color: var(--panel-2);
+}
+.bench-table td.bad {
+  color: var(--bad);
+}
+
+/* Autoplay row of the replay: PLAY / PAUSE and the speed */
+.bench .replay-bar.replay-auto {
+  justify-content: flex-start;
+  gap: 10px;
+  align-items: center;
+}
+.bench .replay-auto .px-btn.small {
+  min-width: 64px;
+}
+.bench .replay-auto .px-btn.small[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--well);
+}
+.bench .replay-speed {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 9px;
+}
+.bench .replay-speed select {
+  font: inherit;
+  font-size: 11px;
+  padding: 3px 6px;
+  background: var(--well);
+  color: inherit;
+  border: 0;
+  box-shadow: 0 0 0 3px var(--ink);
+}
+
+/* Games in play that can be watched: the chip is a button */
+.bench-live li.watch {
+  padding: 0;
+}
+.bench-live li.watch button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.bench-live li.watch button:hover,
+.bench-live li.watch button[aria-current="true"] {
+  background: var(--ink);
+}
+.bench-live li.watch button::before {
+  content: "\25B6  ";
+  color: var(--good);
+  font-size: 11px;
+}
+.live-badge {
+  background: var(--good);
+  color: #000;
+  padding: 0 6px;
+  font-size: 0.8em;
+}
