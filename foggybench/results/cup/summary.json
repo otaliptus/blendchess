@@ -1,0 +1,559 @@
+{
+ "name": "cup",
+ "title": "Foggy Cup 1",
+ "updatedAt": 1796827842673,
+ "progress": {
+  "scheduled": 12,
+  "played": 6,
+  "left": 2,
+  "running": [],
+  "upcoming": [
+   {
+    "id": "easy__opus-5.5__gpt-6.2-sol__1",
+    "mode": "easy",
+    "white": "opus-5.5",
+    "black": "gpt-6.2-sol",
+    "round": 6
+   },
+   {
+    "id": "easy__gpt-6.2-sol__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "gpt-6.2-astra",
+    "round": 5
+   }
+  ],
+  "parked": {}
+ },
+ "modes": [
+  "easy"
+ ],
+ "gamesPerPairing": 2,
+ "schedule": "arena",
+ "limits": {
+  "maxPlies": 100,
+  "maxIllegalPerTurn": 5,
+  "maxInvalidPerTurn": 3,
+  "adjudicationMargin": 3,
+  "answerSeconds": 600,
+  "outOfTries": "loseTurn"
+ },
+ "rules": "You are playing a game of Blendchess as WHITE. Blendchess is chess in which each player sees only their own pieces (the game also known as Kriegspiel). An umpire sees the whole board. The umpire plays your moves, refuses the ones that are illegal, and tells each player a few facts about what happened.\n\nTHE BOARD\n- The pieces, the starting position and the rules are those of chess. Check, checkmate, stalemate, castling, en passant and promotion all apply.\n- You are shown your own pieces and never an enemy piece. Where the enemy pieces are is for you to work out from what the umpire tells you.\n\nWHAT THE UMPIRE TELLS YOU\n- That your opponent has moved. Never which piece moved or where it went.\n- Every capture, and the square it happened on. If one of your pieces was taken, you are told which piece. If you took a piece, you are not told what it was. For an en passant capture the square is the one the captured pawn stood on.\n- That you are in check, and the direction the check comes from: along the file, along the rank, along a diagonal, or from a knight. A check by a pawn counts as diagonal. Two directions mean a double check. Your opponent is not told that they gave check.\n- Every time your opponent attempted an illegal move. You are not told which move it was.\nYour opponent is told the same things about you. So each illegal move you attempt tells them that you ran into something.\n\nYOUR TURN\n- You answer with one move, written as its start square and its end square: e2e4. To castle, give the move of the king: e1g1 or e1c1. A pawn that reaches the last rank becomes a queen unless you add the letter of another piece: e7e8n (q, r, b or n).\n- You may attempt any move your piece could make on a board that held only your own pieces, and any diagonal capture by a pawn. The message of each turn lists all of these moves.\n- Moving a piece onto a square where an enemy piece stands captures it. That is how you take pieces you cannot see. A pawn captures only diagonally.\n- The umpire checks your move against the real position. If it is legal there, it is played and your turn is over.\n- If it is illegal there, the umpire refuses it and nothing changes on the board. It is still your turn. You are told that the move was illegal, and you choose a different move.\n- You have 5 attempts per turn. If all 5 are illegal, you lose the turn: no move is made and your opponent moves next. The one exception is when you are in check: you cannot pass then, so the umpire plays a random legal move for you.\n- An answer that is not one of the listed moves (no MOVE line, a start square without a piece of yours, a move that piece cannot make, one of your own pieces in the way) never reaches the umpire. You are told what was wrong and asked again. It does not use up an attempt, but 3 such answers in one turn end the turn in the same way as running out of attempts.\n\nWHY A MOVE CAN BE ILLEGAL\nThe umpire says only that a move is illegal, never why. These are the possible reasons:\n- An enemy piece you cannot see is in the way: on the path of your rook, bishop or queen, in front of your pawn (a pawn never advances onto or over an occupied square), or between your king and your rook when you castle.\n- Your pawn tried to capture diagonally and no enemy piece stands there to be taken.\n- The move would leave your own king in check: the piece you moved was shielding the king, the king would step onto an attacked square, or you are in check and the move does not end the check.\n- You tried to castle while in check, or the king would cross a square that an enemy piece attacks.\nSo an illegal move is information about the hidden position: use it. A move that was illegal stays illegal for the rest of that turn, so do not repeat it.\n\nHOW THE GAME ENDS\n- Checkmate wins the game. Stalemate is a draw, and so is a position in which neither side has enough pieces left to mate.\n- The game stops after 50 moves by each side (a lost turn counts as a move). It also stops on the 50-move rule and when the same position has come up five times.\n- A game that stops in one of these ways is decided on material (pawn 1, knight 3, bishop 3, rook 5, queen 9): the side that is ahead by 3 points or more gets three quarters of a point and the other side one quarter. With a smaller difference it is a draw.\n- You may give up the game by answering \"MOVE: resign\".\n\nTHE CLOCK\n- Your answer has to arrive within 10 minutes. A later answer is not read and counts as an answer that is not a move.\n\nWHAT YOU REMEMBER\n- Every turn reaches you as a new message, and you remember nothing of your earlier turns. All you know is in the message: the record of the game as the umpire told it to you, your pieces, and the notes you wrote on your last turn.\n- So write into your NOTES line what you have worked out about the enemy position and what you plan. It is the only thing you can hand on to yourself.\n\nHOW TO ANSWER\nThink as much as you need inside the clock. Then end your answer with these lines and nothing after them:\nNOTES: <one line, at most 1000 characters, for yourself on your next turn>\nMOVE: <your move, for example e2e4>",
+ "players": [
+  {
+   "name": "gpt-6.2-sol",
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "high"
+  },
+  {
+   "name": "gpt-6.2-astra",
+   "provider": "codex",
+   "model": "gpt-6.2-astra",
+   "effort": "high"
+  },
+  {
+   "name": "opus-5.5",
+   "provider": "claude-cli",
+   "model": "claude-opus-5-5",
+   "effort": "high"
+  },
+  {
+   "name": "sonnet-5.5",
+   "provider": "claude-cli",
+   "model": "claude-sonnet-5-5",
+   "effort": "high"
+  }
+ ],
+ "arena": true,
+ "leaderboard": [
+  {
+   "name": "opus-5.5",
+   "games": 4,
+   "points": 4,
+   "percent": 100,
+   "foggy": null,
+   "wins": 4,
+   "draws": 0,
+   "losses": 0,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 4,
+   "mated": 0,
+   "avgPlies": 82.75,
+   "illegalPerTurn": 0.3313253012048193,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 12.25,
+   "secondsPerTurn": 16.6100843373494,
+   "tokensIn": 868620,
+   "tokensOut": 232140,
+   "tokensThink": 155027,
+   "costUsd": 11.5452512,
+   "calls": 221,
+   "turns": 166,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "gpt-6.2-astra": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "gpt-6.2-sol": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    }
+   },
+   "rating": 1227,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-opus-5-5",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "opus-5.5",
+     "games": 4,
+     "points": 4,
+     "percent": 100,
+     "foggy": null,
+     "wins": 4,
+     "draws": 0,
+     "losses": 0,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 4,
+     "mated": 0,
+     "avgPlies": 82.75,
+     "illegalPerTurn": 0.3313253012048193,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 12.25,
+     "secondsPerTurn": 16.6100843373494,
+     "tokensIn": 868620,
+     "tokensOut": 232140,
+     "tokensThink": 155027,
+     "costUsd": 11.5452512,
+     "calls": 221,
+     "turns": 166,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "gpt-6.2-sol": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "sonnet-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "gpt-6.2-astra",
+   "games": 3,
+   "points": 1.75,
+   "percent": 58.333333333333336,
+   "foggy": null,
+   "wins": 1,
+   "draws": 0,
+   "losses": 1,
+   "onMaterialWon": 1,
+   "onMaterialLost": 0,
+   "mates": 1,
+   "mated": 1,
+   "avgPlies": 78.66666666666667,
+   "illegalPerTurn": 0.8305084745762712,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0.847457627118644,
+   "capturesPerGame": 11.333333333333334,
+   "secondsPerTurn": 25.942,
+   "tokensIn": 1625405,
+   "tokensOut": 52020,
+   "tokensThink": 35521,
+   "costUsd": 0,
+   "calls": 215,
+   "turns": 118,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "opus-5.5": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 1.75,
+     "percent": 87.5
+    }
+   },
+   "rating": 1014,
+   "kind": "model",
+   "reference": false,
+   "model": "gpt-6.2-astra",
+   "provider": "codex",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "gpt-6.2-astra",
+     "games": 3,
+     "points": 1.75,
+     "percent": 58.333333333333336,
+     "foggy": null,
+     "wins": 1,
+     "draws": 0,
+     "losses": 1,
+     "onMaterialWon": 1,
+     "onMaterialLost": 0,
+     "mates": 1,
+     "mated": 1,
+     "avgPlies": 78.66666666666667,
+     "illegalPerTurn": 0.8305084745762712,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0.847457627118644,
+     "capturesPerGame": 11.333333333333334,
+     "secondsPerTurn": 25.942,
+     "tokensIn": 1625405,
+     "tokensOut": 52020,
+     "tokensThink": 35521,
+     "costUsd": 0,
+     "calls": 215,
+     "turns": 118,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "opus-5.5": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "sonnet-5.5": {
+       "games": 2,
+       "points": 1.75,
+       "percent": 87.5
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "sonnet-5.5",
+   "games": 4,
+   "points": 0.25,
+   "percent": 6.25,
+   "foggy": null,
+   "wins": 0,
+   "draws": 0,
+   "losses": 3,
+   "onMaterialWon": 0,
+   "onMaterialLost": 1,
+   "mates": 0,
+   "mated": 3,
+   "avgPlies": 75.25,
+   "illegalPerTurn": 0.1,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 6.75,
+   "secondsPerTurn": 10.867973333333333,
+   "tokensIn": 636342,
+   "tokensOut": 169254,
+   "tokensThink": 123479,
+   "costUsd": 4.2148854,
+   "calls": 165,
+   "turns": 150,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 0.25,
+     "percent": 12.5
+    },
+    "opus-5.5": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    }
+   },
+   "rating": 831,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-sonnet-5-5",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "sonnet-5.5",
+     "games": 4,
+     "points": 0.25,
+     "percent": 6.25,
+     "foggy": null,
+     "wins": 0,
+     "draws": 0,
+     "losses": 3,
+     "onMaterialWon": 0,
+     "onMaterialLost": 1,
+     "mates": 0,
+     "mated": 3,
+     "avgPlies": 75.25,
+     "illegalPerTurn": 0.1,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 6.75,
+     "secondsPerTurn": 10.867973333333333,
+     "tokensIn": 636342,
+     "tokensOut": 169254,
+     "tokensThink": 123479,
+     "costUsd": 4.2148854,
+     "calls": 165,
+     "turns": 150,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 2,
+       "points": 0.25,
+       "percent": 12.5
+      },
+      "opus-5.5": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "gpt-6.2-sol",
+   "games": 1,
+   "points": 0,
+   "percent": 0,
+   "foggy": null,
+   "wins": 0,
+   "draws": 0,
+   "losses": 1,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 0,
+   "mated": 1,
+   "avgPlies": 82,
+   "illegalPerTurn": 0.4146341463414634,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 11,
+   "secondsPerTurn": 62.02224390243902,
+   "tokensIn": 435443,
+   "tokensOut": 112067,
+   "tokensThink": 103542,
+   "costUsd": 0,
+   "calls": 58,
+   "turns": 41,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "opus-5.5": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    }
+   },
+   "rating": 943,
+   "kind": "model",
+   "reference": false,
+   "model": "gpt-6.2-sol",
+   "provider": "codex",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "gpt-6.2-sol",
+     "games": 1,
+     "points": 0,
+     "percent": 0,
+     "foggy": null,
+     "wins": 0,
+     "draws": 0,
+     "losses": 1,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 0,
+     "mated": 1,
+     "avgPlies": 82,
+     "illegalPerTurn": 0.4146341463414634,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 11,
+     "secondsPerTurn": 62.02224390243902,
+     "tokensIn": 435443,
+     "tokensOut": 112067,
+     "tokensThink": 103542,
+     "costUsd": 0,
+     "calls": 58,
+     "turns": 41,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "opus-5.5": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      }
+     }
+    },
+    "hard": null
+   }
+  }
+ ],
+ "errors": [],
+ "games": [
+  {
+   "id": "easy__gpt-6.2-astra__opus-5.5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "opus-5.5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 92,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 0,
+    "b": 22
+   },
+   "round": 1,
+   "seconds": 2143
+  },
+  {
+   "id": "easy__gpt-6.2-astra__sonnet-5.5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "sonnet-5.5",
+   "winner": null,
+   "reason": "plyLimit",
+   "adjudicated": true,
+   "plies": 100,
+   "points": {
+    "w": 0.75,
+    "b": 0.25
+   },
+   "material": {
+    "w": 26,
+    "b": 6
+   },
+   "round": 6,
+   "seconds": 1761
+  },
+  {
+   "id": "easy__gpt-6.2-sol__opus-5.5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-sol",
+   "black": "opus-5.5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 82,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 8,
+    "b": 16
+   },
+   "round": 3,
+   "seconds": 3131
+  },
+  {
+   "id": "easy__opus-5.5__sonnet-5.5__1",
+   "mode": "easy",
+   "white": "opus-5.5",
+   "black": "sonnet-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 85,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 26,
+    "b": 2
+   },
+   "round": 2,
+   "seconds": 1190
+  },
+  {
+   "id": "easy__sonnet-5.5__gpt-6.2-astra__1",
+   "mode": "easy",
+   "white": "sonnet-5.5",
+   "black": "gpt-6.2-astra",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 44,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 9,
+    "b": 31
+   },
+   "round": 3,
+   "seconds": 852
+  },
+  {
+   "id": "easy__sonnet-5.5__opus-5.5__1",
+   "mode": "easy",
+   "white": "sonnet-5.5",
+   "black": "opus-5.5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 72,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 7,
+    "b": 28
+   },
+   "round": 5,
+   "seconds": 915
+  }
+ ],
+ "snapshot": true
+}

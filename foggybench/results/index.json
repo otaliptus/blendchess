@@ -1,9 +1,17 @@
 {
  "runs": [
   {
+   "name": "cup",
+   "title": "Foggy Cup 1",
+   "updatedAt": 1796827842673,
+   "games": 6,
+   "players": 4,
+   "schedule": "arena"
+  },
+  {
    "name": "arena",
-   "updatedAt": 1796775640946,
-   "games": 30,
+   "updatedAt": 1796823005093,
+   "games": 68,
    "players": 16,
    "schedule": "arena"
   },
