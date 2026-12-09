@@ -624,6 +624,15 @@ h3 {
   text-transform: none;
 }
 
+.matrix .col-num,
+.matrix:not(.named) .col-name {
+  display: none;
+}
+
+.matrix:not(.named) .col-num {
+  display: inline;
+}
+
 .matrix td.cell {
   padding: 5px;
   text-align: center;
@@ -1239,7 +1248,7 @@ h3 {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 960px) {
   /* The statistics table turns into one block per player: label on the left, value on the right. */
   .stats thead {
     display: none;
@@ -1252,8 +1261,8 @@ h3 {
 
   .stats tr {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 16px;
+    grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+    gap: 0 20px;
     padding: 10px 0;
     border-bottom: 1px solid var(--line);
   }
@@ -1268,15 +1277,17 @@ h3 {
     gap: 10px;
     padding: 4px 0;
     border: 0;
-    white-space: normal;
+    white-space: nowrap;
     text-align: right;
   }
 
   .stats td::before {
     content: attr(data-label);
+    min-width: 0;
     color: var(--faint);
     font-size: 12px;
     line-height: 1.3;
+    white-space: normal;
     text-align: left;
   }
 
@@ -1287,6 +1298,51 @@ h3 {
 
   .stats td.left::before {
     content: none;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Narrow tables: no brackets in the standings, and names may wrap. */
+  .standings td small {
+    display: none;
+  }
+
+  .player-name,
+  .player-sub,
+  .matrix td.left {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  /* The head-to-head table: numbered columns, the games count under the points. */
+  .matrix .col-name,
+  .matrix .col-points {
+    display: none;
+  }
+
+  .matrix .col-num {
+    display: inline;
+  }
+
+  .matrix td.cell {
+    padding: 2px;
+  }
+
+  .matrix .player-name {
+    font-size: 14px;
+  }
+
+  .matrix td.cell button {
+    min-width: 36px;
+    min-height: 46px;
+    padding: 2px;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .matrix td.cell button small {
+    display: block;
+    font-size: 11px;
   }
 }
 
@@ -1371,10 +1427,6 @@ h3 {
 }
 
 @media (max-width: 340px) {
-  .stats tr {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .standings td.pts {
     font-size: 16px;
   }
