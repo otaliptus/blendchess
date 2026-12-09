@@ -231,9 +231,8 @@
           el('span', { class: 'share-bar', 'aria-hidden': 'true' }, el('span', { style: `width:${Math.round(part.percent || 0)}%` })),
           `${fixed(part.percent, 0)}%`)));
     }));
-    const anyMaterial = rows.some(({ part }) => part && (part.onMaterialWon || part.onMaterialLost));
     $('standingsNote').textContent = rows.length
-      ? `Points: 1 for a win by checkmate, ½ for a draw.${anyMaterial ? ' “mat.” marks games decided on material at the move limit: ¾ for the side ahead, ¼ for the other.' : ' A game that reaches the move limit is decided on material: ¾ for the side ahead, ¼ for the other.'}`
+      ? 'Points: 1 for a win by checkmate, ½ for a draw. A game that reaches the move limit is decided on material: ¾ for the side that is ahead, ¼ for the other. Those games are counted with the wins and losses here.'
       : '';
   }
 
@@ -249,7 +248,7 @@
       ['Seconds per turn', '', 'Time a turn took, all its attempts together'],
       ['Thinking tokens per turn', '', 'Reasoning tokens per turn, where the model\'s program reports them'],
       ['Moves per game', '', 'Average length of the player\'s games, in moves by each side'],
-      ['Mates given', '', 'Games the player won by checkmate'],
+      ['Wins by mate / on material', '', 'Games the player won by checkmate, and games it won on material at the move limit'],
       ['Answers discarded', '', 'Answers thrown away because the model reached for a tool'],
     ];
     table.querySelector('thead tr').replaceChildren(...heads.map(([text, cls, title]) => el('th', { class: cls || null, title: title || null, scope: 'col', text })));
@@ -265,7 +264,7 @@
         bot ? '–' : fixed(part.secondsPerTurn, 0),
         bot || !part.tokensThink ? '–' : Math.round(part.tokensThink / turns).toLocaleString('en'),
         fixed((part.avgPlies || 0) / 2, 0),
-        String(part.mates || 0),
+        `${part.mates || 0} / ${part.onMaterialWon || 0}`,
         bot ? '–' : String(part.violations || 0),
       ];
       return el('tr', {}, playerCell(row),
@@ -282,14 +281,16 @@
     panel.classList.toggle('hidden', !show);
     if (!show) return;
     const rows = rankedRows();
-    // With a handful of players the columns carry names; with many, the numbers of the rows.
-    const named = rows.length <= 6;
+    // With a handful of players the columns carry names; with many, and on a small screen, the
+    // numbers of the rows (the stylesheet picks which of the two is shown).
     const table = $('matrixTable');
+    table.classList.toggle('named', rows.length <= 6);
     table.querySelector('thead tr').replaceChildren(
       el('th', { class: 'rank', scope: 'col', text: '#' }),
       el('th', { class: 'left', scope: 'col', text: 'Player' }),
-      ...rows.map(({ row }, index) => el('th', { class: 'col', scope: 'col', title: row.name, text: named ? row.name : String(index + 1) })),
-      el('th', { scope: 'col', title: 'Points taken out of games played', text: 'Points' }));
+      ...rows.map(({ row }, index) => el('th', { class: 'col', scope: 'col', title: row.name },
+        el('span', { class: 'col-name', text: row.name }), el('span', { class: 'col-num', 'aria-hidden': 'true', text: String(index + 1) }))),
+      el('th', { class: 'col-points', scope: 'col', title: 'Points taken out of games played', text: 'Points' }));
     table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }, index) => el('tr', {},
       el('td', { class: 'rank', text: String(index + 1) }),
       el('td', { class: 'left' }, el('span', { class: 'player-name', text: row.name }), row.reference ? el('span', { class: 'tag', text: 'BOT' }) : null),
@@ -304,7 +305,7 @@
           onclick: () => showPairing(row.name, other.name),
         }, quarters(cell.points), el('small', { text: ` / ${cell.games}` })));
       }),
-      el('td', {}, part && part.games ? [quarters(part.points), el('small', { text: ` / ${part.games}` })] : '–'))));
+      el('td', { class: 'col-points' }, part && part.games ? [quarters(part.points), el('small', { text: ` / ${part.games}` })] : '–'))));
 
     const state = progress();
     const parked = state ? Object.entries(state.parked || {}) : [];
