@@ -78,6 +78,30 @@
 
   const isArena = () => Boolean(page.summary && (page.summary.arena || page.summary.schedule === 'arena'));
   const finished = () => (page.summary ? page.summary.games.filter((game) => game.points) : []);
+  // Whether a game of this run can be decided on material (three quarters of a point for the side
+  // that is ahead). The runs before 2026-12-09 did that for every game stopped without a mate;
+  // a run can also do it only at its cap on a game's length, or never.
+  const materialDecides = () => {
+    const limits = (page.summary && page.summary.limits) || {};
+    const rule = limits.materialDecides || 'stopped';
+    if (rule === 'never') return false;
+    if (rule === 'cap') return Boolean(limits.maxPlies);
+    return true;
+  };
+  // How a run scores its games, in a few plain sentences: under the table and in the rules box.
+  const scoringText = () => {
+    const limits = (page.summary && page.summary.limits) || {};
+    const rule = limits.materialDecides || 'stopped';
+    const each = Math.floor((limits.maxPlies || 0) / 2);
+    const onMaterial = 'decided on material: ¾ for the side that is ahead by three points or more, ¼ for the other';
+    if (rule === 'stopped') {
+      return `Points: 1 for a win by checkmate, ½ for a draw. A game can end without a checkmate: nothing was taken and no pawn moved for 50 moves, the same position came up five times${each ? `, or the game was stopped after ${each} moves by each side` : ''}. Such a game is ${onMaterial}. Those games are counted with the wins and losses here.`;
+    }
+    const cap = !each ? 'There is no cap on the length of a game.'
+      : rule === 'cap' ? `A game that has not ended after ${each} moves by each side is stopped and ${onMaterial}.`
+        : `A game that has not ended after ${each} moves by each side is stopped as a draw.`;
+    return `Points: 1 for a win, ½ for a draw, 0 for a loss, as in chess. A game is won by checkmate. It is a draw by stalemate, when neither side has enough pieces left to mate, when nothing was taken and no pawn moved for 50 moves, or when the same position came up five times. ${cap}${materialDecides() ? '' : ' Being ahead on material is worth nothing by itself.'}`;
+  };
   const progress = () => (page.summary && page.summary.progress) || null;
   // A published copy of a run that was still going is marked as a snapshot: it is not live.
   const isLive = () => {
@@ -138,7 +162,7 @@
     if (modes.length) facts.push(['Rules', modes.join(' and ')]);
     if (efforts.length === 1) facts.push(['Effort', efforts[0]]);
     if (limits.maxIllegalPerTurn) facts.push(['Attempts per turn', String(limits.maxIllegalPerTurn)]);
-    if (limits.maxPlies) facts.push(['Longest game', `${Math.floor(limits.maxPlies / 2)} moves each`]);
+    facts.push(limits.maxPlies ? ['Longest game', `${Math.floor(limits.maxPlies / 2)} moves each`] : ['Length of a game', 'no limit']);
     if (limits.answerSeconds) facts.push(['Clock', `${Math.round(limits.answerSeconds / 60)} min per answer`]);
     $('runFacts').replaceChildren(...facts.map(([label, value]) => el('li', {}, `${label}: `, el('b', { text: value }))));
 
@@ -208,10 +232,10 @@
       ['Player', 'left', ''],
       ...(arena ? [] : [['Foggy', '', 'Share of points taken from the three reference bots, averaged, times 100']]),
       ['P', '', 'Games played'],
-      ['W', '', 'Games won: by checkmate, or on material at the move limit'],
+      ['W', '', materialDecides() ? 'Games won: by checkmate, or on material when a game ended without a checkmate' : 'Games won: by checkmate, or because the opponent gave up'],
       ['D', '', 'Games drawn'],
-      ['L', '', 'Games lost: by checkmate, or on material at the move limit'],
-      ['Pts', '', 'Points: 1 for a win by checkmate, ¾ for a win on material, ½ for a draw, ¼ for a loss on material'],
+      ['L', '', materialDecides() ? 'Games lost: by checkmate, or on material when a game ended without a checkmate' : 'Games lost: by checkmate, or by giving up'],
+      ['Pts', '', materialDecides() ? 'Points: 1 for a win by checkmate, ¾ for a win on material, ½ for a draw, ¼ for a loss on material' : 'Points: 1 for a win, ½ for a draw, 0 for a loss'],
       ['Share', 'col-share', 'Points taken, as a share of the points that were to be had'],
     ];
     table.querySelector('thead tr').replaceChildren(...heads.map(([text, cls, title]) => el('th', { class: cls || null, title: title || null, scope: 'col', text })));
@@ -240,9 +264,9 @@
           el('span', { class: 'share-bar', 'aria-hidden': 'true' }, el('span', { style: `width:${Math.round(part.percent || 0)}%` })),
           `${fixed(part.percent, 0)}%`)));
     }));
-    $('standingsNote').textContent = rows.length
-      ? 'Points: 1 for a win by checkmate, ½ for a draw. A game that reaches the move limit is decided on material: ¾ for the side that is ahead, ¼ for the other. Those games are counted with the wins and losses here.'
-      : '';
+    $('standingsNote').textContent = rows.length ? scoringText() : '';
+    // The rules box further down says the same for the run that is shown.
+    if ($('scoringText')) $('scoringText').textContent = `${scoringText()} Players are ranked by the points they took.`;
   }
 
   function renderStats() {
@@ -257,7 +281,9 @@
       ['Seconds per turn', '', 'Time a turn took, all its attempts together'],
       ['Thinking tokens per turn', '', 'Reasoning tokens per turn, where the model\'s program reports them'],
       ['Moves per game', '', 'Average length of the player\'s games, in moves by each side'],
-      ['Wins by mate / on material', '', 'Games the player won by checkmate, and games it won on material at the move limit'],
+      materialDecides()
+        ? ['Wins by mate / on material', '', 'Games the player won by checkmate, and games it won on material after a game ended without a checkmate']
+        : ['Wins by mate', '', 'Games the player won by checkmate'],
       ['Answers discarded', '', 'Answers thrown away because the model reached for a tool'],
     ];
     table.querySelector('thead tr').replaceChildren(...heads.map(([text, cls, title]) => el('th', { class: cls || null, title: title || null, scope: 'col', text })));
@@ -275,7 +301,7 @@
         bot ? '–' : fixed(part.secondsPerTurn, 0),
         bot || !part.tokensThink ? '–' : Math.round(part.tokensThink / turns).toLocaleString('en'),
         fixed((part.avgPlies || 0) / 2, 0),
-        `${part.mates || 0} / ${part.onMaterialWon || 0}`,
+        materialDecides() ? `${part.mates || 0} / ${part.onMaterialWon || 0}` : String(part.mates || 0),
         bot ? '–' : String(part.violations || 0),
       ];
       return el('tr', {}, playerCell(row),
@@ -342,17 +368,21 @@
     checkmate: 'checkmate',
     resign: 'resignation',
     stalemate: 'stalemate',
-    plyLimit: 'move limit',
-    threefold: 'repetition',
-    fivefold: 'repetition',
-    fiftyMove: '50-move rule',
-    seventyFiveMove: '75-move rule',
+    plyLimit: 'stopped at the longest length a game may have',
+    threefold: 'same position three times',
+    fivefold: 'same position five times',
+    fiftyMove: 'no capture or pawn move for 50 moves',
+    seventyFiveMove: 'no capture or pawn move for 75 moves',
     insufficientMaterial: 'not enough pieces to mate',
     kingCaptured: 'king captured',
   };
 
+  // In words, how a game ended. A run caps the length of a game, as a guard against games that
+  // never end: a game that reached the cap says how long it was.
   function reasonText(game) {
-    const reason = REASONS[game.reason] || game.reason;
+    const reason = game.reason === 'plyLimit' && game.plies
+      ? `stopped after ${Math.floor(game.plies / 2)} moves by each side`
+      : REASONS[game.reason] || game.reason;
     return game.adjudicated ? `${reason}, decided on material` : reason;
   }
 
@@ -363,8 +393,9 @@
       el('span', { class: 'dot black', 'aria-hidden': 'true' }), el('span', { class: winner === 'b' ? 'won' : null, text: game.black }));
     const current = page.game && page.game.id === game.id ? 'true' : null;
     if (kind === 'upcoming') {
-      return el('div', { class: 'game upcoming' }, el('span', { class: 'score muted', text: 'to play' }), names(null),
-        el('span', { class: 'meta', text: `${game.mode} rules` }));
+      // "pliesSoFar": the game was cut off (an account limit, a stopped run) and goes on from there.
+      return el('div', { class: 'game upcoming' }, el('span', { class: 'score muted', text: game.pliesSoFar ? 'to go on' : 'to play' }), names(null),
+        el('span', { class: 'meta', text: `${game.mode} rules${game.pliesSoFar ? ` · cut off at move ${Math.ceil(game.pliesSoFar / 2)}, goes on from there` : ''}` }));
     }
     if (kind === 'live') {
       const watchable = Boolean(game.live);
@@ -538,7 +569,7 @@
     }
     const atEnd = page.index === page.positions.length - 1;
     const outcome = !game.live && atEnd && game.outcome && game.outcome.points
-      ? el('p', { class: 'outcome', text: `Game over: ${scoreText(game.outcome.points)}, ${reasonText({ reason: game.outcome.reason, adjudicated: game.outcome.adjudicated })}.` })
+      ? el('p', { class: 'outcome', text: `Game over: ${scoreText(game.outcome.points)}, ${reasonText({ reason: game.outcome.reason, adjudicated: game.outcome.adjudicated, plies: game.outcome.plies })}.` })
       : null;
     if (page.index === 0) {
       fill(box, el('p', { class: 'who', text: 'Start position' }),
@@ -611,7 +642,8 @@
     } else {
       const outcome = game.outcome;
       $('viewerTitle').textContent = `${game.white.name} vs ${game.black.name}`;
-      $('viewerMeta').textContent = `${scoreText(outcome.points)} · ${reasonText({ reason: outcome.reason, adjudicated: outcome.adjudicated })} · ${Math.ceil(outcome.plies / 2)} moves · ${game.mode} rules`;
+      const cuts = (game.carriedOn || []).map((entry) => Math.ceil(entry.ply / 2));
+      $('viewerMeta').textContent = `${scoreText(outcome.points)} · ${reasonText({ reason: outcome.reason, adjudicated: outcome.adjudicated, plies: outcome.plies })} · ${Math.ceil(outcome.plies / 2)} moves · ${game.mode} rules${cuts.length ? ` · cut off at move ${cuts.join(' and ')} and carried on from there` : ''}`;
     }
     $('replayLabel').textContent = `${page.index} / ${last}`;
     for (const button of document.querySelectorAll('[data-step]')) {
