@@ -252,7 +252,7 @@
     const heads = [
       ['Player', 'left', ''],
       ['Illegal moves per turn', '', 'Moves the umpire refused, per turn'],
-      ['Turns lost', '', 'Turns that ended without a move: every attempt was illegal, or no usable answer came'],
+      ['Turns lost', '', 'Turns in which every attempt was illegal or no usable answer came. The player loses its move; when it is in check the umpire plays a random legal move for it'],
       ['Unusable answers', '', 'Answers that were not a possible move: no move in them, late, or discarded'],
       ['Seconds per turn', '', 'Time a turn took, all its attempts together'],
       ['Thinking tokens per turn', '', 'Reasoning tokens per turn, where the model\'s program reports them'],
@@ -264,7 +264,9 @@
     table.querySelector('tbody').replaceChildren(...rows.map(({ row, part }) => {
       const bot = row.kind === 'bot';
       const turns = Math.max(1, part.turns || 0);
-      const lost = Math.round(((part.forfeitsPer100 || 0) * (part.turns || 0)) / 100);
+      // A turn with no attempts left is a lost turn (forfeit), or, when the player is in check,
+      // a move played by the umpire. Both count here.
+      const lost = Math.round((((part.forfeitsPer100 || 0) + (part.umpirePer100 || 0)) * (part.turns || 0)) / 100);
       const unusable = Math.round((part.invalidPerTurn || 0) * (part.turns || 0));
       const cells = [
         fixed(part.illegalPerTurn, 2),
