@@ -102,8 +102,14 @@
 
   function renderHero() {
     const summary = page.summary;
+    // The big title is the run's own name if it has one ("Foggy Cup 1"), else the benchmark's.
+    const setTitle = (text, tagline) => {
+      $('runTitle').textContent = text;
+      $('runTitle').dataset.text = text;
+      $('runTagline').textContent = tagline;
+    };
     if (!summary) {
-      $('runTitle').textContent = 'Foggy Bench';
+      setTitle('Foggy Bench', 'AI models play chess in the fog');
       $('runFacts').replaceChildren();
       $('progressLine').textContent = '';
       $('updatedLine').textContent = '';
@@ -113,7 +119,8 @@
     const bots = (summary.players || []).filter((player) => player.bot);
     const limits = summary.limits || {};
     const modes = summary.modes || [];
-    $('runTitle').textContent = summary.title || `Foggy Bench: ${summary.name}`;
+    if (summary.title) setTitle(summary.title, 'Foggy Bench · AI models play chess in the fog');
+    else setTitle('Foggy Bench', 'AI models play chess in the fog');
     document.title = `${summary.title || summary.name} · Foggy Bench`;
 
     const everyPair = isArena() || summary.schedule === 'round-robin';
@@ -126,6 +133,7 @@
     $('runLead').textContent = `${who} play Blendchess, chess where each side sees only its own pieces. ${pairing} An umpire plays the moves and tells a player when a move is illegal, so the player can choose another.`;
 
     const facts = [];
+    if (!summary.title) facts.push(['Run', summary.name]);
     const efforts = [...new Set(models.map((player) => player.effort).filter(Boolean))];
     if (modes.length) facts.push(['Rules', modes.join(' and ')]);
     if (efforts.length === 1) facts.push(['Effort', efforts[0]]);
@@ -173,8 +181,9 @@
     const rows = summary.leaderboard
       .map((row) => ({ row, part: page.scope === 'all' ? row : row.byMode[page.scope] }))
       .filter((item) => item.part);
+    // A cup or arena is ranked by total points; level on points, the better share is ahead.
     rows.sort((a, b) => (isArena()
-      ? (b.part.percent ?? -1) - (a.part.percent ?? -1) || (b.part.points - a.part.points) || (b.row.rating - a.row.rating)
+      ? (b.part.points - a.part.points) || (b.part.percent ?? -1) - (a.part.percent ?? -1) || (b.row.rating - a.row.rating)
       : (b.part.foggy ?? -1) - (a.part.foggy ?? -1)));
     for (const player of summary.players || []) {
       if (rows.some(({ row }) => row.name === player.name)) continue;
@@ -435,6 +444,8 @@
     const board = $('board');
     for (let i = 0; i < 64; i += 1) {
       const square = el('div', { class: `sq ${(Math.floor(i / 8) + (i % 8)) % 2 ? 'dark' : 'light'}` });
+      // Each square's fog starts at its own point of the drift, so the fog does not move as one sheet.
+      square.style.setProperty('--fog-delay', `${-Math.random() * 9}s`);
       squares.push(square);
       board.append(square);
     }
@@ -777,21 +788,35 @@
     renderAll();
   }
 
-  function setTheme(theme) {
+  // The game's four colour themes. The page starts in the one chosen in the game on this device
+  // (index.html reads it before the first paint); the button here steps through them.
+  const THEMES = ['arcade', 'handheld', 'amber', 'paper'];
+
+  function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
+    // The fog texture is drawn in a colour that shows on the theme's board.
+    document.documentElement.style.setProperty('--fog-url', `url("${sprites.fogTexture(theme === 'paper' ? '#241a12' : '#ffffff')}")`);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#140b2b');
+    $('themeToggle').title = `Colours: ${theme}. Press for the next set.`;
+  }
+
+  function nextTheme() {
+    const now = THEMES.indexOf(document.documentElement.dataset.theme);
+    const theme = THEMES[(now + 1) % THEMES.length];
     try {
       localStorage.setItem('foggy-theme', theme);
     } catch {
       // private browsing: the choice lasts for this visit only
     }
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#f6f4fc' : '#0e0a1c');
+    applyTheme(theme);
   }
 
   async function boot() {
     initBoard();
+    applyTheme(THEMES.includes(document.documentElement.dataset.theme) ? document.documentElement.dataset.theme : 'arcade');
     renderViewer();
-    $('themeToggle').addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'));
+    $('themeToggle').addEventListener('click', nextTheme);
     document.querySelectorAll('[data-scope]').forEach((button) => button.addEventListener('click', () => {
       page.scope = button.dataset.scope;
       document.querySelectorAll('[data-scope]').forEach((other) => other.classList.toggle('active', other === button));

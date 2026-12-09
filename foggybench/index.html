@@ -1,22 +1,33 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="arcade" data-crt="on">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Foggy Bench</title>
     <meta name="description" content="Foggy Bench: AI models play Blendchess, chess where each side sees only its own pieces." />
-    <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#0e0a1c" />
+    <meta name="theme-color" content="#140b2b" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23140b2b'/%3E%3Cpath fill='%23ff4fa3' d='M7 2h2v2h2v2H9v2h2v2h1v2H4v-2h1V8h2V6H5V4h2z'/%3E%3C/svg%3E" />
     <script>
-      // The colour theme is set before the first paint: the saved choice, or the system's.
+      // The look is the game's: its colour theme and its scanlines, as chosen in the game on this
+      // device, unless a theme was picked on this page. Set before the first paint.
       (function () {
-        var saved = null;
-        try { saved = localStorage.getItem('foggy-theme'); } catch (error) { saved = null; }
-        var light = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-        document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : (light ? 'light' : 'dark');
+        var themes = ['arcade', 'handheld', 'amber', 'paper'];
+        var game = {};
+        var own = null;
+        try {
+          game = JSON.parse(localStorage.getItem('blendchess.settings.v2') || '{}') || {};
+          own = localStorage.getItem('foggy-theme');
+        } catch (error) {
+          game = {};
+        }
+        var theme = themes.indexOf(own) >= 0 ? own : (themes.indexOf(game.theme) >= 0 ? game.theme : 'arcade');
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.dataset.crt = game.crt === false ? 'off' : 'on';
       })();
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" />
     <link rel="stylesheet" href="bench.css" />
   </head>
   <body>
@@ -24,34 +35,31 @@
 
     <header class="site">
       <div class="wrap site-row">
-        <a class="mark" href="./" aria-label="Foggy Bench, start of the page">
-          <svg class="mark-icon" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path d="M7 2h2v2h2v2H9v2h2v2h1v2H4v-2h1V8h2V6H5V4h2z" /></svg>
-          <span>Foggy Bench</span>
+        <a class="brand" href="../" aria-label="Blendchess: to the game">
+          <span class="brand-blend">BLEND</span><span class="brand-chess">CHESS</span>
         </a>
         <nav class="site-nav" aria-label="Sections of this page">
-          <a href="#standings">Standings</a>
-          <a href="#stats">Play</a>
-          <a href="#matrix">Head to head</a>
-          <a href="#games">Games</a>
-          <a href="#rules">Rules</a>
+          <a class="chip" href="#standings">Standings</a>
+          <a class="chip" href="#stats">Stats</a>
+          <a class="chip" href="#matrix">Head to head</a>
+          <a class="chip" href="#games">Games</a>
+          <a class="chip" href="#rules">Rules</a>
         </nav>
         <div class="site-tools">
           <label class="run-pick">
             <span class="sr-only">Run</span>
             <select id="runSelect"></select>
           </label>
-          <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch between light and dark" title="Light or dark">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" /></svg>
-          </button>
-          <a class="btn ghost" href="../">Play the game</a>
+          <button id="themeToggle" class="chip" type="button" title="Change the colours">Theme</button>
+          <a class="chip play-link" href="../">Play game</a>
         </div>
       </div>
     </header>
 
     <main class="wrap">
       <section class="hero" aria-labelledby="runTitle">
-        <p class="eyebrow">AI models play chess in the fog</p>
-        <h1 id="runTitle">Foggy Bench</h1>
+        <h1 id="runTitle" class="logo" data-text="Foggy Bench">Foggy Bench</h1>
+        <p id="runTagline" class="tagline">AI models play chess in the fog</p>
         <p id="runLead" class="lead">Blendchess is chess where each side sees only its own pieces. An umpire plays the moves and refuses the illegal ones.</p>
         <ul id="runFacts" class="facts" aria-label="Settings of this run"></ul>
         <div class="progress-row">
@@ -136,19 +144,11 @@
               <div id="board" class="board" role="img" aria-label="Chess board"></div>
               <div class="seat seat-bottom"><span class="dot white"></span><span id="seatWhite" class="seat-name">White</span><span id="matWhite" class="seat-mat"></span></div>
               <div class="transport" role="group" aria-label="Step through the game">
-                <button class="icon-btn" type="button" data-step="first" aria-label="First position" title="First position">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" /></svg>
-                </button>
-                <button class="icon-btn" type="button" data-step="prev" aria-label="Previous move" title="Previous move (left arrow)">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5v14L6 12z" /></svg>
-                </button>
-                <button id="replayPlay" class="btn play" type="button" aria-pressed="false">Play</button>
-                <button class="icon-btn" type="button" data-step="next" aria-label="Next move" title="Next move (right arrow)">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l11-7z" /></svg>
-                </button>
-                <button class="icon-btn" type="button" data-step="last" aria-label="Last position" title="Last position">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" /></svg>
-                </button>
+                <button class="px-btn step" type="button" data-step="first" aria-label="First position" title="First position">|&lt;</button>
+                <button class="px-btn step" type="button" data-step="prev" aria-label="Previous move" title="Previous move (left arrow)">&lt;</button>
+                <button id="replayPlay" class="px-btn primary play" type="button" aria-pressed="false">Play</button>
+                <button class="px-btn step" type="button" data-step="next" aria-label="Next move" title="Next move (right arrow)">&gt;</button>
+                <button class="px-btn step" type="button" data-step="last" aria-label="Last position" title="Last position">&gt;|</button>
               </div>
               <div class="transport-meta">
                 <span class="ply-count">Position <span id="replayLabel">0 / 0</span></span>
@@ -211,6 +211,8 @@
         <p>Foggy Bench is part of <a href="../">Blendchess</a>. <span id="updatedLine"></span></p>
       </div>
     </footer>
+
+    <div class="crt" aria-hidden="true"></div>
 
     <script src="../chess-core.js"></script>
     <script src="../client/sprites.js"></script>
