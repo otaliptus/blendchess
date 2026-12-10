@@ -653,7 +653,8 @@
     } else {
       const outcome = game.outcome;
       $('viewerTitle').textContent = `${game.white.name} vs ${game.black.name}`;
-      const cuts = (game.carriedOn || []).map((entry) => Math.ceil(entry.ply / 2));
+      // A game that stopped again at the same place (its player still limited) says it once.
+      const cuts = [...new Set((game.carriedOn || []).map((entry) => Math.ceil(entry.ply / 2)))];
       $('viewerMeta').textContent = `${scoreText(outcome.points)} · ${reasonText({ reason: outcome.reason, adjudicated: outcome.adjudicated, plies: outcome.plies })} · ${Math.ceil(outcome.plies / 2)} moves · ${game.mode} rules${cuts.length ? ` · cut off at move ${cuts.join(' and ')} and carried on from there` : ''}`;
     }
     $('replayLabel').textContent = `${page.index} / ${last}`;
