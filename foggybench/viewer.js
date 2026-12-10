@@ -8,6 +8,10 @@
   const PIECE_NAMES = { P: 'pawn', N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
   const PIECE_VALUES = { P: 1, N: 3, B: 3, R: 5, Q: 9, K: 0 };
   const MAKERS = { 'claude-cli': 'Anthropic', anthropic: 'Anthropic', codex: 'OpenAI', agy: 'Google' };
+  // A model reached through a program that serves many makers is known by its name.
+  const MAKER_BY_NAME = [[/gemini/i, 'Google'], [/muse|ember|llama/i, 'Meta'], [/claude/i, 'Anthropic'], [/gpt/i, 'OpenAI']];
+  const makerOf = (spec) => MAKERS[spec.provider]
+    || (MAKER_BY_NAME.find(([pattern]) => pattern.test(`${spec.model || ''} ${spec.name || ''}`)) || [])[1] || '';
 
   const page = {
     run: '',
@@ -116,7 +120,7 @@
     const parts = [];
     if (spec.kind === 'bot' || spec.bot) parts.push('reference bot');
     else {
-      if (MAKERS[spec.provider]) parts.push(MAKERS[spec.provider]);
+      if (makerOf(spec)) parts.push(makerOf(spec));
       if (spec.effort) parts.push(`${spec.effort} effort`);
     }
     return parts.join(' · ');
