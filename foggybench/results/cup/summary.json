@@ -1,8 +1,1042 @@
 {
  "name": "cup",
  "title": "Foggy Cup 1",
- "updatedAt": 1796941445066,
- "progress": null,
+ "updatedAt": 1796941863068,
+ "progress": {
+  "scheduled": 240,
+  "played": 97,
+  "left": 143,
+  "running": [],
+  "upcoming": [
+   {
+    "id": "easy__sonnet-5__fable-5.2__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "fable-5.2",
+    "round": 13
+   },
+   {
+    "id": "easy__fable-5.2__sonnet-5__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "sonnet-5",
+    "round": 14
+   },
+   {
+    "id": "easy__fable-5.2__opus-4.8__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "opus-4.8",
+    "round": 15
+   },
+   {
+    "id": "easy__opus-4.8__opus-5__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "opus-5",
+    "round": 15,
+    "pliesSoFar": 113
+   },
+   {
+    "id": "easy__opus-4.8__fable-5.2__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "fable-5.2",
+    "round": 16
+   },
+   {
+    "id": "easy__opus-5.5__opus-4.8__1",
+    "mode": "easy",
+    "white": "opus-5.5",
+    "black": "opus-4.8",
+    "round": 16,
+    "pliesSoFar": 14
+   },
+   {
+    "id": "easy__opus-4.8__haiku-5.5__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "haiku-5.5",
+    "round": 16
+   },
+   {
+    "id": "easy__opus-5__opus-4.8__1",
+    "mode": "easy",
+    "white": "opus-5",
+    "black": "opus-4.8",
+    "round": 16
+   },
+   {
+    "id": "easy__sonnet-4.6__opus-4.8__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "opus-4.8",
+    "round": 17
+   },
+   {
+    "id": "easy__fable-5.2__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "sonnet-4.6",
+    "round": 17
+   },
+   {
+    "id": "easy__sonnet-4.6__opus-5__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "opus-5",
+    "round": 18,
+    "pliesSoFar": 13
+   },
+   {
+    "id": "easy__opus-4.8__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "sonnet-4.6",
+    "round": 18
+   },
+   {
+    "id": "easy__sonnet-5.5__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "sonnet-4.6",
+    "round": 18
+   },
+   {
+    "id": "easy__sonnet-4.6__fable-5.2__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "fable-5.2",
+    "round": 18
+   },
+   {
+    "id": "easy__sonnet-5__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "sonnet-4.6",
+    "round": 18
+   },
+   {
+    "id": "easy__fable-5.2__haiku-4.5__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "haiku-4.5",
+    "round": 19
+   },
+   {
+    "id": "easy__sonnet-4.6__haiku-4.5__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "haiku-4.5",
+    "round": 19
+   },
+   {
+    "id": "easy__haiku-4.5__opus-4.8__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "opus-4.8",
+    "round": 19
+   },
+   {
+    "id": "easy__haiku-4.5__fable-5.2__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "fable-5.2",
+    "round": 20
+   },
+   {
+    "id": "easy__haiku-4.5__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "sonnet-4.6",
+    "round": 20
+   },
+   {
+    "id": "easy__opus-4.8__haiku-4.5__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "haiku-4.5",
+    "round": 20
+   },
+   {
+    "id": "easy__fable-5.1__opus-4.8__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "opus-4.8",
+    "round": 21
+   },
+   {
+    "id": "easy__sonnet-5.5__fable-5.1__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "fable-5.1",
+    "round": 21,
+    "pliesSoFar": 1
+   },
+   {
+    "id": "easy__fable-5.1__fable-5.2__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "fable-5.2",
+    "round": 21
+   },
+   {
+    "id": "easy__sonnet-5__fable-5.1__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "fable-5.1",
+    "round": 21
+   },
+   {
+    "id": "easy__fable-5.1__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "sonnet-4.6",
+    "round": 21
+   },
+   {
+    "id": "easy__fable-5.1__gpt-6.2-sol__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "gpt-6.2-sol",
+    "round": 22
+   },
+   {
+    "id": "easy__gpt-6.2-astra__fable-5.1__1",
+    "mode": "easy",
+    "white": "gpt-6.2-astra",
+    "black": "fable-5.1",
+    "round": 22
+   },
+   {
+    "id": "easy__fable-5.1__opus-5.5__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "opus-5.5",
+    "round": 22
+   },
+   {
+    "id": "easy__haiku-5.5__fable-5.1__1",
+    "mode": "easy",
+    "white": "haiku-5.5",
+    "black": "fable-5.1",
+    "round": 22
+   },
+   {
+    "id": "easy__fable-5.1__opus-5__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "opus-5",
+    "round": 22
+   },
+   {
+    "id": "easy__opus-4.8__fable-5.1__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "fable-5.1",
+    "round": 22
+   },
+   {
+    "id": "easy__fable-5.1__haiku-4.5__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "haiku-4.5",
+    "round": 22
+   },
+   {
+    "id": "easy__fable-5.1__sonnet-5.5__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "sonnet-5.5",
+    "round": 22
+   },
+   {
+    "id": "easy__fable-5.2__fable-5.1__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "fable-5.1",
+    "round": 22
+   },
+   {
+    "id": "easy__fable-5.1__sonnet-5__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "sonnet-5",
+    "round": 22
+   },
+   {
+    "id": "easy__sonnet-4.6__fable-5.1__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "fable-5.1",
+    "round": 22
+   },
+   {
+    "id": "easy__gemini-4-neon__sonnet-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "sonnet-5.5",
+    "round": 23,
+    "pliesSoFar": 105
+   },
+   {
+    "id": "easy__fable-5.2__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "gemini-4-neon",
+    "round": 23
+   },
+   {
+    "id": "easy__gemini-4-neon__sonnet-5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "sonnet-5",
+    "round": 23
+   },
+   {
+    "id": "easy__sonnet-4.6__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "gemini-4-neon",
+    "round": 23
+   },
+   {
+    "id": "easy__gemini-4-neon__fable-5.1__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "fable-5.1",
+    "round": 23
+   },
+   {
+    "id": "easy__gemini-4-neon__opus-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "opus-5.5",
+    "round": 23,
+    "pliesSoFar": 67
+   },
+   {
+    "id": "easy__haiku-5.5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "haiku-5.5",
+    "black": "gemini-4-neon",
+    "round": 23,
+    "pliesSoFar": 72
+   },
+   {
+    "id": "easy__gemini-4-neon__opus-5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "opus-5",
+    "round": 23,
+    "pliesSoFar": 15
+   },
+   {
+    "id": "easy__opus-4.8__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "gemini-4-neon",
+    "round": 23
+   },
+   {
+    "id": "easy__gemini-4-neon__haiku-4.5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "haiku-4.5",
+    "round": 23
+   },
+   {
+    "id": "easy__gpt-6.2-sol__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "gemini-4-neon",
+    "round": 23,
+    "pliesSoFar": 5
+   },
+   {
+    "id": "easy__gemini-4-neon__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "gpt-6.2-astra",
+    "round": 24,
+    "pliesSoFar": 4
+   },
+   {
+    "id": "easy__sonnet-5.5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "gemini-4-neon",
+    "round": 24
+   },
+   {
+    "id": "easy__gemini-4-neon__fable-5.2__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "fable-5.2",
+    "round": 24
+   },
+   {
+    "id": "easy__sonnet-5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "gemini-4-neon",
+    "round": 24
+   },
+   {
+    "id": "easy__gemini-4-neon__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "sonnet-4.6",
+    "round": 24
+   },
+   {
+    "id": "easy__fable-5.1__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "gemini-4-neon",
+    "round": 24
+   },
+   {
+    "id": "easy__opus-5.5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "opus-5.5",
+    "black": "gemini-4-neon",
+    "round": 24
+   },
+   {
+    "id": "easy__gemini-4-neon__haiku-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "haiku-5.5",
+    "round": 24
+   },
+   {
+    "id": "easy__opus-5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "opus-5",
+    "black": "gemini-4-neon",
+    "round": 24
+   },
+   {
+    "id": "easy__gemini-4-neon__opus-4.8__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "opus-4.8",
+    "round": 24
+   },
+   {
+    "id": "easy__haiku-4.5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "gemini-4-neon",
+    "round": 24
+   },
+   {
+    "id": "easy__gemini-4-neon__gpt-6.2-sol__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "gpt-6.2-sol",
+    "round": 24
+   },
+   {
+    "id": "easy__gpt-6.2-sol__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "gemini-4-carbon",
+    "round": 25,
+    "pliesSoFar": 43
+   },
+   {
+    "id": "easy__opus-5.5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "opus-5.5",
+    "black": "gemini-4-carbon",
+    "round": 25,
+    "pliesSoFar": 27
+   },
+   {
+    "id": "easy__gemini-4-carbon__haiku-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "haiku-5.5",
+    "round": 25,
+    "pliesSoFar": 43
+   },
+   {
+    "id": "easy__opus-5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "opus-5",
+    "black": "gemini-4-carbon",
+    "round": 25,
+    "pliesSoFar": 44
+   },
+   {
+    "id": "easy__gemini-4-carbon__opus-4.8__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "opus-4.8",
+    "round": 25
+   },
+   {
+    "id": "easy__haiku-4.5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "gemini-4-carbon",
+    "round": 25
+   },
+   {
+    "id": "easy__gpt-6.2-astra__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "gpt-6.2-astra",
+    "black": "gemini-4-carbon",
+    "round": 25,
+    "pliesSoFar": 3
+   },
+   {
+    "id": "easy__gemini-4-carbon__sonnet-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "sonnet-5.5",
+    "round": 25
+   },
+   {
+    "id": "easy__fable-5.2__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "gemini-4-carbon",
+    "round": 25
+   },
+   {
+    "id": "easy__gemini-4-carbon__sonnet-5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "sonnet-5",
+    "round": 25
+   },
+   {
+    "id": "easy__sonnet-4.6__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "gemini-4-carbon",
+    "round": 25
+   },
+   {
+    "id": "easy__gemini-4-carbon__fable-5.1__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "fable-5.1",
+    "round": 25
+   },
+   {
+    "id": "easy__gemini-4-carbon__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "gemini-4-neon",
+    "round": 25
+   },
+   {
+    "id": "easy__gemini-4-carbon__gpt-6.2-sol__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "gpt-6.2-sol",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-carbon__opus-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "opus-5.5",
+    "round": 26
+   },
+   {
+    "id": "easy__haiku-5.5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "haiku-5.5",
+    "black": "gemini-4-carbon",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-carbon__opus-5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "opus-5",
+    "round": 26
+   },
+   {
+    "id": "easy__opus-4.8__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "gemini-4-carbon",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-carbon__haiku-4.5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "haiku-4.5",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-carbon__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "gpt-6.2-astra",
+    "round": 26
+   },
+   {
+    "id": "easy__sonnet-5.5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "gemini-4-carbon",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-carbon__fable-5.2__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "fable-5.2",
+    "round": 26
+   },
+   {
+    "id": "easy__sonnet-5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "gemini-4-carbon",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-carbon__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "sonnet-4.6",
+    "round": 26
+   },
+   {
+    "id": "easy__fable-5.1__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "gemini-4-carbon",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-neon__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "gemini-4-carbon",
+    "round": 26
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__sonnet-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "sonnet-5.5",
+    "round": 27,
+    "pliesSoFar": 93
+   },
+   {
+    "id": "easy__fable-5.2__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "gemini-4-hydrogen",
+    "round": 27
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__sonnet-5__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "sonnet-5",
+    "round": 27,
+    "pliesSoFar": 33
+   },
+   {
+    "id": "easy__sonnet-4.6__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "gemini-4-hydrogen",
+    "round": 27
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__fable-5.1__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "fable-5.1",
+    "round": 27
+   },
+   {
+    "id": "easy__opus-5.5__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "opus-5.5",
+    "black": "gemini-4-hydrogen",
+    "round": 27,
+    "pliesSoFar": 40
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__haiku-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "haiku-5.5",
+    "round": 27
+   },
+   {
+    "id": "easy__opus-5__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "opus-5",
+    "black": "gemini-4-hydrogen",
+    "round": 27,
+    "pliesSoFar": 18
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__opus-4.8__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "opus-4.8",
+    "round": 27
+   },
+   {
+    "id": "easy__haiku-4.5__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "gemini-4-hydrogen",
+    "round": 27
+   },
+   {
+    "id": "easy__gpt-6.2-sol__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "gemini-4-hydrogen",
+    "round": 27,
+    "pliesSoFar": 1
+   },
+   {
+    "id": "easy__gemini-4-carbon__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "gemini-4-hydrogen",
+    "round": 27
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "gemini-4-neon",
+    "round": 27
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "gpt-6.2-astra",
+    "round": 28
+   },
+   {
+    "id": "easy__sonnet-5.5__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "gemini-4-hydrogen",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__fable-5.2__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "fable-5.2",
+    "round": 28
+   },
+   {
+    "id": "easy__sonnet-5__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "gemini-4-hydrogen",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "sonnet-4.6",
+    "round": 28
+   },
+   {
+    "id": "easy__fable-5.1__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "gemini-4-hydrogen",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__opus-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "opus-5.5",
+    "round": 28
+   },
+   {
+    "id": "easy__haiku-5.5__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "haiku-5.5",
+    "black": "gemini-4-hydrogen",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__opus-5__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "opus-5",
+    "round": 28
+   },
+   {
+    "id": "easy__opus-4.8__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "gemini-4-hydrogen",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__haiku-4.5__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "haiku-4.5",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__gpt-6.2-sol__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "gpt-6.2-sol",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "gemini-4-carbon",
+    "round": 28
+   },
+   {
+    "id": "easy__gemini-4-neon__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "gemini-4-hydrogen",
+    "round": 28
+   },
+   {
+    "id": "easy__gpt-6.2-sol__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "muse-ember-1.1",
+    "round": 29,
+    "pliesSoFar": 6
+   },
+   {
+    "id": "easy__opus-5.5__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "opus-5.5",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__haiku-5.5__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "haiku-5.5",
+    "round": 29
+   },
+   {
+    "id": "easy__opus-5__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "opus-5",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__opus-4.8__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "opus-4.8",
+    "round": 29,
+    "pliesSoFar": 1
+   },
+   {
+    "id": "easy__haiku-4.5__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "haiku-4.5",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "gemini-4-neon",
+    "round": 29
+   },
+   {
+    "id": "easy__gemini-4-hydrogen__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "gemini-4-hydrogen",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "gpt-6.2-astra",
+    "round": 29,
+    "pliesSoFar": 6
+   },
+   {
+    "id": "easy__sonnet-5.5__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__fable-5.2__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "fable-5.2",
+    "round": 29
+   },
+   {
+    "id": "easy__sonnet-5__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__sonnet-4.6__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "sonnet-4.6",
+    "round": 29
+   },
+   {
+    "id": "easy__fable-5.1__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "muse-ember-1.1",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "gemini-4-carbon",
+    "round": 29
+   },
+   {
+    "id": "easy__muse-ember-1.1__gpt-6.2-sol__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "gpt-6.2-sol",
+    "round": 30,
+    "pliesSoFar": 6
+   },
+   {
+    "id": "easy__muse-ember-1.1__opus-5.5__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "opus-5.5",
+    "round": 30
+   },
+   {
+    "id": "easy__haiku-5.5__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "haiku-5.5",
+    "black": "muse-ember-1.1",
+    "round": 30
+   },
+   {
+    "id": "easy__muse-ember-1.1__opus-5__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "opus-5",
+    "round": 30
+   },
+   {
+    "id": "easy__opus-4.8__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "muse-ember-1.1",
+    "round": 30
+   },
+   {
+    "id": "easy__muse-ember-1.1__haiku-4.5__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "haiku-4.5",
+    "round": 30
+   },
+   {
+    "id": "easy__gemini-4-neon__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "muse-ember-1.1",
+    "round": 30
+   },
+   {
+    "id": "easy__muse-ember-1.1__gemini-4-hydrogen__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "gemini-4-hydrogen",
+    "round": 30
+   },
+   {
+    "id": "easy__gpt-6.2-astra__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "gpt-6.2-astra",
+    "black": "muse-ember-1.1",
+    "round": 30,
+    "pliesSoFar": 9
+   },
+   {
+    "id": "easy__muse-ember-1.1__sonnet-5.5__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "sonnet-5.5",
+    "round": 30
+   },
+   {
+    "id": "easy__fable-5.2__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "muse-ember-1.1",
+    "round": 30
+   },
+   {
+    "id": "easy__muse-ember-1.1__sonnet-5__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "sonnet-5",
+    "round": 30
+   },
+   {
+    "id": "easy__sonnet-4.6__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "sonnet-4.6",
+    "black": "muse-ember-1.1",
+    "round": 30
+   },
+   {
+    "id": "easy__muse-ember-1.1__fable-5.1__1",
+    "mode": "easy",
+    "white": "muse-ember-1.1",
+    "black": "fable-5.1",
+    "round": 30
+   },
+   {
+    "id": "easy__gemini-4-carbon__muse-ember-1.1__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "muse-ember-1.1",
+    "round": 30
+   }
+  ],
+  "parked": {}
+ },
  "modes": [
   "easy"
  ],
@@ -4581,5 +5615,6 @@
    "round": 14,
    "seconds": 10451
   }
- ]
+ ],
+ "snapshot": true
 }
