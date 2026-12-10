@@ -1,11 +1,11 @@
 {
  "name": "cup",
  "title": "Foggy Cup 1",
- "updatedAt": 1796902864413,
+ "updatedAt": 1796910258784,
  "progress": {
   "scheduled": 240,
-  "played": 32,
-  "left": 202,
+  "played": 40,
+  "left": 194,
   "running": [],
   "upcoming": [
    {
@@ -21,62 +21,6 @@
     "white": "opus-5",
     "black": "fable-5.2",
     "round": 12
-   },
-   {
-    "id": "easy__opus-5__opus-5.5__1",
-    "mode": "easy",
-    "white": "opus-5",
-    "black": "opus-5.5",
-    "round": 12
-   },
-   {
-    "id": "easy__haiku-5.5__opus-5__1",
-    "mode": "easy",
-    "white": "haiku-5.5",
-    "black": "opus-5",
-    "round": 12
-   },
-   {
-    "id": "easy__gpt-6.2-sol__sonnet-5__1",
-    "mode": "easy",
-    "white": "gpt-6.2-sol",
-    "black": "sonnet-5",
-    "round": 13
-   },
-   {
-    "id": "easy__sonnet-5__gpt-6.2-astra__1",
-    "mode": "easy",
-    "white": "sonnet-5",
-    "black": "gpt-6.2-astra",
-    "round": 13
-   },
-   {
-    "id": "easy__opus-5.5__sonnet-5__1",
-    "mode": "easy",
-    "white": "opus-5.5",
-    "black": "sonnet-5",
-    "round": 13
-   },
-   {
-    "id": "easy__sonnet-5__haiku-5.5__1",
-    "mode": "easy",
-    "white": "sonnet-5",
-    "black": "haiku-5.5",
-    "round": 13
-   },
-   {
-    "id": "easy__opus-5__sonnet-5__1",
-    "mode": "easy",
-    "white": "opus-5",
-    "black": "sonnet-5",
-    "round": 13
-   },
-   {
-    "id": "easy__sonnet-5.5__sonnet-5__1",
-    "mode": "easy",
-    "white": "sonnet-5.5",
-    "black": "sonnet-5",
-    "round": 13
    },
    {
     "id": "easy__sonnet-5__fable-5.2__1",
@@ -1568,30 +1512,30 @@
  "leaderboard": [
   {
    "name": "gpt-6.2-astra",
-   "games": 10,
-   "points": 8.5,
-   "percent": 85,
+   "games": 11,
+   "points": 9.5,
+   "percent": 86.36363636363636,
    "foggy": null,
-   "wins": 8,
+   "wins": 9,
    "draws": 1,
    "losses": 1,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 8,
+   "mates": 9,
    "mated": 1,
-   "avgPlies": 109.1,
-   "illegalPerTurn": 0.8848263254113345,
-   "invalidPerTurn": 0.0018281535648994515,
+   "avgPlies": 109.45454545454545,
+   "illegalPerTurn": 0.8443708609271523,
+   "invalidPerTurn": 0.0016556291390728477,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 13.2,
-   "secondsPerTurn": 37.55525045703839,
-   "tokensIn": 8016016,
-   "tokensOut": 295015,
-   "tokensThink": 208263,
+   "capturesPerGame": 13.363636363636363,
+   "secondsPerTurn": 36.000471854304635,
+   "tokensIn": 8648383,
+   "tokensOut": 316985,
+   "tokensThink": 223097,
    "costUsd": 0,
-   "calls": 1032,
-   "turns": 547,
+   "calls": 1115,
+   "turns": 604,
    "violations": 0,
    "late": 1,
    "versus": {
@@ -1615,18 +1559,18 @@
      "points": 2,
      "percent": 100
     },
-    "sonnet-5.5": {
+    "opus-5": {
      "games": 2,
      "points": 2,
      "percent": 100
     },
-    "opus-5": {
-     "games": 1,
-     "points": 1,
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 2,
      "percent": 100
     }
    },
-   "rating": 1221,
+   "rating": 1237,
    "kind": "model",
    "reference": false,
    "model": "gpt-6.2-astra",
@@ -1635,30 +1579,30 @@
    "byMode": {
     "easy": {
      "name": "gpt-6.2-astra",
-     "games": 10,
-     "points": 8.5,
-     "percent": 85,
+     "games": 11,
+     "points": 9.5,
+     "percent": 86.36363636363636,
      "foggy": null,
-     "wins": 8,
+     "wins": 9,
      "draws": 1,
      "losses": 1,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 8,
+     "mates": 9,
      "mated": 1,
-     "avgPlies": 109.1,
-     "illegalPerTurn": 0.8848263254113345,
-     "invalidPerTurn": 0.0018281535648994515,
+     "avgPlies": 109.45454545454545,
+     "illegalPerTurn": 0.8443708609271523,
+     "invalidPerTurn": 0.0016556291390728477,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 13.2,
-     "secondsPerTurn": 37.55525045703839,
-     "tokensIn": 8016016,
-     "tokensOut": 295015,
-     "tokensThink": 208263,
+     "capturesPerGame": 13.363636363636363,
+     "secondsPerTurn": 36.000471854304635,
+     "tokensIn": 8648383,
+     "tokensOut": 316985,
+     "tokensThink": 223097,
      "costUsd": 0,
-     "calls": 1032,
-     "turns": 547,
+     "calls": 1115,
+     "turns": 604,
      "violations": 0,
      "late": 1,
      "versus": {
@@ -1682,130 +1626,9 @@
        "points": 2,
        "percent": 100
       },
-      "sonnet-5.5": {
+      "opus-5": {
        "games": 2,
        "points": 2,
-       "percent": 100
-      },
-      "opus-5": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "opus-5.5",
-   "games": 9,
-   "points": 6,
-   "percent": 66.66666666666667,
-   "foggy": null,
-   "wins": 6,
-   "draws": 0,
-   "losses": 3,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 6,
-   "mated": 3,
-   "avgPlies": 107.77777777777777,
-   "illegalPerTurn": 0.2880658436213992,
-   "invalidPerTurn": 0.00411522633744856,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 11.222222222222221,
-   "secondsPerTurn": 15.96904732510288,
-   "tokensIn": 2674579,
-   "tokensOut": 657306,
-   "tokensThink": 441570,
-   "costUsd": 34.41418319999999,
-   "calls": 628,
-   "turns": 486,
-   "violations": 2,
-   "late": 0,
-   "versus": {
-    "gpt-6.2-astra": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gpt-6.2-sol": {
-     "games": 2,
-     "points": 1,
-     "percent": 50
-    },
-    "haiku-5.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "opus-5": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "sonnet-5.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    }
-   },
-   "rating": 1090,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-opus-5-5",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "opus-5.5",
-     "games": 9,
-     "points": 6,
-     "percent": 66.66666666666667,
-     "foggy": null,
-     "wins": 6,
-     "draws": 0,
-     "losses": 3,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 6,
-     "mated": 3,
-     "avgPlies": 107.77777777777777,
-     "illegalPerTurn": 0.2880658436213992,
-     "invalidPerTurn": 0.00411522633744856,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 11.222222222222221,
-     "secondsPerTurn": 15.96904732510288,
-     "tokensIn": 2674579,
-     "tokensOut": 657306,
-     "tokensThink": 441570,
-     "costUsd": 34.41418319999999,
-     "calls": 628,
-     "turns": 486,
-     "violations": 2,
-     "late": 0,
-     "versus": {
-      "gpt-6.2-astra": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gpt-6.2-sol": {
-       "games": 2,
-       "points": 1,
-       "percent": 50
-      },
-      "haiku-5.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "opus-5": {
-       "games": 1,
-       "points": 1,
        "percent": 100
       },
       "sonnet-5.5": {
@@ -1820,30 +1643,30 @@
   },
   {
    "name": "gpt-6.2-sol",
-   "games": 9,
-   "points": 5.5,
-   "percent": 61.111111111111114,
+   "games": 11,
+   "points": 7.5,
+   "percent": 68.18181818181819,
    "foggy": null,
-   "wins": 5,
+   "wins": 7,
    "draws": 1,
    "losses": 3,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 5,
+   "mates": 7,
    "mated": 3,
-   "avgPlies": 88.33333333333333,
-   "illegalPerTurn": 0.3542713567839196,
+   "avgPlies": 87.63636363636364,
+   "illegalPerTurn": 0.35403726708074534,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.444444444444445,
-   "secondsPerTurn": 59.00981909547739,
-   "tokensIn": 4173313,
-   "tokensOut": 1093706,
-   "tokensThink": 1015782,
+   "capturesPerGame": 10.363636363636363,
+   "secondsPerTurn": 60.34105590062112,
+   "tokensIn": 5052342,
+   "tokensOut": 1347170,
+   "tokensThink": 1248416,
    "costUsd": 0,
-   "calls": 539,
-   "turns": 398,
+   "calls": 654,
+   "turns": 483,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -1867,13 +1690,18 @@
      "points": 1,
      "percent": 50
     },
+    "opus-5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
     "sonnet-5.5": {
      "games": 2,
      "points": 1,
      "percent": 50
     }
    },
-   "rating": 1076,
+   "rating": 1107,
    "kind": "model",
    "reference": false,
    "model": "gpt-6.2-sol",
@@ -1882,30 +1710,30 @@
    "byMode": {
     "easy": {
      "name": "gpt-6.2-sol",
-     "games": 9,
-     "points": 5.5,
-     "percent": 61.111111111111114,
+     "games": 11,
+     "points": 7.5,
+     "percent": 68.18181818181819,
      "foggy": null,
-     "wins": 5,
+     "wins": 7,
      "draws": 1,
      "losses": 3,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 5,
+     "mates": 7,
      "mated": 3,
-     "avgPlies": 88.33333333333333,
-     "illegalPerTurn": 0.3542713567839196,
+     "avgPlies": 87.63636363636364,
+     "illegalPerTurn": 0.35403726708074534,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.444444444444445,
-     "secondsPerTurn": 59.00981909547739,
-     "tokensIn": 4173313,
-     "tokensOut": 1093706,
-     "tokensThink": 1015782,
+     "capturesPerGame": 10.363636363636363,
+     "secondsPerTurn": 60.34105590062112,
+     "tokensIn": 5052342,
+     "tokensOut": 1347170,
+     "tokensThink": 1248416,
      "costUsd": 0,
-     "calls": 539,
-     "turns": 398,
+     "calls": 654,
+     "turns": 483,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -1929,10 +1757,136 @@
        "points": 1,
        "percent": 50
       },
+      "opus-5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
       "sonnet-5.5": {
        "games": 2,
        "points": 1,
        "percent": 50
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "opus-5.5",
+   "games": 10,
+   "points": 7,
+   "percent": 70,
+   "foggy": null,
+   "wins": 7,
+   "draws": 0,
+   "losses": 3,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 7,
+   "mated": 3,
+   "avgPlies": 105,
+   "illegalPerTurn": 0.2737642585551331,
+   "invalidPerTurn": 0.0038022813688212928,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 11.1,
+   "secondsPerTurn": 15.885201520912547,
+   "tokensIn": 2839021,
+   "tokensOut": 706147,
+   "tokensThink": 475066,
+   "costUsd": 36.70618719999999,
+   "calls": 672,
+   "turns": 526,
+   "violations": 2,
+   "late": 0,
+   "versus": {
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "opus-5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    }
+   },
+   "rating": 1110,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-opus-5-5",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "opus-5.5",
+     "games": 10,
+     "points": 7,
+     "percent": 70,
+     "foggy": null,
+     "wins": 7,
+     "draws": 0,
+     "losses": 3,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 7,
+     "mated": 3,
+     "avgPlies": 105,
+     "illegalPerTurn": 0.2737642585551331,
+     "invalidPerTurn": 0.0038022813688212928,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 11.1,
+     "secondsPerTurn": 15.885201520912547,
+     "tokensIn": 2839021,
+     "tokensOut": 706147,
+     "tokensThink": 475066,
+     "costUsd": 36.70618719999999,
+     "calls": 672,
+     "turns": 526,
+     "violations": 2,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
+      "gpt-6.2-sol": {
+       "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "haiku-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "opus-5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "sonnet-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
       }
      }
     },
@@ -1989,7 +1943,7 @@
      "percent": 0
     }
    },
-   "rating": 1088,
+   "rating": 1079,
    "kind": "model",
    "reference": false,
    "model": "claude-fable-5-2",
@@ -2051,31 +2005,152 @@
    }
   },
   {
-   "name": "sonnet-5.5",
+   "name": "opus-5",
    "games": 10,
-   "points": 2.5,
-   "percent": 25,
+   "points": 3.5,
+   "percent": 35,
    "foggy": null,
-   "wins": 2,
+   "wins": 3,
    "draws": 1,
-   "losses": 7,
+   "losses": 6,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 2,
-   "mated": 7,
-   "avgPlies": 87.2,
-   "illegalPerTurn": 0.15172413793103448,
+   "mates": 3,
+   "mated": 6,
+   "avgPlies": 105.2,
+   "illegalPerTurn": 0.24761904761904763,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 8.1,
-   "secondsPerTurn": 10.851480459770116,
-   "tokensIn": 1984674,
-   "tokensOut": 483156,
-   "tokensThink": 345633,
-   "costUsd": 12.724416,
-   "calls": 501,
-   "turns": 435,
+   "capturesPerGame": 9,
+   "secondsPerTurn": 60.41244952380953,
+   "tokensIn": 2851670,
+   "tokensOut": 2206226,
+   "tokensThink": 1898441,
+   "costUsd": 83.341545,
+   "calls": 655,
+   "turns": 525,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "opus-5.5": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    }
+   },
+   "rating": 894,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-opus-5",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "opus-5",
+     "games": 10,
+     "points": 3.5,
+     "percent": 35,
+     "foggy": null,
+     "wins": 3,
+     "draws": 1,
+     "losses": 6,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 3,
+     "mated": 6,
+     "avgPlies": 105.2,
+     "illegalPerTurn": 0.24761904761904763,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 9,
+     "secondsPerTurn": 60.41244952380953,
+     "tokensIn": 2851670,
+     "tokensOut": 2206226,
+     "tokensThink": 1898441,
+     "costUsd": 83.341545,
+     "calls": 655,
+     "turns": 525,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "gpt-6.2-astra": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
+      "gpt-6.2-sol": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
+      "haiku-5.5": {
+       "games": 2,
+       "points": 1.5,
+       "percent": 75
+      },
+      "opus-5.5": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
+      "sonnet-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "sonnet-5.5",
+   "games": 12,
+   "points": 2.5,
+   "percent": 20.833333333333332,
+   "foggy": null,
+   "wins": 2,
+   "draws": 1,
+   "losses": 9,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 2,
+   "mated": 9,
+   "avgPlies": 101.91666666666667,
+   "illegalPerTurn": 0.14590163934426228,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 8.833333333333334,
+   "secondsPerTurn": 11.107536065573772,
+   "tokensIn": 2869721,
+   "tokensOut": 695364,
+   "tokensThink": 503131,
+   "costUsd": 18.3666689,
+   "calls": 699,
+   "turns": 610,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -2103,9 +2178,14 @@
      "games": 2,
      "points": 0,
      "percent": 0
+    },
+    "opus-5": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
     }
    },
-   "rating": 870,
+   "rating": 806,
    "kind": "model",
    "reference": false,
    "model": "claude-sonnet-5-5",
@@ -2114,30 +2194,30 @@
    "byMode": {
     "easy": {
      "name": "sonnet-5.5",
-     "games": 10,
+     "games": 12,
      "points": 2.5,
-     "percent": 25,
+     "percent": 20.833333333333332,
      "foggy": null,
      "wins": 2,
      "draws": 1,
-     "losses": 7,
+     "losses": 9,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
      "mates": 2,
-     "mated": 7,
-     "avgPlies": 87.2,
-     "illegalPerTurn": 0.15172413793103448,
+     "mated": 9,
+     "avgPlies": 101.91666666666667,
+     "illegalPerTurn": 0.14590163934426228,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 8.1,
-     "secondsPerTurn": 10.851480459770116,
-     "tokensIn": 1984674,
-     "tokensOut": 483156,
-     "tokensThink": 345633,
-     "costUsd": 12.724416,
-     "calls": 501,
-     "turns": 435,
+     "capturesPerGame": 8.833333333333334,
+     "secondsPerTurn": 11.107536065573772,
+     "tokensIn": 2869721,
+     "tokensOut": 695364,
+     "tokensThink": 503131,
+     "costUsd": 18.3666689,
+     "calls": 699,
+     "turns": 610,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -2165,6 +2245,11 @@
        "games": 2,
        "points": 0,
        "percent": 0
+      },
+      "opus-5": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
       }
      }
     },
@@ -2173,30 +2258,30 @@
   },
   {
    "name": "haiku-5.5",
-   "games": 9,
-   "points": 1,
-   "percent": 11.11111111111111,
+   "games": 11,
+   "points": 1.5,
+   "percent": 13.636363636363637,
    "foggy": null,
    "wins": 1,
-   "draws": 0,
-   "losses": 8,
+   "draws": 1,
+   "losses": 9,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
    "mates": 1,
-   "mated": 8,
-   "avgPlies": 78.66666666666667,
-   "illegalPerTurn": 0.08806818181818182,
+   "mated": 9,
+   "avgPlies": 85.81818181818181,
+   "illegalPerTurn": 0.08936170212765958,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 7.333333333333333,
-   "secondsPerTurn": 12.1798125,
-   "tokensIn": 1420468,
-   "tokensOut": 747023,
-   "tokensThink": 691260,
-   "costUsd": 0.6559119800000001,
-   "calls": 383,
-   "turns": 352,
+   "capturesPerGame": 7.545454545454546,
+   "secondsPerTurn": 12.418053191489362,
+   "tokensIn": 1927433,
+   "tokensOut": 1015205,
+   "tokensThink": 940124,
+   "costUsd": 0.89137018,
+   "calls": 512,
+   "turns": 470,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -2220,13 +2305,18 @@
      "points": 0,
      "percent": 0
     },
+    "opus-5": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
+    },
     "sonnet-5.5": {
      "games": 2,
      "points": 1,
      "percent": 50
     }
    },
-   "rating": 772,
+   "rating": 747,
    "kind": "model",
    "reference": false,
    "model": "claude-haiku-5-5",
@@ -2235,30 +2325,30 @@
    "byMode": {
     "easy": {
      "name": "haiku-5.5",
-     "games": 9,
-     "points": 1,
-     "percent": 11.11111111111111,
+     "games": 11,
+     "points": 1.5,
+     "percent": 13.636363636363637,
      "foggy": null,
      "wins": 1,
-     "draws": 0,
-     "losses": 8,
+     "draws": 1,
+     "losses": 9,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
      "mates": 1,
-     "mated": 8,
-     "avgPlies": 78.66666666666667,
-     "illegalPerTurn": 0.08806818181818182,
+     "mated": 9,
+     "avgPlies": 85.81818181818181,
+     "illegalPerTurn": 0.08936170212765958,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 7.333333333333333,
-     "secondsPerTurn": 12.1798125,
-     "tokensIn": 1420468,
-     "tokensOut": 747023,
-     "tokensThink": 691260,
-     "costUsd": 0.6559119800000001,
-     "calls": 383,
-     "turns": 352,
+     "capturesPerGame": 7.545454545454546,
+     "secondsPerTurn": 12.418053191489362,
+     "tokensIn": 1927433,
+     "tokensOut": 1015205,
+     "tokensThink": 940124,
+     "costUsd": 0.89137018,
+     "calls": 512,
+     "turns": 470,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -2282,101 +2372,15 @@
        "points": 0,
        "percent": 0
       },
+      "opus-5": {
+       "games": 2,
+       "points": 0.5,
+       "percent": 25
+      },
       "sonnet-5.5": {
        "games": 2,
        "points": 1,
        "percent": 50
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "opus-5",
-   "games": 2,
-   "points": 0,
-   "percent": 0,
-   "foggy": null,
-   "wins": 0,
-   "draws": 0,
-   "losses": 2,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 0,
-   "mated": 2,
-   "avgPlies": 51.5,
-   "illegalPerTurn": 0.0392156862745098,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 5.5,
-   "secondsPerTurn": 31.86592156862745,
-   "tokensIn": 195124,
-   "tokensOut": 108494,
-   "tokensThink": 84898,
-   "costUsd": 4.66306,
-   "calls": 53,
-   "turns": 51,
-   "violations": 0,
-   "late": 0,
-   "versus": {
-    "opus-5.5": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    },
-    "gpt-6.2-astra": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    }
-   },
-   "rating": 875,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-opus-5",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "opus-5",
-     "games": 2,
-     "points": 0,
-     "percent": 0,
-     "foggy": null,
-     "wins": 0,
-     "draws": 0,
-     "losses": 2,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 0,
-     "mated": 2,
-     "avgPlies": 51.5,
-     "illegalPerTurn": 0.0392156862745098,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 5.5,
-     "secondsPerTurn": 31.86592156862745,
-     "tokensIn": 195124,
-     "tokensOut": 108494,
-     "tokensThink": 84898,
-     "costUsd": 4.66306,
-     "calls": 53,
-     "turns": 51,
-     "violations": 0,
-     "late": 0,
-     "versus": {
-      "opus-5.5": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
-      },
-      "gpt-6.2-astra": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
       }
      }
     },
@@ -2387,23 +2391,23 @@
  "errors": [
   {
    "id": "easy__fable-5.2__gpt-6.2-astra__1",
-   "error": "fable-5.2: fable-5.2: still limited after 360 min (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
+   "error": "fable-5.2: fable-5.2: limited until 2026-12-13 08:00 UTC (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
   },
   {
    "id": "easy__fable-5.2__opus-5.5__1",
-   "error": "fable-5.2: fable-5.2: still limited after 360 min (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
+   "error": "fable-5.2: fable-5.2: limited until 2026-12-13 08:00 UTC (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
   },
   {
    "id": "easy__gpt-6.2-sol__fable-5.2__1",
-   "error": "fable-5.2: fable-5.2: still limited after 360 min (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
+   "error": "fable-5.2: fable-5.2: limited until 2026-12-13 08:00 UTC (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
   },
   {
    "id": "easy__haiku-5.5__fable-5.2__1",
-   "error": "fable-5.2: fable-5.2: still limited after 360 min (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
+   "error": "fable-5.2: fable-5.2: limited until 2026-12-13 08:00 UTC (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
   },
   {
    "id": "easy__opus-5.5__fable-5.2__1",
-   "error": "fable-5.2: fable-5.2: still limited after 360 min (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
+   "error": "fable-5.2: fable-5.2: limited until 2026-12-13 08:00 UTC (Claude Code: 429 You've hit your Fable limit · resets Dec 13, 8am (Europe/London). Switch to another model, or manage usage credits at https://claude.ai/settings/usage?from=cc_cli_limit_message, to continue.)"
   }
  ],
  "games": [
@@ -2422,7 +2426,7 @@
     "b": 2
    },
    "round": 10,
-   "seconds": 24739
+   "seconds": 24740
   },
   {
    "id": "easy__fable-5.2__gpt-6.2-sol__1",
@@ -2479,7 +2483,7 @@
     "b": 7
    },
    "round": 10,
-   "seconds": 23987
+   "seconds": 23988
   },
   {
    "id": "easy__fable-5.2__sonnet-5.5__1",
@@ -2582,6 +2586,26 @@
    "seconds": 2294
   },
   {
+   "id": "easy__gpt-6.2-astra__opus-5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "opus-5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 113,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 23,
+    "b": 0
+   },
+   "round": 11,
+   "seconds": 4971
+  },
+  {
    "id": "easy__gpt-6.2-astra__sonnet-5.5__1",
    "mode": "easy",
    "white": "gpt-6.2-astra",
@@ -2616,7 +2640,7 @@
     "b": 7
    },
    "round": 9,
-   "seconds": 24936
+   "seconds": 24938
   },
   {
    "id": "easy__gpt-6.2-sol__gpt-6.2-astra__1",
@@ -2679,6 +2703,26 @@
    "seconds": 5050
   },
   {
+   "id": "easy__gpt-6.2-sol__opus-5__1",
+   "mode": "easy",
+   "white": "gpt-6.2-sol",
+   "black": "opus-5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 115,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 31,
+    "b": 7
+   },
+   "round": 11,
+   "seconds": 7854
+  },
+  {
    "id": "easy__gpt-6.2-sol__sonnet-5.5__1",
    "mode": "easy",
    "white": "gpt-6.2-sol",
@@ -2713,7 +2757,7 @@
     "b": 30
    },
    "round": 10,
-   "seconds": 22656
+   "seconds": 22658
   },
   {
    "id": "easy__haiku-5.5__gpt-6.2-astra__1",
@@ -2776,6 +2820,26 @@
    "seconds": 922
   },
   {
+   "id": "easy__haiku-5.5__opus-5__1",
+   "mode": "easy",
+   "white": "haiku-5.5",
+   "black": "opus-5",
+   "winner": null,
+   "reason": "fivefold",
+   "adjudicated": false,
+   "plies": 123,
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "material": {
+    "w": 4,
+    "b": 14
+   },
+   "round": 12,
+   "seconds": 4649
+  },
+  {
    "id": "easy__haiku-5.5__sonnet-5.5__1",
    "mode": "easy",
    "white": "haiku-5.5",
@@ -2810,7 +2874,7 @@
     "b": 28
    },
    "round": 9,
-   "seconds": 25151
+   "seconds": 25153
   },
   {
    "id": "easy__opus-5.5__gpt-6.2-astra__1",
@@ -2933,6 +2997,86 @@
    "seconds": 706
   },
   {
+   "id": "easy__opus-5__gpt-6.2-sol__1",
+   "mode": "easy",
+   "white": "opus-5",
+   "black": "gpt-6.2-sol",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 54,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 13,
+    "b": 25
+   },
+   "round": 12,
+   "seconds": 2894
+  },
+  {
+   "id": "easy__opus-5__haiku-5.5__1",
+   "mode": "easy",
+   "white": "opus-5",
+   "black": "haiku-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 113,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 33,
+    "b": 3
+   },
+   "round": 11,
+   "seconds": 5979
+  },
+  {
+   "id": "easy__opus-5__opus-5.5__1",
+   "mode": "easy",
+   "white": "opus-5",
+   "black": "opus-5.5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 80,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 9,
+    "b": 25
+   },
+   "round": 12,
+   "seconds": 2201
+  },
+  {
+   "id": "easy__opus-5__sonnet-5.5__1",
+   "mode": "easy",
+   "white": "opus-5",
+   "black": "sonnet-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 181,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 10,
+    "b": 8
+   },
+   "round": 11,
+   "seconds": 5274
+  },
+  {
    "id": "easy__sonnet-5.5__fable-5.2__1",
    "mode": "easy",
    "white": "sonnet-5.5",
@@ -3031,6 +3175,26 @@
    },
    "round": 5,
    "seconds": 854
+  },
+  {
+   "id": "easy__sonnet-5.5__opus-5__1",
+   "mode": "easy",
+   "white": "sonnet-5.5",
+   "black": "opus-5",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 170,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 4,
+    "b": 19
+   },
+   "round": 12,
+   "seconds": 7342
   }
  ],
  "snapshot": true
