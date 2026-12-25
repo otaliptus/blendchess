@@ -1,675 +1,395 @@
 {
  "name": "cup",
  "title": "Foggy Cup 1",
- "updatedAt": 1798156881036,
+ "updatedAt": 1798158877058,
  "progress": {
-  "scheduled": 306,
-  "played": 190,
-  "left": 116,
+  "scheduled": 240,
+  "played": 163,
+  "left": 77,
   "running": [],
   "upcoming": [
-   {
-    "id": "easy__fable-5.1__gpt-6.2-sol__1",
-    "mode": "easy",
-    "white": "fable-5.1",
-    "black": "gpt-6.2-sol",
-    "round": 22,
-    "pliesSoFar": 44
-   },
    {
     "id": "easy__fable-5.2__gemini-4-neon__1",
     "mode": "easy",
     "white": "fable-5.2",
     "black": "gemini-4-neon",
-    "round": 23,
-    "pliesSoFar": 19
+    "round": 19,
+    "pliesSoFar": 38
    },
    {
     "id": "easy__gemini-4-neon__sonnet-5__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "sonnet-5",
-    "round": 23,
-    "pliesSoFar": 40
-   },
-   {
-    "id": "easy__sonnet-4.6__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "sonnet-4.6",
-    "black": "gemini-4-neon",
-    "round": 23,
-    "pliesSoFar": 9
-   },
-   {
-    "id": "easy__gemini-4-neon__fable-5.1__1",
-    "mode": "easy",
-    "white": "gemini-4-neon",
-    "black": "fable-5.1",
-    "round": 23,
-    "pliesSoFar": 26
-   },
-   {
-    "id": "easy__gemini-4-neon__opus-5__1",
-    "mode": "easy",
-    "white": "gemini-4-neon",
-    "black": "opus-5",
-    "round": 23,
-    "pliesSoFar": 16
-   },
-   {
-    "id": "easy__opus-4.8__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "opus-4.8",
-    "black": "gemini-4-neon",
-    "round": 23,
-    "pliesSoFar": 15
-   },
-   {
-    "id": "easy__gemini-4-neon__haiku-4.5__1",
-    "mode": "easy",
-    "white": "gemini-4-neon",
-    "black": "haiku-4.5",
-    "round": 23,
-    "pliesSoFar": 33
-   },
-   {
-    "id": "easy__gpt-6.2-sol__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "gpt-6.2-sol",
-    "black": "gemini-4-neon",
-    "round": 23,
-    "pliesSoFar": 7
-   },
-   {
-    "id": "easy__gemini-4-neon__gpt-6.2-astra__1",
-    "mode": "easy",
-    "white": "gemini-4-neon",
-    "black": "gpt-6.2-astra",
-    "round": 24,
-    "pliesSoFar": 18
-   },
-   {
-    "id": "easy__sonnet-5.5__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "sonnet-5.5",
-    "black": "gemini-4-neon",
-    "round": 24,
-    "pliesSoFar": 15
-   },
-   {
-    "id": "easy__gemini-4-neon__fable-5.2__1",
-    "mode": "easy",
-    "white": "gemini-4-neon",
-    "black": "fable-5.2",
-    "round": 24,
-    "pliesSoFar": 20
-   },
-   {
-    "id": "easy__sonnet-5__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "sonnet-5",
-    "black": "gemini-4-neon",
-    "round": 24,
-    "pliesSoFar": 14
-   },
-   {
-    "id": "easy__gemini-4-neon__sonnet-4.6__1",
-    "mode": "easy",
-    "white": "gemini-4-neon",
-    "black": "sonnet-4.6",
-    "round": 24,
-    "pliesSoFar": 16
+    "round": 19,
+    "pliesSoFar": 48
    },
    {
     "id": "easy__fable-5.1__gemini-4-neon__1",
     "mode": "easy",
     "white": "fable-5.1",
     "black": "gemini-4-neon",
-    "round": 24,
-    "pliesSoFar": 9
+    "round": 19,
+    "pliesSoFar": 19
    },
    {
     "id": "easy__opus-5.5__gemini-4-neon__1",
     "mode": "easy",
     "white": "opus-5.5",
     "black": "gemini-4-neon",
-    "round": 24,
-    "pliesSoFar": 13
+    "round": 19,
+    "pliesSoFar": 31
    },
    {
     "id": "easy__gemini-4-neon__haiku-5.5__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "haiku-5.5",
-    "round": 24,
-    "pliesSoFar": 20
+    "round": 19,
+    "pliesSoFar": 44
    },
    {
     "id": "easy__opus-5__gemini-4-neon__1",
     "mode": "easy",
     "white": "opus-5",
     "black": "gemini-4-neon",
-    "round": 24,
-    "pliesSoFar": 15
+    "round": 19,
+    "pliesSoFar": 19
    },
    {
     "id": "easy__gemini-4-neon__opus-4.8__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "opus-4.8",
-    "round": 24,
+    "round": 19,
+    "pliesSoFar": 42
+   },
+   {
+    "id": "easy__gpt-6.2-sol__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "gemini-4-neon",
+    "round": 19,
+    "pliesSoFar": 14
+   },
+   {
+    "id": "easy__gemini-4-neon__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "gpt-6.2-astra",
+    "round": 20,
+    "pliesSoFar": 36
+   },
+   {
+    "id": "easy__sonnet-5.5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "sonnet-5.5",
+    "black": "gemini-4-neon",
+    "round": 20,
+    "pliesSoFar": 21
+   },
+   {
+    "id": "easy__gemini-4-neon__fable-5.2__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "fable-5.2",
+    "round": 20,
+    "pliesSoFar": 42
+   },
+   {
+    "id": "easy__sonnet-5__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "sonnet-5",
+    "black": "gemini-4-neon",
+    "round": 20,
     "pliesSoFar": 26
    },
    {
-    "id": "easy__haiku-4.5__gemini-4-neon__1",
+    "id": "easy__gemini-4-neon__fable-5.1__1",
     "mode": "easy",
-    "white": "haiku-4.5",
+    "white": "gemini-4-neon",
+    "black": "fable-5.1",
+    "round": 20,
+    "pliesSoFar": 30
+   },
+   {
+    "id": "easy__gemini-4-neon__opus-5__1",
+    "mode": "easy",
+    "white": "gemini-4-neon",
+    "black": "opus-5",
+    "round": 20,
+    "pliesSoFar": 22
+   },
+   {
+    "id": "easy__opus-4.8__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "opus-4.8",
     "black": "gemini-4-neon",
-    "round": 24,
-    "pliesSoFar": 9
+    "round": 20,
+    "pliesSoFar": 25
    },
    {
     "id": "easy__gemini-4-neon__gpt-6.2-sol__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "gpt-6.2-sol",
-    "round": 24,
-    "pliesSoFar": 15
+    "round": 20,
+    "pliesSoFar": 30
    },
    {
     "id": "easy__gpt-6.2-astra__gemini-helium__1",
     "mode": "easy",
     "white": "gpt-6.2-astra",
     "black": "gemini-helium",
-    "round": 27,
-    "pliesSoFar": 27
-   },
-   {
-    "id": "easy__gemini-helium__opus-4.8__1",
-    "mode": "easy",
-    "white": "gemini-helium",
-    "black": "opus-4.8",
-    "round": 27,
-    "pliesSoFar": 110
-   },
-   {
-    "id": "easy__gpt-6.2-sol__gemini-helium__1",
-    "mode": "easy",
-    "white": "gpt-6.2-sol",
-    "black": "gemini-helium",
-    "round": 27,
-    "pliesSoFar": 16
-   },
-   {
-    "id": "easy__gemini-helium__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "gemini-helium",
-    "black": "gemini-4-neon",
-    "round": 27,
-    "pliesSoFar": 12
-   },
-   {
-    "id": "easy__gemini-helium__gpt-6.2-astra__1",
-    "mode": "easy",
-    "white": "gemini-helium",
-    "black": "gpt-6.2-astra",
-    "round": 28,
-    "pliesSoFar": 20
-   },
-   {
-    "id": "easy__fable-5.1__gemini-helium__1",
-    "mode": "easy",
-    "white": "fable-5.1",
-    "black": "gemini-helium",
-    "round": 28,
-    "pliesSoFar": 111
+    "round": 23,
+    "pliesSoFar": 57
    },
    {
     "id": "easy__gemini-helium__opus-5.5__1",
     "mode": "easy",
     "white": "gemini-helium",
     "black": "opus-5.5",
-    "round": 28,
-    "pliesSoFar": 74
+    "round": 23,
+    "pliesSoFar": 76
+   },
+   {
+    "id": "easy__gpt-6.2-sol__gemini-helium__1",
+    "mode": "easy",
+    "white": "gpt-6.2-sol",
+    "black": "gemini-helium",
+    "round": 23,
+    "pliesSoFar": 35
+   },
+   {
+    "id": "easy__gemini-helium__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "gemini-helium",
+    "black": "gemini-4-neon",
+    "round": 23,
+    "pliesSoFar": 21
+   },
+   {
+    "id": "easy__gemini-helium__gpt-6.2-astra__1",
+    "mode": "easy",
+    "white": "gemini-helium",
+    "black": "gpt-6.2-astra",
+    "round": 24,
+    "pliesSoFar": 48
    },
    {
     "id": "easy__gemini-helium__gpt-6.2-sol__1",
     "mode": "easy",
     "white": "gemini-helium",
     "black": "gpt-6.2-sol",
-    "round": 28,
-    "pliesSoFar": 19
+    "round": 24,
+    "pliesSoFar": 40
    },
    {
     "id": "easy__gemini-4-neon__gemini-helium__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "gemini-helium",
-    "round": 28,
-    "pliesSoFar": 15
+    "round": 24,
+    "pliesSoFar": 22
    },
    {
     "id": "easy__gpt-6.2-sol__muse-ember-1.1__1",
     "mode": "easy",
     "white": "gpt-6.2-sol",
     "black": "muse-ember-1.1",
-    "round": 29,
-    "pliesSoFar": 40
-   },
-   {
-    "id": "easy__muse-ember-1.1__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "muse-ember-1.1",
-    "black": "gemini-4-neon",
-    "round": 29,
-    "pliesSoFar": 13
-   },
-   {
-    "id": "easy__muse-ember-1.1__gpt-6.2-astra__1",
-    "mode": "easy",
-    "white": "muse-ember-1.1",
-    "black": "gpt-6.2-astra",
-    "round": 29,
-    "pliesSoFar": 56
-   },
-   {
-    "id": "easy__muse-ember-1.1__gpt-6.2-sol__1",
-    "mode": "easy",
-    "white": "muse-ember-1.1",
-    "black": "gpt-6.2-sol",
-    "round": 30,
-    "pliesSoFar": 40
+    "round": 25,
+    "pliesSoFar": 57
    },
    {
     "id": "easy__gemini-4-neon__muse-ember-1.1__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "muse-ember-1.1",
-    "round": 30,
-    "pliesSoFar": 20
+    "round": 25,
+    "pliesSoFar": 28
    },
    {
-    "id": "easy__gpt-6.2-astra__muse-ember-1.1__1",
+    "id": "easy__muse-ember-1.1__gpt-6.2-sol__1",
     "mode": "easy",
-    "white": "gpt-6.2-astra",
-    "black": "muse-ember-1.1",
-    "round": 30,
-    "pliesSoFar": 72
+    "white": "muse-ember-1.1",
+    "black": "gpt-6.2-sol",
+    "round": 26,
+    "pliesSoFar": 73
    },
    {
-    "id": "easy__gpt-6.2-astra__opus-5.6__1",
+    "id": "easy__muse-ember-1.1__gemini-4-neon__1",
     "mode": "easy",
-    "white": "gpt-6.2-astra",
-    "black": "opus-5.6",
-    "round": 31,
-    "pliesSoFar": 79
-   },
-   {
-    "id": "easy__opus-5.6__muse-ember-1.1__1",
-    "mode": "easy",
-    "white": "opus-5.6",
-    "black": "muse-ember-1.1",
-    "round": 31,
-    "pliesSoFar": 45
+    "white": "muse-ember-1.1",
+    "black": "gemini-4-neon",
+    "round": 26,
+    "pliesSoFar": 25
    },
    {
     "id": "easy__gemini-4-neon__opus-5.6__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "opus-5.6",
-    "round": 31,
-    "pliesSoFar": 10
+    "round": 27,
+    "pliesSoFar": 23
    },
    {
     "id": "easy__opus-5.6__gemini-helium__1",
     "mode": "easy",
     "white": "opus-5.6",
     "black": "gemini-helium",
-    "round": 31,
-    "pliesSoFar": 18
+    "round": 27,
+    "pliesSoFar": 37
    },
    {
     "id": "easy__gpt-6.2-sol__opus-5.6__1",
     "mode": "easy",
     "white": "gpt-6.2-sol",
     "black": "opus-5.6",
-    "round": 31,
-    "pliesSoFar": 38
+    "round": 27,
+    "pliesSoFar": 67
    },
    {
     "id": "easy__opus-5.6__sonnet-5__1",
     "mode": "easy",
     "white": "opus-5.6",
     "black": "sonnet-5",
-    "round": 31,
-    "pliesSoFar": 51
-   },
-   {
-    "id": "easy__sonnet-4.6__opus-5.6__1",
-    "mode": "easy",
-    "white": "sonnet-4.6",
-    "black": "opus-5.6",
-    "round": 31,
-    "pliesSoFar": 26
-   },
-   {
-    "id": "easy__opus-5.6__opus-5.5__1",
-    "mode": "easy",
-    "white": "opus-5.6",
-    "black": "opus-5.5",
-    "round": 31,
-    "pliesSoFar": 102
-   },
-   {
-    "id": "easy__opus-5.6__opus-5__1",
-    "mode": "easy",
-    "white": "opus-5.6",
-    "black": "opus-5",
-    "round": 31,
-    "pliesSoFar": 53
-   },
-   {
-    "id": "easy__opus-5.6__haiku-4.5__1",
-    "mode": "easy",
-    "white": "opus-5.6",
-    "black": "haiku-4.5",
-    "round": 31,
-    "pliesSoFar": 43
-   },
-   {
-    "id": "easy__muse-ember-1.1__opus-5.6__1",
-    "mode": "easy",
-    "white": "muse-ember-1.1",
-    "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 42
+    "round": 27,
+    "pliesSoFar": 85
    },
    {
     "id": "easy__opus-5.6__gemini-4-neon__1",
     "mode": "easy",
     "white": "opus-5.6",
     "black": "gemini-4-neon",
-    "round": 32,
-    "pliesSoFar": 7
+    "round": 28,
+    "pliesSoFar": 13
    },
    {
     "id": "easy__gemini-helium__opus-5.6__1",
     "mode": "easy",
     "white": "gemini-helium",
     "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 18
-   },
-   {
-    "id": "easy__opus-5.6__gpt-6.2-sol__1",
-    "mode": "easy",
-    "white": "opus-5.6",
-    "black": "gpt-6.2-sol",
-    "round": 32,
-    "pliesSoFar": 49
-   },
-   {
-    "id": "easy__sonnet-5.5__opus-5.6__1",
-    "mode": "easy",
-    "white": "sonnet-5.5",
-    "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 87
+    "round": 28,
+    "pliesSoFar": 38
    },
    {
     "id": "easy__opus-5.6__fable-5.2__1",
     "mode": "easy",
     "white": "opus-5.6",
     "black": "fable-5.2",
-    "round": 32,
-    "pliesSoFar": 74
+    "round": 28,
+    "pliesSoFar": 109
    },
    {
-    "id": "easy__sonnet-5__opus-5.6__1",
-    "mode": "easy",
-    "white": "sonnet-5",
-    "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 32
-   },
-   {
-    "id": "easy__opus-5.6__sonnet-4.6__1",
+    "id": "easy__opus-5.6__opus-5__1",
     "mode": "easy",
     "white": "opus-5.6",
-    "black": "sonnet-4.6",
-    "round": 32,
-    "pliesSoFar": 33
-   },
-   {
-    "id": "easy__fable-5.1__opus-5.6__1",
-    "mode": "easy",
-    "white": "fable-5.1",
-    "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 74
-   },
-   {
-    "id": "easy__opus-5__opus-5.6__1",
-    "mode": "easy",
-    "white": "opus-5",
-    "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 75
-   },
-   {
-    "id": "easy__haiku-4.5__opus-5.6__1",
-    "mode": "easy",
-    "white": "haiku-4.5",
-    "black": "opus-5.6",
-    "round": 32,
-    "pliesSoFar": 37
+    "black": "opus-5",
+    "round": 28,
+    "pliesSoFar": 86
    },
    {
     "id": "easy__gpt-6.2-sol__sonnet-5.6__1",
     "mode": "easy",
     "white": "gpt-6.2-sol",
     "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 57
-   },
-   {
-    "id": "easy__sonnet-5.6__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "gemini-4-neon",
-    "round": 33,
-    "pliesSoFar": 13
-   },
-   {
-    "id": "easy__gemini-helium__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "gemini-helium",
-    "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 23
-   },
-   {
-    "id": "easy__gpt-6.2-astra__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "gpt-6.2-astra",
-    "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 75
-   },
-   {
-    "id": "easy__sonnet-5.6__muse-ember-1.1__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "muse-ember-1.1",
-    "round": 33,
-    "pliesSoFar": 35
-   },
-   {
-    "id": "easy__opus-5__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "opus-5",
-    "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 63
-   },
-   {
-    "id": "easy__sonnet-5.6__opus-4.8__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "opus-4.8",
-    "round": 33,
-    "pliesSoFar": 66
-   },
-   {
-    "id": "easy__haiku-4.5__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "haiku-4.5",
-    "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 44
-   },
-   {
-    "id": "easy__sonnet-5.6__opus-5.6__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "opus-5.6",
-    "round": 33,
-    "pliesSoFar": 50
-   },
-   {
-    "id": "easy__fable-5.2__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "fable-5.2",
-    "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 59
-   },
-   {
-    "id": "easy__sonnet-5.6__sonnet-5__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "sonnet-5",
-    "round": 33,
-    "pliesSoFar": 50
-   },
-   {
-    "id": "easy__sonnet-4.6__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "sonnet-4.6",
-    "black": "sonnet-5.6",
-    "round": 33,
-    "pliesSoFar": 31
-   },
-   {
-    "id": "easy__sonnet-5.6__gpt-6.2-sol__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "gpt-6.2-sol",
-    "round": 34,
-    "pliesSoFar": 40
+    "round": 29,
+    "pliesSoFar": 85
    },
    {
     "id": "easy__gemini-4-neon__sonnet-5.6__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 12
+    "round": 29,
+    "pliesSoFar": 32
    },
    {
     "id": "easy__sonnet-5.6__gemini-helium__1",
     "mode": "easy",
     "white": "sonnet-5.6",
     "black": "gemini-helium",
-    "round": 34,
-    "pliesSoFar": 18
+    "round": 29,
+    "pliesSoFar": 35
    },
    {
     "id": "easy__sonnet-5.6__gpt-6.2-astra__1",
     "mode": "easy",
     "white": "sonnet-5.6",
     "black": "gpt-6.2-astra",
-    "round": 34,
-    "pliesSoFar": 71
+    "round": 29,
+    "pliesSoFar": 133
    },
    {
-    "id": "easy__muse-ember-1.1__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "muse-ember-1.1",
-    "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 48
-   },
-   {
-    "id": "easy__haiku-5.5__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "haiku-5.5",
-    "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 77
-   },
-   {
-    "id": "easy__sonnet-5.6__opus-5__1",
+    "id": "easy__sonnet-5.6__muse-ember-1.1__1",
     "mode": "easy",
     "white": "sonnet-5.6",
-    "black": "opus-5",
-    "round": 34,
-    "pliesSoFar": 57
-   },
-   {
-    "id": "easy__sonnet-5.6__haiku-4.5__1",
-    "mode": "easy",
-    "white": "sonnet-5.6",
-    "black": "haiku-4.5",
-    "round": 34,
-    "pliesSoFar": 34
-   },
-   {
-    "id": "easy__opus-5.6__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "opus-5.6",
-    "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 61
-   },
-   {
-    "id": "easy__sonnet-5.5__sonnet-5.6__1",
-    "mode": "easy",
-    "white": "sonnet-5.5",
-    "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 65
+    "black": "muse-ember-1.1",
+    "round": 29,
+    "pliesSoFar": 76
    },
    {
     "id": "easy__sonnet-5__sonnet-5.6__1",
     "mode": "easy",
     "white": "sonnet-5",
     "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 40
+    "round": 29,
+    "pliesSoFar": 62
    },
    {
-    "id": "easy__sonnet-5.6__sonnet-4.6__1",
+    "id": "easy__sonnet-5.6__gemini-4-neon__1",
     "mode": "easy",
     "white": "sonnet-5.6",
-    "black": "sonnet-4.6",
-    "round": 34,
-    "pliesSoFar": 31
+    "black": "gemini-4-neon",
+    "round": 30,
+    "pliesSoFar": 29
    },
    {
-    "id": "easy__fable-5.1__sonnet-5.6__1",
+    "id": "easy__gemini-helium__sonnet-5.6__1",
     "mode": "easy",
-    "white": "fable-5.1",
+    "white": "gemini-helium",
     "black": "sonnet-5.6",
-    "round": 34,
-    "pliesSoFar": 86
+    "round": 30,
+    "pliesSoFar": 52
+   },
+   {
+    "id": "easy__gpt-6.2-astra__sonnet-5.6__1",
+    "mode": "easy",
+    "white": "gpt-6.2-astra",
+    "black": "sonnet-5.6",
+    "round": 30,
+    "pliesSoFar": 119
+   },
+   {
+    "id": "easy__sonnet-5.6__opus-5__1",
+    "mode": "easy",
+    "white": "sonnet-5.6",
+    "black": "opus-5",
+    "round": 30,
+    "pliesSoFar": 96
+   },
+   {
+    "id": "easy__sonnet-5.6__opus-5.6__1",
+    "mode": "easy",
+    "white": "sonnet-5.6",
+    "black": "opus-5.6",
+    "round": 30,
+    "pliesSoFar": 75
+   },
+   {
+    "id": "easy__fable-5.2__sonnet-5.6__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "sonnet-5.6",
+    "round": 30,
+    "pliesSoFar": 87
    },
    {
     "id": "easy__gpt-6.2-sol__gemini-4-carbon__1",
     "mode": "easy",
     "white": "gpt-6.2-sol",
     "black": "gemini-4-carbon",
-    "round": 25,
+    "round": 21,
     "pliesSoFar": 43
    },
    {
@@ -677,7 +397,7 @@
     "mode": "easy",
     "white": "opus-5.5",
     "black": "gemini-4-carbon",
-    "round": 25,
+    "round": 21,
     "pliesSoFar": 35
    },
    {
@@ -685,7 +405,7 @@
     "mode": "easy",
     "white": "gemini-4-carbon",
     "black": "haiku-5.5",
-    "round": 25,
+    "round": 21,
     "pliesSoFar": 43
    },
    {
@@ -693,7 +413,7 @@
     "mode": "easy",
     "white": "opus-5",
     "black": "gemini-4-carbon",
-    "round": 25,
+    "round": 21,
     "pliesSoFar": 44
    },
    {
@@ -701,119 +421,7 @@
     "mode": "easy",
     "white": "gemini-4-carbon",
     "black": "opus-4.8",
-    "round": 25,
-    "pliesSoFar": 6
-   },
-   {
-    "id": "easy__haiku-4.5__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "haiku-4.5",
-    "black": "gemini-4-carbon",
-    "round": 25,
-    "pliesSoFar": 33
-   },
-   {
-    "id": "easy__gpt-6.2-astra__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "gpt-6.2-astra",
-    "black": "gemini-4-carbon",
-    "round": 25,
-    "pliesSoFar": 9
-   },
-   {
-    "id": "easy__gemini-4-carbon__sonnet-5.5__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "sonnet-5.5",
-    "round": 25,
-    "pliesSoFar": 2
-   },
-   {
-    "id": "easy__fable-5.2__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "fable-5.2",
-    "black": "gemini-4-carbon",
-    "round": 25,
-    "pliesSoFar": 5
-   },
-   {
-    "id": "easy__gemini-4-carbon__sonnet-5__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "sonnet-5",
-    "round": 25,
-    "pliesSoFar": 4
-   },
-   {
-    "id": "easy__sonnet-4.6__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "sonnet-4.6",
-    "black": "gemini-4-carbon",
-    "round": 25,
-    "pliesSoFar": 7
-   },
-   {
-    "id": "easy__gemini-4-carbon__fable-5.1__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "fable-5.1",
-    "round": 25,
-    "pliesSoFar": 8
-   },
-   {
-    "id": "easy__gemini-4-carbon__gemini-4-neon__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "gemini-4-neon",
-    "round": 25,
-    "pliesSoFar": 3
-   },
-   {
-    "id": "easy__gemini-4-carbon__gpt-6.2-sol__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "gpt-6.2-sol",
-    "round": 26,
-    "pliesSoFar": 2
-   },
-   {
-    "id": "easy__gemini-4-carbon__opus-5.5__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "opus-5.5",
-    "round": 26,
-    "pliesSoFar": 6
-   },
-   {
-    "id": "easy__haiku-5.5__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "haiku-5.5",
-    "black": "gemini-4-carbon",
-    "round": 26,
-    "pliesSoFar": 7
-   },
-   {
-    "id": "easy__gemini-4-carbon__opus-5__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "opus-5",
-    "round": 26,
-    "pliesSoFar": 2
-   },
-   {
-    "id": "easy__opus-4.8__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "opus-4.8",
-    "black": "gemini-4-carbon",
-    "round": 26,
-    "pliesSoFar": 7
-   },
-   {
-    "id": "easy__gemini-4-carbon__haiku-4.5__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "haiku-4.5",
-    "round": 26,
+    "round": 21,
     "pliesSoFar": 6
    },
    {
@@ -821,7 +429,7 @@
     "mode": "easy",
     "white": "gemini-4-carbon",
     "black": "gpt-6.2-astra",
-    "round": 26,
+    "round": 21,
     "pliesSoFar": 6
    },
    {
@@ -829,7 +437,7 @@
     "mode": "easy",
     "white": "sonnet-5.5",
     "black": "gemini-4-carbon",
-    "round": 26,
+    "round": 21,
     "pliesSoFar": 7
    },
    {
@@ -837,7 +445,7 @@
     "mode": "easy",
     "white": "gemini-4-carbon",
     "black": "fable-5.2",
-    "round": 26,
+    "round": 21,
     "pliesSoFar": 8
    },
    {
@@ -845,55 +453,135 @@
     "mode": "easy",
     "white": "sonnet-5",
     "black": "gemini-4-carbon",
-    "round": 26,
+    "round": 21,
     "pliesSoFar": 7
    },
    {
-    "id": "easy__gemini-4-carbon__sonnet-4.6__1",
+    "id": "easy__gemini-4-carbon__fable-5.1__1",
     "mode": "easy",
     "white": "gemini-4-carbon",
-    "black": "sonnet-4.6",
-    "round": 26,
-    "pliesSoFar": 6
-   },
-   {
-    "id": "easy__fable-5.1__gemini-4-carbon__1",
-    "mode": "easy",
-    "white": "fable-5.1",
-    "black": "gemini-4-carbon",
-    "round": 26,
-    "pliesSoFar": 5
+    "black": "fable-5.1",
+    "round": 21,
+    "pliesSoFar": 8
    },
    {
     "id": "easy__gemini-4-neon__gemini-4-carbon__1",
     "mode": "easy",
     "white": "gemini-4-neon",
     "black": "gemini-4-carbon",
-    "round": 26,
+    "round": 21,
     "pliesSoFar": 5
    },
    {
-    "id": "easy__gemini-4-carbon__gemini-helium__1",
+    "id": "easy__gemini-4-carbon__gpt-6.2-sol__1",
     "mode": "easy",
     "white": "gemini-4-carbon",
-    "black": "gemini-helium",
-    "round": 27,
+    "black": "gpt-6.2-sol",
+    "round": 22,
+    "pliesSoFar": 2
+   },
+   {
+    "id": "easy__gemini-4-carbon__opus-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "opus-5.5",
+    "round": 22,
+    "pliesSoFar": 6
+   },
+   {
+    "id": "easy__haiku-5.5__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "haiku-5.5",
+    "black": "gemini-4-carbon",
+    "round": 22,
+    "pliesSoFar": 7
+   },
+   {
+    "id": "easy__gemini-4-carbon__opus-5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "opus-5",
+    "round": 22,
+    "pliesSoFar": 2
+   },
+   {
+    "id": "easy__opus-4.8__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "opus-4.8",
+    "black": "gemini-4-carbon",
+    "round": 22,
+    "pliesSoFar": 7
+   },
+   {
+    "id": "easy__gpt-6.2-astra__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "gpt-6.2-astra",
+    "black": "gemini-4-carbon",
+    "round": 22,
+    "pliesSoFar": 9
+   },
+   {
+    "id": "easy__gemini-4-carbon__sonnet-5.5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "sonnet-5.5",
+    "round": 22,
+    "pliesSoFar": 2
+   },
+   {
+    "id": "easy__fable-5.2__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "fable-5.2",
+    "black": "gemini-4-carbon",
+    "round": 22,
     "pliesSoFar": 5
+   },
+   {
+    "id": "easy__gemini-4-carbon__sonnet-5__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "sonnet-5",
+    "round": 22,
+    "pliesSoFar": 4
+   },
+   {
+    "id": "easy__fable-5.1__gemini-4-carbon__1",
+    "mode": "easy",
+    "white": "fable-5.1",
+    "black": "gemini-4-carbon",
+    "round": 22,
+    "pliesSoFar": 5
+   },
+   {
+    "id": "easy__gemini-4-carbon__gemini-4-neon__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "gemini-4-neon",
+    "round": 22,
+    "pliesSoFar": 3
    },
    {
     "id": "easy__gemini-helium__gemini-4-carbon__1",
     "mode": "easy",
     "white": "gemini-helium",
     "black": "gemini-4-carbon",
-    "round": 28,
+    "round": 23,
     "pliesSoFar": 7
+   },
+   {
+    "id": "easy__gemini-4-carbon__gemini-helium__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "gemini-helium",
+    "round": 24,
+    "pliesSoFar": 5
    },
    {
     "id": "easy__muse-ember-1.1__gemini-4-carbon__1",
     "mode": "easy",
     "white": "muse-ember-1.1",
     "black": "gemini-4-carbon",
-    "round": 29,
+    "round": 25,
     "pliesSoFar": 8
    },
    {
@@ -901,31 +589,31 @@
     "mode": "easy",
     "white": "gemini-4-carbon",
     "black": "muse-ember-1.1",
-    "round": 30,
+    "round": 26,
     "pliesSoFar": 6
-   },
-   {
-    "id": "easy__gemini-4-carbon__opus-5.6__1",
-    "mode": "easy",
-    "white": "gemini-4-carbon",
-    "black": "opus-5.6",
-    "round": 31,
-    "pliesSoFar": 2
    },
    {
     "id": "easy__opus-5.6__gemini-4-carbon__1",
     "mode": "easy",
     "white": "opus-5.6",
     "black": "gemini-4-carbon",
-    "round": 32,
+    "round": 27,
     "pliesSoFar": 7
+   },
+   {
+    "id": "easy__gemini-4-carbon__opus-5.6__1",
+    "mode": "easy",
+    "white": "gemini-4-carbon",
+    "black": "opus-5.6",
+    "round": 28,
+    "pliesSoFar": 2
    },
    {
     "id": "easy__gemini-4-carbon__sonnet-5.6__1",
     "mode": "easy",
     "white": "gemini-4-carbon",
     "black": "sonnet-5.6",
-    "round": 33,
+    "round": 29,
     "pliesSoFar": 6
    },
    {
@@ -933,7 +621,7 @@
     "mode": "easy",
     "white": "sonnet-5.6",
     "black": "gemini-4-carbon",
-    "round": 34,
+    "round": 30,
     "pliesSoFar": 5
    }
   ],
@@ -1011,18 +699,6 @@
    "effort": "high"
   },
   {
-   "name": "sonnet-4.6",
-   "provider": "claude-cli",
-   "model": "claude-sonnet-4-6",
-   "effort": "high"
-  },
-  {
-   "name": "haiku-4.5",
-   "provider": "claude-cli",
-   "model": "claude-haiku-4-5",
-   "effort": "high"
-  },
-  {
    "name": "fable-5.1",
    "provider": "claude-cli",
    "model": "claude-fable-5-1",
@@ -1076,77 +752,63 @@
   "14": "sonnet-5 joins, colours swapped",
   "15": "opus-4.8 joins",
   "16": "opus-4.8 joins, colours swapped",
-  "17": "sonnet-4.6 joins",
-  "18": "sonnet-4.6 joins, colours swapped",
-  "19": "haiku-4.5 joins",
-  "20": "haiku-4.5 joins, colours swapped",
-  "21": "fable-5.1 joins",
-  "22": "fable-5.1 joins, colours swapped",
-  "23": "gemini-4-neon joins",
-  "24": "gemini-4-neon joins, colours swapped",
-  "25": "gemini-4-carbon joins",
-  "26": "gemini-4-carbon joins, colours swapped",
-  "27": "gemini-helium joins",
-  "28": "gemini-helium joins, colours swapped",
-  "29": "muse-ember-1.1 joins",
-  "30": "muse-ember-1.1 joins, colours swapped",
-  "31": "opus-5.6 joins",
-  "32": "opus-5.6 joins, colours swapped",
-  "33": "sonnet-5.6 joins",
-  "34": "sonnet-5.6 joins, colours swapped"
+  "17": "fable-5.1 joins",
+  "18": "fable-5.1 joins, colours swapped",
+  "19": "gemini-4-neon joins",
+  "20": "gemini-4-neon joins, colours swapped",
+  "21": "gemini-4-carbon joins",
+  "22": "gemini-4-carbon joins, colours swapped",
+  "23": "gemini-helium joins",
+  "24": "gemini-helium joins, colours swapped",
+  "25": "muse-ember-1.1 joins",
+  "26": "muse-ember-1.1 joins, colours swapped",
+  "27": "opus-5.6 joins",
+  "28": "opus-5.6 joins, colours swapped",
+  "29": "sonnet-5.6 joins",
+  "30": "sonnet-5.6 joins, colours swapped"
  },
  "arena": true,
  "leaderboard": [
   {
-   "name": "fable-5.2",
-   "games": 28,
-   "points": 20,
-   "percent": 71.42857142857143,
+   "name": "opus-5.6",
+   "games": 19,
+   "points": 18,
+   "percent": 94.73684210526316,
    "foggy": null,
-   "wins": 19,
-   "draws": 2,
-   "losses": 7,
+   "wins": 18,
+   "draws": 0,
+   "losses": 1,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 19,
-   "mated": 7,
-   "avgPlies": 79.14285714285714,
-   "illegalPerTurn": 0.6102610261026102,
+   "mates": 18,
+   "mated": 1,
+   "avgPlies": 74.21052631578948,
+   "illegalPerTurn": 0.6375176304654443,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.035714285714286,
-   "secondsPerTurn": 32.867004500450044,
-   "tokensIn": 7648582,
-   "tokensOut": 3083146,
-   "tokensThink": 2398829,
-   "costUsd": 244.54874540000006,
-   "calls": 1794,
-   "turns": 1111,
+   "capturesPerGame": 11.263157894736842,
+   "secondsPerTurn": 24.522046544428772,
+   "tokensIn": 4700537,
+   "tokensOut": 1516655,
+   "tokensThink": 1027815,
+   "costUsd": 66.96385640000001,
+   "calls": 1161,
+   "turns": 709,
    "violations": 0,
    "late": 0,
    "versus": {
     "fable-5.1": {
      "games": 2,
-     "points": 1,
-     "percent": 50
-    },
-    "gemini-helium": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gpt-6.2-astra": {
-     "games": 2,
-     "points": 1,
-     "percent": 50
-    },
-    "gpt-6.2-sol": {
-     "games": 2,
      "points": 2,
      "percent": 100
     },
-    "haiku-4.5": {
+    "fable-5.2": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "gpt-6.2-astra": {
      "games": 2,
      "points": 2,
      "percent": 100
@@ -1163,102 +825,87 @@
     },
     "opus-4.8": {
      "games": 2,
-     "points": 0.5,
-     "percent": 25
+     "points": 1,
+     "percent": 50
     },
     "opus-5.5": {
      "games": 2,
      "points": 2,
      "percent": 100
     },
-    "opus-5.6": {
+    "gpt-6.2-sol": {
      "games": 1,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
+     "points": 1,
      "percent": 100
     },
     "sonnet-5.5": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "sonnet-5": {
      "games": 2,
      "points": 2,
      "percent": 100
     },
     "sonnet-5.6": {
      "games": 1,
-     "points": 0,
-     "percent": 0
+     "points": 1,
+     "percent": 100
+    },
+    "opus-5": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "sonnet-5": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
     }
    },
-   "rating": 1138,
+   "rating": 1383,
    "kind": "model",
    "reference": false,
-   "model": "claude-fable-5-2",
+   "model": "claude-opus-5-6",
    "provider": "claude-cli",
    "effort": "high",
    "byMode": {
     "easy": {
-     "name": "fable-5.2",
-     "games": 28,
-     "points": 20,
-     "percent": 71.42857142857143,
+     "name": "opus-5.6",
+     "games": 19,
+     "points": 18,
+     "percent": 94.73684210526316,
      "foggy": null,
-     "wins": 19,
-     "draws": 2,
-     "losses": 7,
+     "wins": 18,
+     "draws": 0,
+     "losses": 1,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 19,
-     "mated": 7,
-     "avgPlies": 79.14285714285714,
-     "illegalPerTurn": 0.6102610261026102,
+     "mates": 18,
+     "mated": 1,
+     "avgPlies": 74.21052631578948,
+     "illegalPerTurn": 0.6375176304654443,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.035714285714286,
-     "secondsPerTurn": 32.867004500450044,
-     "tokensIn": 7648582,
-     "tokensOut": 3083146,
-     "tokensThink": 2398829,
-     "costUsd": 244.54874540000006,
-     "calls": 1794,
-     "turns": 1111,
+     "capturesPerGame": 11.263157894736842,
+     "secondsPerTurn": 24.522046544428772,
+     "tokensIn": 4700537,
+     "tokensOut": 1516655,
+     "tokensThink": 1027815,
+     "costUsd": 66.96385640000001,
+     "calls": 1161,
+     "turns": 709,
      "violations": 0,
      "late": 0,
      "versus": {
       "fable-5.1": {
        "games": 2,
-       "points": 1,
-       "percent": 50
-      },
-      "gemini-helium": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gpt-6.2-astra": {
-       "games": 2,
-       "points": 1,
-       "percent": 50
-      },
-      "gpt-6.2-sol": {
-       "games": 2,
        "points": 2,
        "percent": 100
       },
-      "haiku-4.5": {
+      "fable-5.2": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "gpt-6.2-astra": {
        "games": 2,
        "points": 2,
        "percent": 100
@@ -1275,43 +922,38 @@
       },
       "opus-4.8": {
        "games": 2,
-       "points": 0.5,
-       "percent": 25
+       "points": 1,
+       "percent": 50
       },
       "opus-5.5": {
        "games": 2,
        "points": 2,
        "percent": 100
       },
-      "opus-5.6": {
+      "gpt-6.2-sol": {
        "games": 1,
-       "points": 0,
-       "percent": 0
-      },
-      "opus-5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 2,
+       "points": 1,
        "percent": 100
       },
       "sonnet-5.5": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "sonnet-5": {
        "games": 2,
        "points": 2,
        "percent": 100
       },
       "sonnet-5.6": {
        "games": 1,
-       "points": 0,
-       "percent": 0
+       "points": 1,
+       "percent": 100
+      },
+      "opus-5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "sonnet-5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
       }
      }
     },
@@ -1320,30 +962,30 @@
   },
   {
    "name": "gpt-6.2-astra",
-   "games": 24,
-   "points": 18.5,
-   "percent": 77.08333333333333,
+   "games": 23,
+   "points": 16.5,
+   "percent": 71.73913043478261,
    "foggy": null,
-   "wins": 18,
+   "wins": 16,
    "draws": 1,
-   "losses": 5,
+   "losses": 6,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 18,
-   "mated": 5,
-   "avgPlies": 87.75,
-   "illegalPerTurn": 0.759469696969697,
-   "invalidPerTurn": 0.000946969696969697,
+   "mates": 16,
+   "mated": 6,
+   "avgPlies": 93.8695652173913,
+   "illegalPerTurn": 0.8484288354898336,
+   "invalidPerTurn": 0.0009242144177449168,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 12.166666666666666,
-   "secondsPerTurn": 31.13115056818182,
-   "tokensIn": 14169573,
-   "tokensOut": 537645,
-   "tokensThink": 384336,
+   "capturesPerGame": 12.434782608695652,
+   "secondsPerTurn": 30.268018484288355,
+   "tokensIn": 15078828,
+   "tokensOut": 564009,
+   "tokensThink": 399174,
    "costUsd": 0,
-   "calls": 1859,
-   "turns": 1056,
+   "calls": 2001,
+   "turns": 1082,
    "violations": 0,
    "late": 1,
    "versus": {
@@ -1367,12 +1009,12 @@
      "points": 0.5,
      "percent": 25
     },
-    "haiku-4.5": {
+    "haiku-5.5": {
      "games": 2,
      "points": 2,
      "percent": 100
     },
-    "haiku-5.5": {
+    "muse-ember-1.1": {
      "games": 2,
      "points": 2,
      "percent": 100
@@ -1387,12 +1029,12 @@
      "points": 2,
      "percent": 100
     },
-    "opus-5": {
+    "opus-5.6": {
      "games": 2,
-     "points": 2,
-     "percent": 100
+     "points": 0,
+     "percent": 0
     },
-    "sonnet-4.6": {
+    "opus-5": {
      "games": 2,
      "points": 2,
      "percent": 100
@@ -1406,14 +1048,9 @@
      "games": 2,
      "points": 2,
      "percent": 100
-    },
-    "opus-5.6": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
     }
    },
-   "rating": 1190,
+   "rating": 1136,
    "kind": "model",
    "reference": false,
    "model": "gpt-6.2-astra",
@@ -1422,30 +1059,30 @@
    "byMode": {
     "easy": {
      "name": "gpt-6.2-astra",
-     "games": 24,
-     "points": 18.5,
-     "percent": 77.08333333333333,
+     "games": 23,
+     "points": 16.5,
+     "percent": 71.73913043478261,
      "foggy": null,
-     "wins": 18,
+     "wins": 16,
      "draws": 1,
-     "losses": 5,
+     "losses": 6,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 18,
-     "mated": 5,
-     "avgPlies": 87.75,
-     "illegalPerTurn": 0.759469696969697,
-     "invalidPerTurn": 0.000946969696969697,
+     "mates": 16,
+     "mated": 6,
+     "avgPlies": 93.8695652173913,
+     "illegalPerTurn": 0.8484288354898336,
+     "invalidPerTurn": 0.0009242144177449168,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 12.166666666666666,
-     "secondsPerTurn": 31.13115056818182,
-     "tokensIn": 14169573,
-     "tokensOut": 537645,
-     "tokensThink": 384336,
+     "capturesPerGame": 12.434782608695652,
+     "secondsPerTurn": 30.268018484288355,
+     "tokensIn": 15078828,
+     "tokensOut": 564009,
+     "tokensThink": 399174,
      "costUsd": 0,
-     "calls": 1859,
-     "turns": 1056,
+     "calls": 2001,
+     "turns": 1082,
      "violations": 0,
      "late": 1,
      "versus": {
@@ -1469,12 +1106,12 @@
        "points": 0.5,
        "percent": 25
       },
-      "haiku-4.5": {
+      "haiku-5.5": {
        "games": 2,
        "points": 2,
        "percent": 100
       },
-      "haiku-5.5": {
+      "muse-ember-1.1": {
        "games": 2,
        "points": 2,
        "percent": 100
@@ -1489,12 +1126,12 @@
        "points": 2,
        "percent": 100
       },
-      "opus-5": {
+      "opus-5.6": {
        "games": 2,
-       "points": 2,
-       "percent": 100
+       "points": 0,
+       "percent": 0
       },
-      "sonnet-4.6": {
+      "opus-5": {
        "games": 2,
        "points": 2,
        "percent": 100
@@ -1508,8 +1145,204 @@
        "games": 2,
        "points": 2,
        "percent": 100
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "fable-5.2",
+   "games": 24,
+   "points": 16,
+   "percent": 66.66666666666667,
+   "foggy": null,
+   "wins": 15,
+   "draws": 2,
+   "losses": 7,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 15,
+   "mated": 7,
+   "avgPlies": 81,
+   "illegalPerTurn": 0.648870636550308,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 9.666666666666666,
+   "secondsPerTurn": 32.98283059548255,
+   "tokensIn": 6940878,
+   "tokensOut": 2713674,
+   "tokensThink": 2099890,
+   "costUsd": 218.53819900000005,
+   "calls": 1611,
+   "turns": 974,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "fable-5.1": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "gemini-helium": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
+    "gpt-6.2-astra": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "gpt-6.2-sol": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "muse-ember-1.1": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "opus-4.8": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
+    },
+    "opus-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "opus-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "opus-5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "sonnet-5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "sonnet-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    }
+   },
+   "rating": 1084,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-fable-5-2",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "fable-5.2",
+     "games": 24,
+     "points": 16,
+     "percent": 66.66666666666667,
+     "foggy": null,
+     "wins": 15,
+     "draws": 2,
+     "losses": 7,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 15,
+     "mated": 7,
+     "avgPlies": 81,
+     "illegalPerTurn": 0.648870636550308,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 9.666666666666666,
+     "secondsPerTurn": 32.98283059548255,
+     "tokensIn": 6940878,
+     "tokensOut": 2713674,
+     "tokensThink": 2099890,
+     "costUsd": 218.53819900000005,
+     "calls": 1611,
+     "turns": 974,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "fable-5.1": {
+       "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "gemini-helium": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
+      "gpt-6.2-astra": {
+       "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "gpt-6.2-sol": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "haiku-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "muse-ember-1.1": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "opus-4.8": {
+       "games": 2,
+       "points": 0.5,
+       "percent": 25
+      },
+      "opus-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
       },
       "opus-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "opus-5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "sonnet-5.5": {
+       "games": 2,
+       "points": 1.5,
+       "percent": 75
+      },
+      "sonnet-5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "sonnet-5.6": {
        "games": 1,
        "points": 0,
        "percent": 0
@@ -1522,33 +1355,38 @@
   {
    "name": "fable-5.1",
    "games": 26,
-   "points": 18.5,
-   "percent": 71.15384615384616,
+   "points": 14.5,
+   "percent": 55.76923076923077,
    "foggy": null,
-   "wins": 17,
+   "wins": 13,
    "draws": 3,
-   "losses": 6,
+   "losses": 10,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 17,
-   "mated": 6,
-   "avgPlies": 92.76923076923077,
-   "illegalPerTurn": 0.13245033112582782,
-   "invalidPerTurn": 0.0008278145695364238,
+   "mates": 13,
+   "mated": 10,
+   "avgPlies": 100.23076923076923,
+   "illegalPerTurn": 0.1526073619631902,
+   "invalidPerTurn": 0.0023006134969325155,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.653846153846153,
-   "secondsPerTurn": 29.31455132450331,
-   "tokensIn": 5604201,
-   "tokensOut": 2377101,
-   "tokensThink": 2012495,
-   "costUsd": 229.422658,
-   "calls": 1369,
-   "turns": 1208,
+   "capturesPerGame": 10.346153846153847,
+   "secondsPerTurn": 28.441268404907976,
+   "tokensIn": 6278414,
+   "tokensOut": 2498714,
+   "tokensThink": 2101942,
+   "costUsd": 248.61342875000008,
+   "calls": 1506,
+   "turns": 1304,
    "violations": 0,
    "late": 0,
    "versus": {
     "fable-5.2": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "gemini-helium": {
      "games": 2,
      "points": 1,
      "percent": 50
@@ -1558,10 +1396,10 @@
      "points": 1,
      "percent": 50
     },
-    "haiku-4.5": {
+    "gpt-6.2-sol": {
      "games": 2,
-     "points": 2,
-     "percent": 100
+     "points": 0,
+     "percent": 0
     },
     "haiku-5.5": {
      "games": 2,
@@ -1583,48 +1421,33 @@
      "points": 2,
      "percent": 100
     },
+    "opus-5.6": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
     "opus-5": {
      "games": 2,
      "points": 1,
      "percent": 50
-    },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
     },
     "sonnet-5.5": {
      "games": 2,
      "points": 2,
      "percent": 100
     },
+    "sonnet-5.6": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
     "sonnet-5": {
      "games": 2,
      "points": 2,
      "percent": 100
-    },
-    "gemini-helium": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "gpt-6.2-sol": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-5.6": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    },
-    "sonnet-5.6": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
     }
    },
-   "rating": 1123,
+   "rating": 1026,
    "kind": "model",
    "reference": false,
    "model": "claude-fable-5-1",
@@ -1634,33 +1457,38 @@
     "easy": {
      "name": "fable-5.1",
      "games": 26,
-     "points": 18.5,
-     "percent": 71.15384615384616,
+     "points": 14.5,
+     "percent": 55.76923076923077,
      "foggy": null,
-     "wins": 17,
+     "wins": 13,
      "draws": 3,
-     "losses": 6,
+     "losses": 10,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 17,
-     "mated": 6,
-     "avgPlies": 92.76923076923077,
-     "illegalPerTurn": 0.13245033112582782,
-     "invalidPerTurn": 0.0008278145695364238,
+     "mates": 13,
+     "mated": 10,
+     "avgPlies": 100.23076923076923,
+     "illegalPerTurn": 0.1526073619631902,
+     "invalidPerTurn": 0.0023006134969325155,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.653846153846153,
-     "secondsPerTurn": 29.31455132450331,
-     "tokensIn": 5604201,
-     "tokensOut": 2377101,
-     "tokensThink": 2012495,
-     "costUsd": 229.422658,
-     "calls": 1369,
-     "turns": 1208,
+     "capturesPerGame": 10.346153846153847,
+     "secondsPerTurn": 28.441268404907976,
+     "tokensIn": 6278414,
+     "tokensOut": 2498714,
+     "tokensThink": 2101942,
+     "costUsd": 248.61342875000008,
+     "calls": 1506,
+     "turns": 1304,
      "violations": 0,
      "late": 0,
      "versus": {
       "fable-5.2": {
+       "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "gemini-helium": {
        "games": 2,
        "points": 1,
        "percent": 50
@@ -1670,10 +1498,10 @@
        "points": 1,
        "percent": 50
       },
-      "haiku-4.5": {
+      "gpt-6.2-sol": {
        "games": 2,
-       "points": 2,
-       "percent": 100
+       "points": 0,
+       "percent": 0
       },
       "haiku-5.5": {
        "games": 2,
@@ -1695,14 +1523,190 @@
        "points": 2,
        "percent": 100
       },
+      "opus-5.6": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
       "opus-5": {
        "games": 2,
        "points": 1,
        "percent": 50
       },
-      "sonnet-4.6": {
+      "sonnet-5.5": {
        "games": 2,
        "points": 2,
+       "percent": 100
+      },
+      "sonnet-5.6": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
+      "sonnet-5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "sonnet-5.6",
+   "games": 16,
+   "points": 14,
+   "percent": 87.5,
+   "foggy": null,
+   "wins": 14,
+   "draws": 0,
+   "losses": 2,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 14,
+   "mated": 2,
+   "avgPlies": 68,
+   "illegalPerTurn": 0.2979890310786106,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 9.1875,
+   "secondsPerTurn": 34.18534917733089,
+   "tokensIn": 2745573,
+   "tokensOut": 2417876,
+   "tokensThink": 2166119,
+   "costUsd": 34.6646085,
+   "calls": 710,
+   "turns": 547,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "fable-5.1": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "muse-ember-1.1": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "opus-4.8": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "opus-5.5": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "opus-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "opus-5": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "fable-5.2": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "gpt-6.2-sol": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    },
+    "sonnet-5": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    }
+   },
+   "rating": 1258,
+   "kind": "model",
+   "reference": false,
+   "model": "claude-sonnet-5-6",
+   "provider": "claude-cli",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "sonnet-5.6",
+     "games": 16,
+     "points": 14,
+     "percent": 87.5,
+     "foggy": null,
+     "wins": 14,
+     "draws": 0,
+     "losses": 2,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 14,
+     "mated": 2,
+     "avgPlies": 68,
+     "illegalPerTurn": 0.2979890310786106,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 9.1875,
+     "secondsPerTurn": 34.18534917733089,
+     "tokensIn": 2745573,
+     "tokensOut": 2417876,
+     "tokensThink": 2166119,
+     "costUsd": 34.6646085,
+     "calls": 710,
+     "turns": 547,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "fable-5.1": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "haiku-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "muse-ember-1.1": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
+      },
+      "opus-4.8": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "opus-5.5": {
+       "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "opus-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "opus-5": {
+       "games": 1,
+       "points": 1,
        "percent": 100
       },
       "sonnet-5.5": {
@@ -1710,30 +1714,20 @@
        "points": 2,
        "percent": 100
       },
-      "sonnet-5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "gemini-helium": {
+      "fable-5.2": {
        "games": 1,
        "points": 1,
        "percent": 100
       },
       "gpt-6.2-sol": {
        "games": 1,
-       "points": 0,
-       "percent": 0
+       "points": 1,
+       "percent": 100
       },
-      "opus-5.6": {
+      "sonnet-5": {
        "games": 1,
-       "points": 0,
-       "percent": 0
-      },
-      "sonnet-5.6": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
+       "points": 1,
+       "percent": 100
       }
      }
     },
@@ -1742,30 +1736,30 @@
   },
   {
    "name": "opus-5.5",
-   "games": 29,
-   "points": 18,
-   "percent": 62.06896551724138,
+   "games": 26,
+   "points": 14,
+   "percent": 53.84615384615385,
    "foggy": null,
-   "wins": 18,
+   "wins": 14,
    "draws": 0,
-   "losses": 11,
+   "losses": 12,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 18,
-   "mated": 11,
-   "avgPlies": 91.86206896551724,
-   "illegalPerTurn": 0.32533733133433285,
-   "invalidPerTurn": 0.0014992503748125937,
+   "mates": 14,
+   "mated": 12,
+   "avgPlies": 98.42307692307692,
+   "illegalPerTurn": 0.34375,
+   "invalidPerTurn": 0.0015625,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.137931034482758,
-   "secondsPerTurn": 15.479573463268364,
-   "tokensIn": 7366585,
-   "tokensOut": 1689076,
-   "tokensThink": 1088940,
-   "costUsd": 92.19463059999998,
-   "calls": 1770,
-   "turns": 1334,
+   "capturesPerGame": 10.26923076923077,
+   "secondsPerTurn": 15.583547656250001,
+   "tokensIn": 7265222,
+   "tokensOut": 1619080,
+   "tokensThink": 1036928,
+   "costUsd": 90.01622519999998,
+   "calls": 1722,
+   "turns": 1280,
    "violations": 2,
    "late": 0,
    "versus": {
@@ -1794,11 +1788,6 @@
      "points": 1,
      "percent": 50
     },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
     "haiku-5.5": {
      "games": 2,
      "points": 2,
@@ -1820,16 +1809,11 @@
      "percent": 0
     },
     "opus-5.6": {
-     "games": 1,
+     "games": 2,
      "points": 0,
      "percent": 0
     },
     "opus-5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "sonnet-4.6": {
      "games": 2,
      "points": 2,
      "percent": 100
@@ -1850,7 +1834,7 @@
      "percent": 100
     }
    },
-   "rating": 1077,
+   "rating": 1018,
    "kind": "model",
    "reference": false,
    "model": "claude-opus-5-5",
@@ -1859,30 +1843,30 @@
    "byMode": {
     "easy": {
      "name": "opus-5.5",
-     "games": 29,
-     "points": 18,
-     "percent": 62.06896551724138,
+     "games": 26,
+     "points": 14,
+     "percent": 53.84615384615385,
      "foggy": null,
-     "wins": 18,
+     "wins": 14,
      "draws": 0,
-     "losses": 11,
+     "losses": 12,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 18,
-     "mated": 11,
-     "avgPlies": 91.86206896551724,
-     "illegalPerTurn": 0.32533733133433285,
-     "invalidPerTurn": 0.0014992503748125937,
+     "mates": 14,
+     "mated": 12,
+     "avgPlies": 98.42307692307692,
+     "illegalPerTurn": 0.34375,
+     "invalidPerTurn": 0.0015625,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.137931034482758,
-     "secondsPerTurn": 15.479573463268364,
-     "tokensIn": 7366585,
-     "tokensOut": 1689076,
-     "tokensThink": 1088940,
-     "costUsd": 92.19463059999998,
-     "calls": 1770,
-     "turns": 1334,
+     "capturesPerGame": 10.26923076923077,
+     "secondsPerTurn": 15.583547656250001,
+     "tokensIn": 7265222,
+     "tokensOut": 1619080,
+     "tokensThink": 1036928,
+     "costUsd": 90.01622519999998,
+     "calls": 1722,
+     "turns": 1280,
      "violations": 2,
      "late": 0,
      "versus": {
@@ -1911,11 +1895,6 @@
        "points": 1,
        "percent": 50
       },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "haiku-5.5": {
        "games": 2,
        "points": 2,
@@ -1937,16 +1916,11 @@
        "percent": 0
       },
       "opus-5.6": {
-       "games": 1,
+       "games": 2,
        "points": 0,
        "percent": 0
       },
       "opus-5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "sonnet-4.6": {
        "games": 2,
        "points": 2,
        "percent": 100
@@ -1973,33 +1947,38 @@
   },
   {
    "name": "gpt-6.2-sol",
-   "games": 21,
-   "points": 16.5,
-   "percent": 78.57142857142857,
+   "games": 20,
+   "points": 13.5,
+   "percent": 67.5,
    "foggy": null,
-   "wins": 16,
+   "wins": 13,
    "draws": 1,
-   "losses": 4,
+   "losses": 6,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 16,
-   "mated": 4,
-   "avgPlies": 84.71428571428571,
-   "illegalPerTurn": 0.46360582306830905,
-   "invalidPerTurn": 0,
+   "mates": 13,
+   "mated": 6,
+   "avgPlies": 85.85,
+   "illegalPerTurn": 0.45,
+   "invalidPerTurn": 0.010465116279069767,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.904761904761905,
-   "secondsPerTurn": 66.46512318029114,
-   "tokensIn": 10054840,
-   "tokensOut": 2699637,
-   "tokensThink": 2502974,
+   "capturesPerGame": 10.45,
+   "secondsPerTurn": 66.4220034883721,
+   "tokensIn": 9486304,
+   "tokensOut": 2524232,
+   "tokensThink": 2335196,
    "costUsd": 0,
-   "calls": 1307,
-   "turns": 893,
+   "calls": 1256,
+   "turns": 860,
    "violations": 0,
    "late": 0,
    "versus": {
+    "fable-5.1": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
     "fable-5.2": {
      "games": 2,
      "points": 0,
@@ -2009,16 +1988,6 @@
      "games": 2,
      "points": 1.5,
      "percent": 75
-    },
-    "fable-5.1": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
     },
     "haiku-5.5": {
      "games": 2,
@@ -2040,11 +2009,6 @@
      "points": 2,
      "percent": 100
     },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
     "sonnet-5.5": {
      "games": 2,
      "points": 1,
@@ -2054,9 +2018,19 @@
      "games": 2,
      "points": 2,
      "percent": 100
+    },
+    "opus-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
+    },
+    "sonnet-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
     }
    },
-   "rating": 1160,
+   "rating": 1096,
    "kind": "model",
    "reference": false,
    "model": "gpt-6.2-sol",
@@ -2065,33 +2039,38 @@
    "byMode": {
     "easy": {
      "name": "gpt-6.2-sol",
-     "games": 21,
-     "points": 16.5,
-     "percent": 78.57142857142857,
+     "games": 20,
+     "points": 13.5,
+     "percent": 67.5,
      "foggy": null,
-     "wins": 16,
+     "wins": 13,
      "draws": 1,
-     "losses": 4,
+     "losses": 6,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 16,
-     "mated": 4,
-     "avgPlies": 84.71428571428571,
-     "illegalPerTurn": 0.46360582306830905,
-     "invalidPerTurn": 0,
+     "mates": 13,
+     "mated": 6,
+     "avgPlies": 85.85,
+     "illegalPerTurn": 0.45,
+     "invalidPerTurn": 0.010465116279069767,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.904761904761905,
-     "secondsPerTurn": 66.46512318029114,
-     "tokensIn": 10054840,
-     "tokensOut": 2699637,
-     "tokensThink": 2502974,
+     "capturesPerGame": 10.45,
+     "secondsPerTurn": 66.4220034883721,
+     "tokensIn": 9486304,
+     "tokensOut": 2524232,
+     "tokensThink": 2335196,
      "costUsd": 0,
-     "calls": 1307,
-     "turns": 893,
+     "calls": 1256,
+     "turns": 860,
      "violations": 0,
      "late": 0,
      "versus": {
+      "fable-5.1": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
       "fable-5.2": {
        "games": 2,
        "points": 0,
@@ -2101,16 +2080,6 @@
        "games": 2,
        "points": 1.5,
        "percent": 75
-      },
-      "fable-5.1": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
       },
       "haiku-5.5": {
        "games": 2,
@@ -2132,11 +2101,6 @@
        "points": 2,
        "percent": 100
       },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "sonnet-5.5": {
        "games": 2,
        "points": 1,
@@ -2146,6 +2110,177 @@
        "games": 2,
        "points": 2,
        "percent": 100
+      },
+      "opus-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
+      "sonnet-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      }
+     }
+    },
+    "hard": null
+   }
+  },
+  {
+   "name": "gemini-helium",
+   "games": 17,
+   "points": 12.5,
+   "percent": 73.52941176470588,
+   "foggy": null,
+   "wins": 10,
+   "draws": 5,
+   "losses": 2,
+   "onMaterialWon": 0,
+   "onMaterialLost": 0,
+   "mates": 10,
+   "mated": 2,
+   "avgPlies": 124.41176470588235,
+   "illegalPerTurn": 1.2122641509433962,
+   "invalidPerTurn": 0,
+   "umpirePer100": 0,
+   "forfeitsPer100": 0,
+   "capturesPerGame": 13.529411764705882,
+   "secondsPerTurn": 133.8312311320755,
+   "tokensIn": 35897765,
+   "tokensOut": 23430386,
+   "tokensThink": 22411800,
+   "costUsd": 0,
+   "calls": 2350,
+   "turns": 1060,
+   "violations": 0,
+   "late": 0,
+   "versus": {
+    "fable-5.1": {
+     "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "fable-5.2": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "haiku-5.5": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
+    },
+    "muse-ember-1.1": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "opus-4.8": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "opus-5": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "sonnet-5.5": {
+     "games": 2,
+     "points": 2,
+     "percent": 100
+    },
+    "sonnet-5": {
+     "games": 2,
+     "points": 1.5,
+     "percent": 75
+    },
+    "opus-5.5": {
+     "games": 1,
+     "points": 1,
+     "percent": 100
+    }
+   },
+   "rating": 1054,
+   "kind": "model",
+   "reference": false,
+   "model": "gemini-helium-high",
+   "provider": "agy",
+   "effort": "high",
+   "byMode": {
+    "easy": {
+     "name": "gemini-helium",
+     "games": 17,
+     "points": 12.5,
+     "percent": 73.52941176470588,
+     "foggy": null,
+     "wins": 10,
+     "draws": 5,
+     "losses": 2,
+     "onMaterialWon": 0,
+     "onMaterialLost": 0,
+     "mates": 10,
+     "mated": 2,
+     "avgPlies": 124.41176470588235,
+     "illegalPerTurn": 1.2122641509433962,
+     "invalidPerTurn": 0,
+     "umpirePer100": 0,
+     "forfeitsPer100": 0,
+     "capturesPerGame": 13.529411764705882,
+     "secondsPerTurn": 133.8312311320755,
+     "tokensIn": 35897765,
+     "tokensOut": 23430386,
+     "tokensThink": 22411800,
+     "costUsd": 0,
+     "calls": 2350,
+     "turns": 1060,
+     "violations": 0,
+     "late": 0,
+     "versus": {
+      "fable-5.1": {
+       "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "fable-5.2": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "haiku-5.5": {
+       "games": 2,
+       "points": 0.5,
+       "percent": 25
+      },
+      "muse-ember-1.1": {
+       "games": 2,
+       "points": 1.5,
+       "percent": 75
+      },
+      "opus-4.8": {
+       "games": 2,
+       "points": 1.5,
+       "percent": 75
+      },
+      "opus-5": {
+       "games": 2,
+       "points": 1.5,
+       "percent": 75
+      },
+      "sonnet-5.5": {
+       "games": 2,
+       "points": 2,
+       "percent": 100
+      },
+      "sonnet-5": {
+       "games": 2,
+       "points": 1.5,
+       "percent": 75
+      },
+      "opus-5.5": {
+       "games": 1,
+       "points": 1,
+       "percent": 100
       }
      }
     },
@@ -2154,30 +2289,30 @@
   },
   {
    "name": "opus-5",
-   "games": 26,
-   "points": 15,
-   "percent": 57.69230769230769,
+   "games": 24,
+   "points": 11,
+   "percent": 45.833333333333336,
    "foggy": null,
-   "wins": 13,
+   "wins": 9,
    "draws": 4,
-   "losses": 9,
+   "losses": 11,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 13,
-   "mated": 9,
-   "avgPlies": 105.57692307692308,
-   "illegalPerTurn": 0.2177713037144938,
-   "invalidPerTurn": 0.0014566642388929353,
+   "mates": 9,
+   "mated": 11,
+   "avgPlies": 105.45833333333333,
+   "illegalPerTurn": 0.22213438735177865,
+   "invalidPerTurn": 0.0015810276679841897,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.576923076923077,
-   "secondsPerTurn": 61.88292425345958,
-   "tokensIn": 7191336,
-   "tokensOut": 5654144,
-   "tokensThink": 4885579,
-   "costUsd": 212.50985899999998,
-   "calls": 1677,
-   "turns": 1373,
+   "capturesPerGame": 10.208333333333334,
+   "secondsPerTurn": 61.37265533596838,
+   "tokensIn": 6633471,
+   "tokensOut": 5117360,
+   "tokensThink": 4411280,
+   "costUsd": 193.4033145,
+   "calls": 1551,
+   "turns": 1265,
    "violations": 0,
    "late": 2,
    "versus": {
@@ -2206,11 +2341,6 @@
      "points": 0,
      "percent": 0
     },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
     "haiku-5.5": {
      "games": 2,
      "points": 1.5,
@@ -2231,15 +2361,20 @@
      "points": 0,
      "percent": 0
     },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
+    "opus-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
     },
     "sonnet-5.5": {
      "games": 2,
      "points": 2,
      "percent": 100
+    },
+    "sonnet-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
     },
     "sonnet-5": {
      "games": 2,
@@ -2247,7 +2382,7 @@
      "percent": 100
     }
    },
-   "rating": 1002,
+   "rating": 928,
    "kind": "model",
    "reference": false,
    "model": "claude-opus-5",
@@ -2256,30 +2391,30 @@
    "byMode": {
     "easy": {
      "name": "opus-5",
-     "games": 26,
-     "points": 15,
-     "percent": 57.69230769230769,
+     "games": 24,
+     "points": 11,
+     "percent": 45.833333333333336,
      "foggy": null,
-     "wins": 13,
+     "wins": 9,
      "draws": 4,
-     "losses": 9,
+     "losses": 11,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 13,
-     "mated": 9,
-     "avgPlies": 105.57692307692308,
-     "illegalPerTurn": 0.2177713037144938,
-     "invalidPerTurn": 0.0014566642388929353,
+     "mates": 9,
+     "mated": 11,
+     "avgPlies": 105.45833333333333,
+     "illegalPerTurn": 0.22213438735177865,
+     "invalidPerTurn": 0.0015810276679841897,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.576923076923077,
-     "secondsPerTurn": 61.88292425345958,
-     "tokensIn": 7191336,
-     "tokensOut": 5654144,
-     "tokensThink": 4885579,
-     "costUsd": 212.50985899999998,
-     "calls": 1677,
-     "turns": 1373,
+     "capturesPerGame": 10.208333333333334,
+     "secondsPerTurn": 61.37265533596838,
+     "tokensIn": 6633471,
+     "tokensOut": 5117360,
+     "tokensThink": 4411280,
+     "costUsd": 193.4033145,
+     "calls": 1551,
+     "turns": 1265,
      "violations": 0,
      "late": 2,
      "versus": {
@@ -2308,11 +2443,6 @@
        "points": 0,
        "percent": 0
       },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "haiku-5.5": {
        "games": 2,
        "points": 1.5,
@@ -2333,200 +2463,24 @@
        "points": 0,
        "percent": 0
       },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "sonnet-5.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "sonnet-5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "gemini-helium",
-   "games": 19,
-   "points": 14.5,
-   "percent": 76.3157894736842,
-   "foggy": null,
-   "wins": 12,
-   "draws": 5,
-   "losses": 2,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 12,
-   "mated": 2,
-   "avgPlies": 120.84210526315789,
-   "illegalPerTurn": 1.0842745438748913,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 13.052631578947368,
-   "secondsPerTurn": 127.77107124239791,
-   "tokensIn": 36693261,
-   "tokensOut": 24906172,
-   "tokensThink": 23852152,
-   "costUsd": 0,
-   "calls": 2404,
-   "turns": 1151,
-   "violations": 0,
-   "late": 0,
-   "versus": {
-    "fable-5.2": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "fable-5.1": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
-    },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "haiku-5.5": {
-     "games": 2,
-     "points": 0.5,
-     "percent": 25
-    },
-    "muse-ember-1.1": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "opus-5": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "sonnet-5.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "sonnet-5": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "opus-4.8": {
-     "games": 1,
-     "points": 0.5,
-     "percent": 50
-    },
-    "opus-5.5": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    }
-   },
-   "rating": 1083,
-   "kind": "model",
-   "reference": false,
-   "model": "gemini-helium-high",
-   "provider": "agy",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "gemini-helium",
-     "games": 19,
-     "points": 14.5,
-     "percent": 76.3157894736842,
-     "foggy": null,
-     "wins": 12,
-     "draws": 5,
-     "losses": 2,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 12,
-     "mated": 2,
-     "avgPlies": 120.84210526315789,
-     "illegalPerTurn": 1.0842745438748913,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 13.052631578947368,
-     "secondsPerTurn": 127.77107124239791,
-     "tokensIn": 36693261,
-     "tokensOut": 24906172,
-     "tokensThink": 23852152,
-     "costUsd": 0,
-     "calls": 2404,
-     "turns": 1151,
-     "violations": 0,
-     "late": 0,
-     "versus": {
-      "fable-5.2": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "fable-5.1": {
+      "opus-5.6": {
        "games": 1,
        "points": 0,
        "percent": 0
       },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "haiku-5.5": {
-       "games": 2,
-       "points": 0.5,
-       "percent": 25
-      },
-      "muse-ember-1.1": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "opus-5": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "sonnet-5.5": {
        "games": 2,
        "points": 2,
        "percent": 100
       },
+      "sonnet-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
+      },
       "sonnet-5": {
        "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "opus-4.8": {
-       "games": 1,
-       "points": 0.5,
-       "percent": 50
-      },
-      "opus-5.5": {
-       "games": 1,
-       "points": 1,
+       "points": 2,
        "percent": 100
       }
      }
@@ -2536,30 +2490,30 @@
   },
   {
    "name": "opus-4.8",
-   "games": 28,
-   "points": 13,
-   "percent": 46.42857142857143,
+   "games": 26,
+   "points": 9.5,
+   "percent": 36.53846153846154,
    "foggy": null,
-   "wins": 11,
-   "draws": 4,
-   "losses": 13,
+   "wins": 8,
+   "draws": 3,
+   "losses": 15,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 11,
-   "mated": 13,
-   "avgPlies": 104.35714285714286,
-   "illegalPerTurn": 0.27446954140999313,
-   "invalidPerTurn": 0.00889801505817933,
+   "mates": 8,
+   "mated": 15,
+   "avgPlies": 107.3076923076923,
+   "illegalPerTurn": 0.2907394113424264,
+   "invalidPerTurn": 0.01148600143575018,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.392857142857142,
-   "secondsPerTurn": 41.09995140314853,
-   "tokensIn": 7941779,
-   "tokensOut": 3950836,
-   "tokensThink": 3325238,
-   "costUsd": 177.1764765,
-   "calls": 1883,
-   "turns": 1461,
+   "capturesPerGame": 10.153846153846153,
+   "secondsPerTurn": 39.42780976310122,
+   "tokensIn": 7752691,
+   "tokensOut": 3596308,
+   "tokensThink": 3006230,
+   "costUsd": 166.38636300000002,
+   "calls": 1826,
+   "turns": 1393,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -2572,6 +2526,11 @@
      "games": 2,
      "points": 1.5,
      "percent": 75
+    },
+    "gemini-helium": {
+     "games": 2,
+     "points": 0.5,
+     "percent": 25
     },
     "gpt-6.2-astra": {
      "games": 2,
@@ -2583,11 +2542,6 @@
      "points": 0,
      "percent": 0
     },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
     "haiku-5.5": {
      "games": 2,
      "points": 2,
@@ -2596,11 +2550,6 @@
     "muse-ember-1.1": {
      "games": 2,
      "points": 1,
-     "percent": 50
-    },
-    "gemini-helium": {
-     "games": 1,
-     "points": 0.5,
      "percent": 50
     },
     "opus-5.5": {
@@ -2618,18 +2567,13 @@
      "points": 0,
      "percent": 0
     },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
     "sonnet-5.5": {
      "games": 2,
      "points": 2,
      "percent": 100
     },
     "sonnet-5.6": {
-     "games": 1,
+     "games": 2,
      "points": 0,
      "percent": 0
     },
@@ -2639,7 +2583,7 @@
      "percent": 25
     }
    },
-   "rating": 938,
+   "rating": 876,
    "kind": "model",
    "reference": false,
    "model": "claude-opus-4-8",
@@ -2648,30 +2592,30 @@
    "byMode": {
     "easy": {
      "name": "opus-4.8",
-     "games": 28,
-     "points": 13,
-     "percent": 46.42857142857143,
+     "games": 26,
+     "points": 9.5,
+     "percent": 36.53846153846154,
      "foggy": null,
-     "wins": 11,
-     "draws": 4,
-     "losses": 13,
+     "wins": 8,
+     "draws": 3,
+     "losses": 15,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 11,
-     "mated": 13,
-     "avgPlies": 104.35714285714286,
-     "illegalPerTurn": 0.27446954140999313,
-     "invalidPerTurn": 0.00889801505817933,
+     "mates": 8,
+     "mated": 15,
+     "avgPlies": 107.3076923076923,
+     "illegalPerTurn": 0.2907394113424264,
+     "invalidPerTurn": 0.01148600143575018,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.392857142857142,
-     "secondsPerTurn": 41.09995140314853,
-     "tokensIn": 7941779,
-     "tokensOut": 3950836,
-     "tokensThink": 3325238,
-     "costUsd": 177.1764765,
-     "calls": 1883,
-     "turns": 1461,
+     "capturesPerGame": 10.153846153846153,
+     "secondsPerTurn": 39.42780976310122,
+     "tokensIn": 7752691,
+     "tokensOut": 3596308,
+     "tokensThink": 3006230,
+     "costUsd": 166.38636300000002,
+     "calls": 1826,
+     "turns": 1393,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -2685,6 +2629,11 @@
        "points": 1.5,
        "percent": 75
       },
+      "gemini-helium": {
+       "games": 2,
+       "points": 0.5,
+       "percent": 25
+      },
       "gpt-6.2-astra": {
        "games": 2,
        "points": 0,
@@ -2695,11 +2644,6 @@
        "points": 0,
        "percent": 0
       },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
       "haiku-5.5": {
        "games": 2,
        "points": 2,
@@ -2708,11 +2652,6 @@
       "muse-ember-1.1": {
        "games": 2,
        "points": 1,
-       "percent": 50
-      },
-      "gemini-helium": {
-       "games": 1,
-       "points": 0.5,
        "percent": 50
       },
       "opus-5.5": {
@@ -2730,18 +2669,13 @@
        "points": 0,
        "percent": 0
       },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "sonnet-5.5": {
        "games": 2,
        "points": 2,
        "percent": 100
       },
       "sonnet-5.6": {
-       "games": 1,
+       "games": 2,
        "points": 0,
        "percent": 0
       },
@@ -2757,30 +2691,30 @@
   },
   {
    "name": "muse-ember-1.1",
-   "games": 22,
-   "points": 10,
-   "percent": 45.45454545454545,
+   "games": 23,
+   "points": 6,
+   "percent": 26.08695652173913,
    "foggy": null,
-   "wins": 9,
+   "wins": 5,
    "draws": 2,
-   "losses": 11,
+   "losses": 16,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 8,
-   "mated": 11,
-   "avgPlies": 75.45454545454545,
-   "illegalPerTurn": 1.5657418576598312,
-   "invalidPerTurn": 0.0036188178528347406,
+   "mates": 5,
+   "mated": 16,
+   "avgPlies": 81.82608695652173,
+   "illegalPerTurn": 1.535181236673774,
+   "invalidPerTurn": 0.0031982942430703624,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 9.818181818181818,
-   "secondsPerTurn": 54.1403353437877,
-   "tokensIn": 5530119,
-   "tokensOut": 13326886,
-   "tokensThink": 12672241,
-   "costUsd": 4.899426759999999,
-   "calls": 2130,
-   "turns": 829,
+   "capturesPerGame": 9.826086956521738,
+   "secondsPerTurn": 53.14357995735608,
+   "tokensIn": 6231560,
+   "tokensOut": 14646013,
+   "tokensThink": 13916041,
+   "costUsd": 5.3726346,
+   "calls": 2381,
+   "turns": 938,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -2799,10 +2733,10 @@
      "points": 0.5,
      "percent": 25
     },
-    "haiku-4.5": {
+    "gpt-6.2-astra": {
      "games": 2,
-     "points": 2,
-     "percent": 100
+     "points": 0,
+     "percent": 0
     },
     "haiku-5.5": {
      "games": 2,
@@ -2819,20 +2753,25 @@
      "points": 0,
      "percent": 0
     },
+    "opus-5.6": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
     "opus-5": {
      "games": 2,
      "points": 0,
      "percent": 0
     },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
     "sonnet-5.5": {
      "games": 2,
      "points": 0.5,
      "percent": 25
+    },
+    "sonnet-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
     },
     "sonnet-5": {
      "games": 2,
@@ -2840,7 +2779,7 @@
      "percent": 100
     }
    },
-   "rating": 866,
+   "rating": 770,
    "kind": "model",
    "reference": false,
    "model": "muse-ember-1.1",
@@ -2849,30 +2788,30 @@
    "byMode": {
     "easy": {
      "name": "muse-ember-1.1",
-     "games": 22,
-     "points": 10,
-     "percent": 45.45454545454545,
+     "games": 23,
+     "points": 6,
+     "percent": 26.08695652173913,
      "foggy": null,
-     "wins": 9,
+     "wins": 5,
      "draws": 2,
-     "losses": 11,
+     "losses": 16,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 8,
-     "mated": 11,
-     "avgPlies": 75.45454545454545,
-     "illegalPerTurn": 1.5657418576598312,
-     "invalidPerTurn": 0.0036188178528347406,
+     "mates": 5,
+     "mated": 16,
+     "avgPlies": 81.82608695652173,
+     "illegalPerTurn": 1.535181236673774,
+     "invalidPerTurn": 0.0031982942430703624,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 9.818181818181818,
-     "secondsPerTurn": 54.1403353437877,
-     "tokensIn": 5530119,
-     "tokensOut": 13326886,
-     "tokensThink": 12672241,
-     "costUsd": 4.899426759999999,
-     "calls": 2130,
-     "turns": 829,
+     "capturesPerGame": 9.826086956521738,
+     "secondsPerTurn": 53.14357995735608,
+     "tokensIn": 6231560,
+     "tokensOut": 14646013,
+     "tokensThink": 13916041,
+     "costUsd": 5.3726346,
+     "calls": 2381,
+     "turns": 938,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -2891,10 +2830,10 @@
        "points": 0.5,
        "percent": 25
       },
-      "haiku-4.5": {
+      "gpt-6.2-astra": {
        "games": 2,
-       "points": 2,
-       "percent": 100
+       "points": 0,
+       "percent": 0
       },
       "haiku-5.5": {
        "games": 2,
@@ -2911,20 +2850,25 @@
        "points": 0,
        "percent": 0
       },
+      "opus-5.6": {
+       "games": 2,
+       "points": 0,
+       "percent": 0
+      },
       "opus-5": {
        "games": 2,
        "points": 0,
        "percent": 0
       },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "sonnet-5.5": {
        "games": 2,
        "points": 0.5,
        "percent": 25
+      },
+      "sonnet-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
       },
       "sonnet-5": {
        "games": 2,
@@ -2938,30 +2882,30 @@
   },
   {
    "name": "sonnet-5.5",
-   "games": 29,
-   "points": 9,
-   "percent": 31.03448275862069,
+   "games": 27,
+   "points": 5,
+   "percent": 18.51851851851852,
    "foggy": null,
-   "wins": 8,
+   "wins": 4,
    "draws": 2,
-   "losses": 19,
+   "losses": 21,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 8,
-   "mated": 19,
-   "avgPlies": 117.65517241379311,
-   "illegalPerTurn": 0.17087492660011744,
+   "mates": 4,
+   "mated": 21,
+   "avgPlies": 113.85185185185185,
+   "illegalPerTurn": 0.1806914546640574,
    "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 10.10344827586207,
-   "secondsPerTurn": 12.041362889019378,
-   "tokensIn": 8475210,
-   "tokensOut": 2138564,
-   "tokensThink": 1587976,
-   "costUsd": 55.04880569999999,
-   "calls": 1994,
-   "turns": 1703,
+   "capturesPerGame": 9.592592592592593,
+   "secondsPerTurn": 11.300010437051533,
+   "tokensIn": 7652219,
+   "tokensOut": 1773670,
+   "tokensThink": 1278606,
+   "costUsd": 48.1066448,
+   "calls": 1810,
+   "turns": 1533,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -2995,11 +2939,6 @@
      "points": 1,
      "percent": 50
     },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
     "haiku-5.5": {
      "games": 2,
      "points": 1,
@@ -3021,7 +2960,7 @@
      "percent": 0
     },
     "opus-5.6": {
-     "games": 1,
+     "games": 2,
      "points": 0,
      "percent": 0
     },
@@ -3030,23 +2969,18 @@
      "points": 0,
      "percent": 0
     },
-    "sonnet-4.6": {
+    "sonnet-5.6": {
      "games": 2,
-     "points": 2,
-     "percent": 100
+     "points": 0,
+     "percent": 0
     },
     "sonnet-5": {
      "games": 2,
      "points": 1,
      "percent": 50
-    },
-    "sonnet-5.6": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
     }
    },
-   "rating": 807,
+   "rating": 719,
    "kind": "model",
    "reference": false,
    "model": "claude-sonnet-5-5",
@@ -3055,30 +2989,30 @@
    "byMode": {
     "easy": {
      "name": "sonnet-5.5",
-     "games": 29,
-     "points": 9,
-     "percent": 31.03448275862069,
+     "games": 27,
+     "points": 5,
+     "percent": 18.51851851851852,
      "foggy": null,
-     "wins": 8,
+     "wins": 4,
      "draws": 2,
-     "losses": 19,
+     "losses": 21,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 8,
-     "mated": 19,
-     "avgPlies": 117.65517241379311,
-     "illegalPerTurn": 0.17087492660011744,
+     "mates": 4,
+     "mated": 21,
+     "avgPlies": 113.85185185185185,
+     "illegalPerTurn": 0.1806914546640574,
      "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 10.10344827586207,
-     "secondsPerTurn": 12.041362889019378,
-     "tokensIn": 8475210,
-     "tokensOut": 2138564,
-     "tokensThink": 1587976,
-     "costUsd": 55.04880569999999,
-     "calls": 1994,
-     "turns": 1703,
+     "capturesPerGame": 9.592592592592593,
+     "secondsPerTurn": 11.300010437051533,
+     "tokensIn": 7652219,
+     "tokensOut": 1773670,
+     "tokensThink": 1278606,
+     "costUsd": 48.1066448,
+     "calls": 1810,
+     "turns": 1533,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -3112,11 +3046,6 @@
        "points": 1,
        "percent": 50
       },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
       "haiku-5.5": {
        "games": 2,
        "points": 1,
@@ -3138,7 +3067,7 @@
        "percent": 0
       },
       "opus-5.6": {
-       "games": 1,
+       "games": 2,
        "points": 0,
        "percent": 0
       },
@@ -3147,161 +3076,15 @@
        "points": 0,
        "percent": 0
       },
-      "sonnet-4.6": {
+      "sonnet-5.6": {
        "games": 2,
-       "points": 2,
-       "percent": 100
+       "points": 0,
+       "percent": 0
       },
       "sonnet-5": {
        "games": 2,
        "points": 1,
        "percent": 50
-      },
-      "sonnet-5.6": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "opus-5.6",
-   "games": 9,
-   "points": 8,
-   "percent": 88.88888888888889,
-   "foggy": null,
-   "wins": 8,
-   "draws": 0,
-   "losses": 1,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 8,
-   "mated": 1,
-   "avgPlies": 61.333333333333336,
-   "illegalPerTurn": 0.4748201438848921,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 10.555555555555555,
-   "secondsPerTurn": 21.711507194244604,
-   "tokensIn": 1566392,
-   "tokensOut": 511630,
-   "tokensThink": 335517,
-   "costUsd": 22.320528200000002,
-   "calls": 410,
-   "turns": 278,
-   "violations": 0,
-   "late": 0,
-   "versus": {
-    "fable-5.2": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "haiku-5.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
-    },
-    "opus-4.8": {
-     "games": 2,
-     "points": 1,
-     "percent": 50
-    },
-    "opus-5.5": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "fable-5.1": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "gpt-6.2-astra": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "sonnet-5.5": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    }
-   },
-   "rating": 1274,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-opus-5-6",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "opus-5.6",
-     "games": 9,
-     "points": 8,
-     "percent": 88.88888888888889,
-     "foggy": null,
-     "wins": 8,
-     "draws": 0,
-     "losses": 1,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 8,
-     "mated": 1,
-     "avgPlies": 61.333333333333336,
-     "illegalPerTurn": 0.4748201438848921,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 10.555555555555555,
-     "secondsPerTurn": 21.711507194244604,
-     "tokensIn": 1566392,
-     "tokensOut": 511630,
-     "tokensThink": 335517,
-     "costUsd": 22.320528200000002,
-     "calls": 410,
-     "turns": 278,
-     "violations": 0,
-     "late": 0,
-     "versus": {
-      "fable-5.2": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "haiku-5.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
-      },
-      "opus-4.8": {
-       "games": 2,
-       "points": 1,
-       "percent": 50
-      },
-      "opus-5.5": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "fable-5.1": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "gpt-6.2-astra": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "sonnet-5.5": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
       }
      }
     },
@@ -3310,30 +3093,30 @@
   },
   {
    "name": "haiku-5.5",
-   "games": 30,
-   "points": 8,
-   "percent": 26.666666666666668,
+   "games": 27,
+   "points": 4.5,
+   "percent": 16.666666666666668,
    "foggy": null,
-   "wins": 6,
-   "draws": 4,
-   "losses": 20,
+   "wins": 3,
+   "draws": 3,
+   "losses": 21,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 6,
-   "mated": 20,
-   "avgPlies": 96.63333333333334,
-   "illegalPerTurn": 0.169432918395574,
-   "invalidPerTurn": 0.0006915629322268327,
+   "mates": 3,
+   "mated": 21,
+   "avgPlies": 93.81481481481481,
+   "illegalPerTurn": 0.1624405705229794,
+   "invalidPerTurn": 0,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 8.966666666666667,
-   "secondsPerTurn": 15.907997925311204,
-   "tokensIn": 6763038,
-   "tokensOut": 4109904,
-   "tokensThink": 3852266,
-   "costUsd": 3.39692472,
-   "calls": 1692,
-   "turns": 1446,
+   "capturesPerGame": 8.592592592592593,
+   "secondsPerTurn": 15.079265451664025,
+   "tokensIn": 5783908,
+   "tokensOut": 3374110,
+   "tokensThink": 3153001,
+   "costUsd": 2.83451858,
+   "calls": 1467,
+   "turns": 1262,
    "violations": 0,
    "late": 0,
    "versus": {
@@ -3361,11 +3144,6 @@
      "games": 2,
      "points": 0,
      "percent": 0
-    },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 2,
-     "percent": 100
     },
     "gemini-4-neon": {
      "games": 1,
@@ -3397,28 +3175,23 @@
      "points": 0.5,
      "percent": 25
     },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
     "sonnet-5.5": {
      "games": 2,
      "points": 1,
      "percent": 50
     },
+    "sonnet-5.6": {
+     "games": 2,
+     "points": 0,
+     "percent": 0
+    },
     "sonnet-5": {
      "games": 2,
      "points": 1,
      "percent": 50
-    },
-    "sonnet-5.6": {
-     "games": 1,
-     "points": 0,
-     "percent": 0
     }
    },
-   "rating": 772,
+   "rating": 699,
    "kind": "model",
    "reference": false,
    "model": "claude-haiku-5-5",
@@ -3427,30 +3200,30 @@
    "byMode": {
     "easy": {
      "name": "haiku-5.5",
-     "games": 30,
-     "points": 8,
-     "percent": 26.666666666666668,
+     "games": 27,
+     "points": 4.5,
+     "percent": 16.666666666666668,
      "foggy": null,
-     "wins": 6,
-     "draws": 4,
-     "losses": 20,
+     "wins": 3,
+     "draws": 3,
+     "losses": 21,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 6,
-     "mated": 20,
-     "avgPlies": 96.63333333333334,
-     "illegalPerTurn": 0.169432918395574,
-     "invalidPerTurn": 0.0006915629322268327,
+     "mates": 3,
+     "mated": 21,
+     "avgPlies": 93.81481481481481,
+     "illegalPerTurn": 0.1624405705229794,
+     "invalidPerTurn": 0,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 8.966666666666667,
-     "secondsPerTurn": 15.907997925311204,
-     "tokensIn": 6763038,
-     "tokensOut": 4109904,
-     "tokensThink": 3852266,
-     "costUsd": 3.39692472,
-     "calls": 1692,
-     "turns": 1446,
+     "capturesPerGame": 8.592592592592593,
+     "secondsPerTurn": 15.079265451664025,
+     "tokensIn": 5783908,
+     "tokensOut": 3374110,
+     "tokensThink": 3153001,
+     "costUsd": 2.83451858,
+     "calls": 1467,
+     "turns": 1262,
      "violations": 0,
      "late": 0,
      "versus": {
@@ -3478,11 +3251,6 @@
        "games": 2,
        "points": 0,
        "percent": 0
-      },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 2,
-       "percent": 100
       },
       "gemini-4-neon": {
        "games": 1,
@@ -3514,357 +3282,20 @@
        "points": 0.5,
        "percent": 25
       },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
       "sonnet-5.5": {
-       "games": 2,
-       "points": 1,
-       "percent": 50
-      },
-      "sonnet-5": {
        "games": 2,
        "points": 1,
        "percent": 50
       },
       "sonnet-5.6": {
-       "games": 1,
-       "points": 0,
-       "percent": 0
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "sonnet-5",
-   "games": 26,
-   "points": 7,
-   "percent": 26.923076923076923,
-   "foggy": null,
-   "wins": 5,
-   "draws": 4,
-   "losses": 17,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 5,
-   "mated": 17,
-   "avgPlies": 107.96153846153847,
-   "illegalPerTurn": 0.30692362598144185,
-   "invalidPerTurn": 0.012134189864382585,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 9.923076923076923,
-   "secondsPerTurn": 78.38006495360457,
-   "tokensIn": 8286447,
-   "tokensOut": 9001093,
-   "tokensThink": 8555035,
-   "costUsd": 122.70311779999999,
-   "calls": 1852,
-   "turns": 1401,
-   "violations": 0,
-   "late": 0,
-   "versus": {
-    "fable-5.1": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "fable-5.2": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gemini-helium": {
-     "games": 2,
-     "points": 0.5,
-     "percent": 25
-    },
-    "gpt-6.2-astra": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gpt-6.2-sol": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "haiku-5.5": {
-     "games": 2,
-     "points": 1,
-     "percent": 50
-    },
-    "muse-ember-1.1": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-4.8": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "opus-5.5": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-5": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "sonnet-5.5": {
-     "games": 2,
-     "points": 1,
-     "percent": 50
-    }
-   },
-   "rating": 743,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-sonnet-5",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "sonnet-5",
-     "games": 26,
-     "points": 7,
-     "percent": 26.923076923076923,
-     "foggy": null,
-     "wins": 5,
-     "draws": 4,
-     "losses": 17,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 5,
-     "mated": 17,
-     "avgPlies": 107.96153846153847,
-     "illegalPerTurn": 0.30692362598144185,
-     "invalidPerTurn": 0.012134189864382585,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 9.923076923076923,
-     "secondsPerTurn": 78.38006495360457,
-     "tokensIn": 8286447,
-     "tokensOut": 9001093,
-     "tokensThink": 8555035,
-     "costUsd": 122.70311779999999,
-     "calls": 1852,
-     "turns": 1401,
-     "violations": 0,
-     "late": 0,
-     "versus": {
-      "fable-5.1": {
        "games": 2,
        "points": 0,
        "percent": 0
       },
-      "fable-5.2": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gemini-helium": {
-       "games": 2,
-       "points": 0.5,
-       "percent": 25
-      },
-      "gpt-6.2-astra": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gpt-6.2-sol": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "haiku-5.5": {
+      "sonnet-5": {
        "games": 2,
        "points": 1,
        "percent": 50
-      },
-      "muse-ember-1.1": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "opus-4.8": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "opus-5.5": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "opus-5": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "sonnet-5.5": {
-       "games": 2,
-       "points": 1,
-       "percent": 50
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "sonnet-5.6",
-   "games": 7,
-   "points": 6,
-   "percent": 85.71428571428571,
-   "foggy": null,
-   "wins": 6,
-   "draws": 0,
-   "losses": 1,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 6,
-   "mated": 1,
-   "avgPlies": 50.57142857142857,
-   "illegalPerTurn": 0.2569832402234637,
-   "invalidPerTurn": 0,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 7,
-   "secondsPerTurn": 31.240659217877095,
-   "tokensIn": 810502,
-   "tokensOut": 713671,
-   "tokensThink": 634176,
-   "costUsd": 10.194385400000002,
-   "calls": 225,
-   "turns": 179,
-   "violations": 0,
-   "late": 0,
-   "versus": {
-    "opus-4.8": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "opus-5.5": {
-     "games": 2,
-     "points": 1,
-     "percent": 50
-    },
-    "fable-5.1": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "fable-5.2": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "haiku-5.5": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    },
-    "sonnet-5.5": {
-     "games": 1,
-     "points": 1,
-     "percent": 100
-    }
-   },
-   "rating": 1234,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-sonnet-5-6",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "sonnet-5.6",
-     "games": 7,
-     "points": 6,
-     "percent": 85.71428571428571,
-     "foggy": null,
-     "wins": 6,
-     "draws": 0,
-     "losses": 1,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 6,
-     "mated": 1,
-     "avgPlies": 50.57142857142857,
-     "illegalPerTurn": 0.2569832402234637,
-     "invalidPerTurn": 0,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 7,
-     "secondsPerTurn": 31.240659217877095,
-     "tokensIn": 810502,
-     "tokensOut": 713671,
-     "tokensThink": 634176,
-     "costUsd": 10.194385400000002,
-     "calls": 225,
-     "turns": 179,
-     "violations": 0,
-     "late": 0,
-     "versus": {
-      "opus-4.8": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "opus-5.5": {
-       "games": 2,
-       "points": 1,
-       "percent": 50
-      },
-      "fable-5.1": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "fable-5.2": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "haiku-5.5": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
-      },
-      "sonnet-5.5": {
-       "games": 1,
-       "points": 1,
-       "percent": 100
       }
      }
     },
@@ -3921,7 +3352,7 @@
      "percent": 100
     }
    },
-   "rating": 1292,
+   "rating": 1254,
    "kind": "model",
    "reference": false,
    "model": "gemini-4-neon-high",
@@ -3983,231 +3414,30 @@
    }
   },
   {
-   "name": "sonnet-4.6",
-   "games": 26,
-   "points": 2.5,
-   "percent": 9.615384615384615,
+   "name": "sonnet-5",
+   "games": 24,
+   "points": 4,
+   "percent": 16.666666666666668,
    "foggy": null,
-   "wins": 1,
-   "draws": 3,
-   "losses": 22,
+   "wins": 3,
+   "draws": 2,
+   "losses": 19,
    "onMaterialWon": 0,
    "onMaterialLost": 0,
-   "mates": 1,
-   "mated": 21,
-   "avgPlies": 98.23076923076923,
-   "illegalPerTurn": 0.42845911949685533,
-   "invalidPerTurn": 0.06525157232704402,
+   "mates": 3,
+   "mated": 19,
+   "avgPlies": 95.25,
+   "illegalPerTurn": 0.315188762071993,
+   "invalidPerTurn": 0.009657594381035996,
    "umpirePer100": 0,
    "forfeitsPer100": 0,
-   "capturesPerGame": 9.26923076923077,
-   "secondsPerTurn": 127.70662421383648,
-   "tokensIn": 6785632,
-   "tokensOut": 8572823,
-   "tokensThink": 7847185,
-   "costUsd": 168.67079429999998,
-   "calls": 1912,
-   "turns": 1272,
-   "violations": 0,
-   "late": 14,
-   "versus": {
-    "fable-5.1": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "fable-5.2": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gemini-helium": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gpt-6.2-astra": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "gpt-6.2-sol": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "haiku-4.5": {
-     "games": 2,
-     "points": 1.5,
-     "percent": 75
-    },
-    "haiku-5.5": {
-     "games": 2,
-     "points": 0.5,
-     "percent": 25
-    },
-    "muse-ember-1.1": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-4.8": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-5.5": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "opus-5": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "sonnet-5.5": {
-     "games": 2,
-     "points": 0,
-     "percent": 0
-    },
-    "sonnet-5": {
-     "games": 2,
-     "points": 0.5,
-     "percent": 25
-    }
-   },
-   "rating": 537,
-   "kind": "model",
-   "reference": false,
-   "model": "claude-sonnet-4-6",
-   "provider": "claude-cli",
-   "effort": "high",
-   "byMode": {
-    "easy": {
-     "name": "sonnet-4.6",
-     "games": 26,
-     "points": 2.5,
-     "percent": 9.615384615384615,
-     "foggy": null,
-     "wins": 1,
-     "draws": 3,
-     "losses": 22,
-     "onMaterialWon": 0,
-     "onMaterialLost": 0,
-     "mates": 1,
-     "mated": 21,
-     "avgPlies": 98.23076923076923,
-     "illegalPerTurn": 0.42845911949685533,
-     "invalidPerTurn": 0.06525157232704402,
-     "umpirePer100": 0,
-     "forfeitsPer100": 0,
-     "capturesPerGame": 9.26923076923077,
-     "secondsPerTurn": 127.70662421383648,
-     "tokensIn": 6785632,
-     "tokensOut": 8572823,
-     "tokensThink": 7847185,
-     "costUsd": 168.67079429999998,
-     "calls": 1912,
-     "turns": 1272,
-     "violations": 0,
-     "late": 14,
-     "versus": {
-      "fable-5.1": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "fable-5.2": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gemini-helium": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gpt-6.2-astra": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "gpt-6.2-sol": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "haiku-4.5": {
-       "games": 2,
-       "points": 1.5,
-       "percent": 75
-      },
-      "haiku-5.5": {
-       "games": 2,
-       "points": 0.5,
-       "percent": 25
-      },
-      "muse-ember-1.1": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "opus-4.8": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "opus-5.5": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "opus-5": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "sonnet-5.5": {
-       "games": 2,
-       "points": 0,
-       "percent": 0
-      },
-      "sonnet-5": {
-       "games": 2,
-       "points": 0.5,
-       "percent": 25
-      }
-     }
-    },
-    "hard": null
-   }
-  },
-  {
-   "name": "haiku-4.5",
-   "games": 26,
-   "points": 1.5,
-   "percent": 5.769230769230769,
-   "foggy": null,
-   "wins": 0,
-   "draws": 3,
-   "losses": 23,
-   "onMaterialWon": 0,
-   "onMaterialLost": 0,
-   "mates": 0,
-   "mated": 23,
-   "avgPlies": 88.07692307692308,
-   "illegalPerTurn": 0.5039508340649693,
-   "invalidPerTurn": 0.04038630377524144,
-   "umpirePer100": 0,
-   "forfeitsPer100": 0,
-   "capturesPerGame": 7.346153846153846,
-   "secondsPerTurn": 82.53598419666375,
-   "tokensIn": 6286057,
-   "tokensOut": 11136114,
-   "tokensThink": 10443461,
-   "costUsd": 64.061106,
-   "calls": 1772,
+   "capturesPerGame": 9.083333333333334,
+   "secondsPerTurn": 76.51342142230027,
+   "tokensIn": 6529575,
+   "tokensOut": 7093176,
+   "tokensThink": 6730750,
+   "costUsd": 96.6006354,
+   "calls": 1513,
    "turns": 1139,
    "violations": 0,
    "late": 0,
@@ -4224,8 +3454,8 @@
     },
     "gemini-helium": {
      "games": 2,
-     "points": 0,
-     "percent": 0
+     "points": 0.5,
+     "percent": 25
     },
     "gpt-6.2-astra": {
      "games": 2,
@@ -4239,8 +3469,8 @@
     },
     "haiku-5.5": {
      "games": 2,
-     "points": 0,
-     "percent": 0
+     "points": 1,
+     "percent": 50
     },
     "muse-ember-1.1": {
      "games": 2,
@@ -4249,8 +3479,8 @@
     },
     "opus-4.8": {
      "games": 2,
-     "points": 0.5,
-     "percent": 25
+     "points": 1.5,
+     "percent": 75
     },
     "opus-5.5": {
      "games": 2,
@@ -4262,54 +3492,54 @@
      "points": 0,
      "percent": 0
     },
-    "sonnet-4.6": {
-     "games": 2,
-     "points": 0.5,
-     "percent": 25
-    },
     "sonnet-5.5": {
      "games": 2,
+     "points": 1,
+     "percent": 50
+    },
+    "sonnet-5.6": {
+     "games": 1,
      "points": 0,
      "percent": 0
     },
-    "sonnet-5": {
-     "games": 2,
-     "points": 0.5,
-     "percent": 25
+    "opus-5.6": {
+     "games": 1,
+     "points": 0,
+     "percent": 0
     }
    },
-   "rating": 473,
+   "rating": 682,
    "kind": "model",
    "reference": false,
-   "model": "claude-haiku-4-5",
+   "model": "claude-sonnet-5",
    "provider": "claude-cli",
    "effort": "high",
    "byMode": {
     "easy": {
-     "name": "haiku-4.5",
-     "games": 26,
-     "points": 1.5,
-     "percent": 5.769230769230769,
+     "name": "sonnet-5",
+     "games": 24,
+     "points": 4,
+     "percent": 16.666666666666668,
      "foggy": null,
-     "wins": 0,
-     "draws": 3,
-     "losses": 23,
+     "wins": 3,
+     "draws": 2,
+     "losses": 19,
      "onMaterialWon": 0,
      "onMaterialLost": 0,
-     "mates": 0,
-     "mated": 23,
-     "avgPlies": 88.07692307692308,
-     "illegalPerTurn": 0.5039508340649693,
-     "invalidPerTurn": 0.04038630377524144,
+     "mates": 3,
+     "mated": 19,
+     "avgPlies": 95.25,
+     "illegalPerTurn": 0.315188762071993,
+     "invalidPerTurn": 0.009657594381035996,
      "umpirePer100": 0,
      "forfeitsPer100": 0,
-     "capturesPerGame": 7.346153846153846,
-     "secondsPerTurn": 82.53598419666375,
-     "tokensIn": 6286057,
-     "tokensOut": 11136114,
-     "tokensThink": 10443461,
-     "costUsd": 64.061106,
-     "calls": 1772,
+     "capturesPerGame": 9.083333333333334,
+     "secondsPerTurn": 76.51342142230027,
+     "tokensIn": 6529575,
+     "tokensOut": 7093176,
+     "tokensThink": 6730750,
+     "costUsd": 96.6006354,
+     "calls": 1513,
      "turns": 1139,
      "violations": 0,
      "late": 0,
@@ -4326,8 +3556,8 @@
       },
       "gemini-helium": {
        "games": 2,
-       "points": 0,
-       "percent": 0
+       "points": 0.5,
+       "percent": 25
       },
       "gpt-6.2-astra": {
        "games": 2,
@@ -4341,8 +3571,8 @@
       },
       "haiku-5.5": {
        "games": 2,
-       "points": 0,
-       "percent": 0
+       "points": 1,
+       "percent": 50
       },
       "muse-ember-1.1": {
        "games": 2,
@@ -4351,8 +3581,8 @@
       },
       "opus-4.8": {
        "games": 2,
-       "points": 0.5,
-       "percent": 25
+       "points": 1.5,
+       "percent": 75
       },
       "opus-5.5": {
        "games": 2,
@@ -4364,20 +3594,20 @@
        "points": 0,
        "percent": 0
       },
-      "sonnet-4.6": {
-       "games": 2,
-       "points": 0.5,
-       "percent": 25
-      },
       "sonnet-5.5": {
        "games": 2,
+       "points": 1,
+       "percent": 50
+      },
+      "sonnet-5.6": {
+       "games": 1,
        "points": 0,
        "percent": 0
       },
-      "sonnet-5": {
-       "games": 2,
-       "points": 0.5,
-       "percent": 25
+      "opus-5.6": {
+       "games": 1,
+       "points": 0,
+       "percent": 0
       }
      }
     },
@@ -4408,6 +3638,26 @@
    "seconds": 1661
   },
   {
+   "id": "easy__fable-5.1__gemini-helium__1",
+   "mode": "easy",
+   "white": "fable-5.1",
+   "black": "gemini-helium",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 132,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 2,
+    "b": 41
+   },
+   "round": 28,
+   "seconds": 9498
+  },
+  {
    "id": "easy__fable-5.1__gpt-6.2-astra__1",
    "mode": "easy",
    "white": "fable-5.1",
@@ -4428,24 +3678,24 @@
    "seconds": 3142
   },
   {
-   "id": "easy__fable-5.1__haiku-4.5__1",
+   "id": "easy__fable-5.1__gpt-6.2-sol__1",
    "mode": "easy",
    "white": "fable-5.1",
-   "black": "haiku-4.5",
-   "winner": "w",
+   "black": "gpt-6.2-sol",
+   "winner": "b",
    "reason": "checkmate",
    "adjudicated": false,
-   "plies": 65,
+   "plies": 68,
    "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 18,
+    "w": 0,
     "b": 1
    },
-   "round": 22,
-   "seconds": 3365
+   "material": {
+    "w": 7,
+    "b": 31
+   },
+   "round": 18,
+   "seconds": 3521
   },
   {
    "id": "easy__fable-5.1__haiku-5.5__1",
@@ -4528,6 +3778,26 @@
    "seconds": 6504
   },
   {
+   "id": "easy__fable-5.1__opus-5.6__1",
+   "mode": "easy",
+   "white": "fable-5.1",
+   "black": "opus-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 82,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 13,
+    "b": 18
+   },
+   "round": 32,
+   "seconds": 2753
+  },
+  {
    "id": "easy__fable-5.1__opus-5__1",
    "mode": "easy",
    "white": "fable-5.1",
@@ -4548,26 +3818,6 @@
    "seconds": 3517
   },
   {
-   "id": "easy__fable-5.1__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "fable-5.1",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 49,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 30,
-    "b": 23
-   },
-   "round": 21,
-   "seconds": 1987
-  },
-  {
    "id": "easy__fable-5.1__sonnet-5.5__1",
    "mode": "easy",
    "white": "fable-5.1",
@@ -4586,6 +3836,26 @@
    },
    "round": 22,
    "seconds": 1312
+  },
+  {
+   "id": "easy__fable-5.1__sonnet-5.6__1",
+   "mode": "easy",
+   "white": "fable-5.1",
+   "black": "sonnet-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 160,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 17
+   },
+   "round": 30,
+   "seconds": 3669
   },
   {
    "id": "easy__fable-5.1__sonnet-5__1",
@@ -4686,26 +3956,6 @@
    },
    "round": 10,
    "seconds": 230
-  },
-  {
-   "id": "easy__fable-5.2__haiku-4.5__1",
-   "mode": "easy",
-   "white": "fable-5.2",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 29,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 44,
-    "b": 12
-   },
-   "round": 19,
-   "seconds": 1971
   },
   {
    "id": "easy__fable-5.2__haiku-5.5__1",
@@ -4828,26 +4078,6 @@
    "seconds": 5305
   },
   {
-   "id": "easy__fable-5.2__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "fable-5.2",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 93,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 21,
-    "b": 0
-   },
-   "round": 17,
-   "seconds": 6369
-  },
-  {
    "id": "easy__fable-5.2__sonnet-5.5__1",
    "mode": "easy",
    "white": "fable-5.2",
@@ -4968,26 +4198,6 @@
    "seconds": 8718
   },
   {
-   "id": "easy__gemini-helium__haiku-4.5__1",
-   "mode": "easy",
-   "white": "gemini-helium",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 61,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 28,
-    "b": 10
-   },
-   "round": 28,
-   "seconds": 5111
-  },
-  {
    "id": "easy__gemini-helium__haiku-5.5__1",
    "mode": "easy",
    "white": "gemini-helium",
@@ -5028,6 +4238,26 @@
    "seconds": 4592
   },
   {
+   "id": "easy__gemini-helium__opus-4.8__1",
+   "mode": "easy",
+   "white": "gemini-helium",
+   "black": "opus-4.8",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 113,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 23,
+    "b": 0
+   },
+   "round": 27,
+   "seconds": 8104
+  },
+  {
    "id": "easy__gemini-helium__opus-5__1",
    "mode": "easy",
    "white": "gemini-helium",
@@ -5046,26 +4276,6 @@
    },
    "round": 28,
    "seconds": 13425
-  },
-  {
-   "id": "easy__gemini-helium__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "gemini-helium",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 77,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 29,
-    "b": 3
-   },
-   "round": 28,
-   "seconds": 6459
   },
   {
    "id": "easy__gemini-helium__sonnet-5.5__1",
@@ -5188,26 +4398,6 @@
    "seconds": 2378
   },
   {
-   "id": "easy__gpt-6.2-astra__haiku-4.5__1",
-   "mode": "easy",
-   "white": "gpt-6.2-astra",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 55,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 29,
-    "b": 7
-   },
-   "round": 19,
-   "seconds": 2628
-  },
-  {
    "id": "easy__gpt-6.2-astra__haiku-5.5__1",
    "mode": "easy",
    "white": "gpt-6.2-astra",
@@ -5226,6 +4416,26 @@
    },
    "round": 7,
    "seconds": 5456
+  },
+  {
+   "id": "easy__gpt-6.2-astra__muse-ember-1.1__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "muse-ember-1.1",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 87,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 19,
+    "b": 1
+   },
+   "round": 30,
+   "seconds": 2415
   },
   {
    "id": "easy__gpt-6.2-astra__opus-4.8__1",
@@ -5268,6 +4478,26 @@
    "seconds": 2294
   },
   {
+   "id": "easy__gpt-6.2-astra__opus-5.6__1",
+   "mode": "easy",
+   "white": "gpt-6.2-astra",
+   "black": "opus-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 82,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 6,
+    "b": 18
+   },
+   "round": 31,
+   "seconds": 2181
+  },
+  {
    "id": "easy__gpt-6.2-astra__opus-5__1",
    "mode": "easy",
    "white": "gpt-6.2-astra",
@@ -5286,26 +4516,6 @@
    },
    "round": 11,
    "seconds": 4971
-  },
-  {
-   "id": "easy__gpt-6.2-astra__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "gpt-6.2-astra",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 61,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 18,
-    "b": 11
-   },
-   "round": 17,
-   "seconds": 2717
   },
   {
    "id": "easy__gpt-6.2-astra__sonnet-5.5__1",
@@ -5408,26 +4618,6 @@
    "seconds": 9892
   },
   {
-   "id": "easy__gpt-6.2-sol__haiku-4.5__1",
-   "mode": "easy",
-   "white": "gpt-6.2-sol",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 47,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 28,
-    "b": 5
-   },
-   "round": 19,
-   "seconds": 3945
-  },
-  {
    "id": "easy__gpt-6.2-sol__haiku-5.5__1",
    "mode": "easy",
    "white": "gpt-6.2-sol",
@@ -5508,26 +4698,6 @@
    "seconds": 7854
   },
   {
-   "id": "easy__gpt-6.2-sol__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "gpt-6.2-sol",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 101,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 21,
-    "b": 0
-   },
-   "round": 17,
-   "seconds": 9039
-  },
-  {
    "id": "easy__gpt-6.2-sol__sonnet-5.5__1",
    "mode": "easy",
    "white": "gpt-6.2-sol",
@@ -5566,266 +4736,6 @@
    },
    "round": 13,
    "seconds": 3235
-  },
-  {
-   "id": "easy__haiku-4.5__fable-5.1__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "fable-5.1",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 54,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 11,
-    "b": 23
-   },
-   "round": 21,
-   "seconds": 2264
-  },
-  {
-   "id": "easy__haiku-4.5__fable-5.2__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "fable-5.2",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 46,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 5,
-    "b": 30
-   },
-   "round": 20,
-   "seconds": 2299
-  },
-  {
-   "id": "easy__haiku-4.5__gemini-helium__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "gemini-helium",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 172,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 2,
-    "b": 12
-   },
-   "round": 27,
-   "seconds": 15966
-  },
-  {
-   "id": "easy__haiku-4.5__gpt-6.2-astra__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "gpt-6.2-astra",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 44,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 5,
-    "b": 40
-   },
-   "round": 20,
-   "seconds": 2468
-  },
-  {
-   "id": "easy__haiku-4.5__gpt-6.2-sol__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "gpt-6.2-sol",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 48,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 8,
-    "b": 32
-   },
-   "round": 20,
-   "seconds": 3372
-  },
-  {
-   "id": "easy__haiku-4.5__haiku-5.5__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "haiku-5.5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 54,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 13,
-    "b": 26
-   },
-   "round": 19,
-   "seconds": 3134
-  },
-  {
-   "id": "easy__haiku-4.5__muse-ember-1.1__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "muse-ember-1.1",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 24,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 29,
-    "b": 35
-   },
-   "round": 29,
-   "seconds": 1248
-  },
-  {
-   "id": "easy__haiku-4.5__opus-4.8__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "opus-4.8",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 120,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 0,
-    "b": 21
-   },
-   "round": 19,
-   "seconds": 7655
-  },
-  {
-   "id": "easy__haiku-4.5__opus-5.5__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "opus-5.5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 36,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 14,
-    "b": 45
-   },
-   "round": 20,
-   "seconds": 1679
-  },
-  {
-   "id": "easy__haiku-4.5__opus-5__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "opus-5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 180,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 1,
-    "b": 18
-   },
-   "round": 20,
-   "seconds": 13189
-  },
-  {
-   "id": "easy__haiku-4.5__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "sonnet-4.6",
-   "winner": null,
-   "reason": "fiftyMove",
-   "adjudicated": false,
-   "plies": 289,
-   "points": {
-    "w": 0.5,
-    "b": 0.5
-   },
-   "material": {
-    "w": 18,
-    "b": 0
-   },
-   "round": 20,
-   "seconds": 47202
-  },
-  {
-   "id": "easy__haiku-4.5__sonnet-5.5__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "sonnet-5.5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 66,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 5,
-    "b": 22
-   },
-   "round": 19,
-   "seconds": 3599
-  },
-  {
-   "id": "easy__haiku-4.5__sonnet-5__1",
-   "mode": "easy",
-   "white": "haiku-4.5",
-   "black": "sonnet-5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 64,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 14,
-    "b": 29
-   },
-   "round": 19,
-   "seconds": 4155
   },
   {
    "id": "easy__haiku-5.5__fable-5.1__1",
@@ -5948,26 +4858,6 @@
    "seconds": 2003
   },
   {
-   "id": "easy__haiku-5.5__haiku-4.5__1",
-   "mode": "easy",
-   "white": "haiku-5.5",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 89,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 11,
-    "b": 15
-   },
-   "round": 20,
-   "seconds": 3557
-  },
-  {
    "id": "easy__haiku-5.5__muse-ember-1.1__1",
    "mode": "easy",
    "white": "haiku-5.5",
@@ -6068,26 +4958,6 @@
    "seconds": 4649
   },
   {
-   "id": "easy__haiku-5.5__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "haiku-5.5",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 121,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 18,
-    "b": 0
-   },
-   "round": 18,
-   "seconds": 8830
-  },
-  {
    "id": "easy__haiku-5.5__sonnet-5.5__1",
    "mode": "easy",
    "white": "haiku-5.5",
@@ -6106,6 +4976,26 @@
    },
    "round": 7,
    "seconds": 546
+  },
+  {
+   "id": "easy__haiku-5.5__sonnet-5.6__1",
+   "mode": "easy",
+   "white": "haiku-5.5",
+   "black": "sonnet-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 94,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 0,
+    "b": 10
+   },
+   "round": 34,
+   "seconds": 2191
   },
   {
    "id": "easy__haiku-5.5__sonnet-5__1",
@@ -6188,24 +5078,24 @@
    "seconds": 9456
   },
   {
-   "id": "easy__muse-ember-1.1__haiku-4.5__1",
+   "id": "easy__muse-ember-1.1__gpt-6.2-astra__1",
    "mode": "easy",
    "white": "muse-ember-1.1",
-   "black": "haiku-4.5",
-   "winner": "w",
+   "black": "gpt-6.2-astra",
+   "winner": "b",
    "reason": "checkmate",
    "adjudicated": false,
-   "plies": 39,
+   "plies": 106,
    "points": {
-    "w": 1,
-    "b": 0
+    "w": 0,
+    "b": 1
    },
    "material": {
-    "w": 25,
-    "b": 10
+    "w": 3,
+    "b": 18
    },
-   "round": 30,
-   "seconds": 2697
+   "round": 26,
+   "seconds": 3956
   },
   {
    "id": "easy__muse-ember-1.1__haiku-5.5__1",
@@ -6268,6 +5158,26 @@
    "seconds": 2149
   },
   {
+   "id": "easy__muse-ember-1.1__opus-5.6__1",
+   "mode": "easy",
+   "white": "muse-ember-1.1",
+   "black": "opus-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 76,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 18
+   },
+   "round": 32,
+   "seconds": 3304
+  },
+  {
    "id": "easy__muse-ember-1.1__opus-5__1",
    "mode": "easy",
    "white": "muse-ember-1.1",
@@ -6288,26 +5198,6 @@
    "seconds": 5916
   },
   {
-   "id": "easy__muse-ember-1.1__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "muse-ember-1.1",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "resign",
-   "adjudicated": false,
-   "plies": 87,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 18,
-    "b": 0
-   },
-   "round": 29,
-   "seconds": 7457
-  },
-  {
    "id": "easy__muse-ember-1.1__sonnet-5.5__1",
    "mode": "easy",
    "white": "muse-ember-1.1",
@@ -6326,6 +5216,26 @@
    },
    "round": 30,
    "seconds": 2439
+  },
+  {
+   "id": "easy__muse-ember-1.1__sonnet-5.6__1",
+   "mode": "easy",
+   "white": "muse-ember-1.1",
+   "black": "sonnet-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 68,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 3,
+    "b": 16
+   },
+   "round": 34,
+   "seconds": 2945
   },
   {
    "id": "easy__muse-ember-1.1__sonnet-5__1",
@@ -6448,26 +5358,6 @@
    "seconds": 3394
   },
   {
-   "id": "easy__opus-4.8__haiku-4.5__1",
-   "mode": "easy",
-   "white": "opus-4.8",
-   "black": "haiku-4.5",
-   "winner": null,
-   "reason": "stalemate",
-   "adjudicated": false,
-   "plies": 95,
-   "points": {
-    "w": 0.5,
-    "b": 0.5
-   },
-   "material": {
-    "w": 28,
-    "b": 2
-   },
-   "round": 20,
-   "seconds": 8016
-  },
-  {
    "id": "easy__opus-4.8__haiku-5.5__1",
    "mode": "easy",
    "white": "opus-4.8",
@@ -6566,26 +5456,6 @@
    },
    "round": 15,
    "seconds": 10788
-  },
-  {
-   "id": "easy__opus-4.8__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "opus-4.8",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 45,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 31,
-    "b": 18
-   },
-   "round": 18,
-   "seconds": 2642
   },
   {
    "id": "easy__opus-4.8__sonnet-5.5__1",
@@ -6748,26 +5618,6 @@
    "seconds": 6572
   },
   {
-   "id": "easy__opus-5.5__haiku-4.5__1",
-   "mode": "easy",
-   "white": "opus-5.5",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 89,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 24,
-    "b": 6
-   },
-   "round": 19,
-   "seconds": 3297
-  },
-  {
    "id": "easy__opus-5.5__haiku-5.5__1",
    "mode": "easy",
    "white": "opus-5.5",
@@ -6866,26 +5716,6 @@
    },
    "round": 11,
    "seconds": 1733
-  },
-  {
-   "id": "easy__opus-5.5__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "opus-5.5",
-   "black": "sonnet-4.6",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 73,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 12,
-    "b": 8
-   },
-   "round": 17,
-   "seconds": 4158
   },
   {
    "id": "easy__opus-5.5__sonnet-5.5__1",
@@ -6988,6 +5818,26 @@
    "seconds": 906
   },
   {
+   "id": "easy__opus-5.6__gpt-6.2-sol__1",
+   "mode": "easy",
+   "white": "opus-5.6",
+   "black": "gpt-6.2-sol",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 63,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 27,
+    "b": 14
+   },
+   "round": 28,
+   "seconds": 3154
+  },
+  {
    "id": "easy__opus-5.6__haiku-5.5__1",
    "mode": "easy",
    "white": "opus-5.6",
@@ -7006,6 +5856,26 @@
    },
    "round": 32,
    "seconds": 768
+  },
+  {
+   "id": "easy__opus-5.6__muse-ember-1.1__1",
+   "mode": "easy",
+   "white": "opus-5.6",
+   "black": "muse-ember-1.1",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 99,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 14,
+    "b": 1
+   },
+   "round": 28,
+   "seconds": 3976
   },
   {
    "id": "easy__opus-5.6__opus-4.8__1",
@@ -7028,6 +5898,26 @@
    "seconds": 1081
   },
   {
+   "id": "easy__opus-5.6__opus-5.5__1",
+   "mode": "easy",
+   "white": "opus-5.6",
+   "black": "opus-5.5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 137,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 18,
+    "b": 0
+   },
+   "round": 31,
+   "seconds": 2694
+  },
+  {
    "id": "easy__opus-5.6__sonnet-5.5__1",
    "mode": "easy",
    "white": "opus-5.6",
@@ -7046,6 +5936,26 @@
    },
    "round": 31,
    "seconds": 2015
+  },
+  {
+   "id": "easy__opus-5.6__sonnet-5.6__1",
+   "mode": "easy",
+   "white": "opus-5.6",
+   "black": "sonnet-5.6",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 67,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 27,
+    "b": 6
+   },
+   "round": 34,
+   "seconds": 2129
   },
   {
    "id": "easy__opus-5__fable-5.1__1",
@@ -7148,26 +6058,6 @@
    "seconds": 2894
   },
   {
-   "id": "easy__opus-5__haiku-4.5__1",
-   "mode": "easy",
-   "white": "opus-5",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 65,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 32,
-    "b": 4
-   },
-   "round": 19,
-   "seconds": 3782
-  },
-  {
    "id": "easy__opus-5__haiku-5.5__1",
    "mode": "easy",
    "white": "opus-5",
@@ -7248,24 +6138,24 @@
    "seconds": 2201
   },
   {
-   "id": "easy__opus-5__sonnet-4.6__1",
+   "id": "easy__opus-5__opus-5.6__1",
    "mode": "easy",
    "white": "opus-5",
-   "black": "sonnet-4.6",
-   "winner": "w",
+   "black": "opus-5.6",
+   "winner": "b",
    "reason": "checkmate",
    "adjudicated": false,
-   "plies": 57,
+   "plies": 76,
    "points": {
-    "w": 1,
-    "b": 0
+    "w": 0,
+    "b": 1
    },
    "material": {
-    "w": 30,
-    "b": 10
+    "w": 20,
+    "b": 37
    },
-   "round": 17,
-   "seconds": 2879
+   "round": 32,
+   "seconds": 1988
   },
   {
    "id": "easy__opus-5__sonnet-5.5__1",
@@ -7288,6 +6178,26 @@
    "seconds": 5274
   },
   {
+   "id": "easy__opus-5__sonnet-5.6__1",
+   "mode": "easy",
+   "white": "opus-5",
+   "black": "sonnet-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 94,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 1,
+    "b": 20
+   },
+   "round": 33,
+   "seconds": 3330
+  },
+  {
    "id": "easy__opus-5__sonnet-5__1",
    "mode": "easy",
    "white": "opus-5",
@@ -7306,266 +6216,6 @@
    },
    "round": 13,
    "seconds": 5407
-  },
-  {
-   "id": "easy__sonnet-4.6__fable-5.1__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "fable-5.1",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 80,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 4,
-    "b": 21
-   },
-   "round": 22,
-   "seconds": 3684
-  },
-  {
-   "id": "easy__sonnet-4.6__fable-5.2__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "fable-5.2",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 104,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 0,
-    "b": 22
-   },
-   "round": 18,
-   "seconds": 6662
-  },
-  {
-   "id": "easy__sonnet-4.6__gemini-helium__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "gemini-helium",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 116,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 3,
-    "b": 29
-   },
-   "round": 27,
-   "seconds": 13256
-  },
-  {
-   "id": "easy__sonnet-4.6__gpt-6.2-astra__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "gpt-6.2-astra",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 62,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 6,
-    "b": 29
-   },
-   "round": 18,
-   "seconds": 5349
-  },
-  {
-   "id": "easy__sonnet-4.6__gpt-6.2-sol__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "gpt-6.2-sol",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 44,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 13,
-    "b": 30
-   },
-   "round": 18,
-   "seconds": 2966
-  },
-  {
-   "id": "easy__sonnet-4.6__haiku-4.5__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 37,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 31,
-    "b": 16
-   },
-   "round": 19,
-   "seconds": 3137
-  },
-  {
-   "id": "easy__sonnet-4.6__haiku-5.5__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "haiku-5.5",
-   "winner": null,
-   "reason": "insufficientMaterial",
-   "adjudicated": false,
-   "plies": 196,
-   "points": {
-    "w": 0.5,
-    "b": 0.5
-   },
-   "material": {
-    "w": 0,
-    "b": 0
-   },
-   "round": 17,
-   "seconds": 23193
-  },
-  {
-   "id": "easy__sonnet-4.6__muse-ember-1.1__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "muse-ember-1.1",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 64,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 5,
-    "b": 26
-   },
-   "round": 30,
-   "seconds": 3693
-  },
-  {
-   "id": "easy__sonnet-4.6__opus-4.8__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "opus-4.8",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 66,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 4,
-    "b": 16
-   },
-   "round": 17,
-   "seconds": 4514
-  },
-  {
-   "id": "easy__sonnet-4.6__opus-5.5__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "opus-5.5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 44,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 24,
-    "b": 27
-   },
-   "round": 18,
-   "seconds": 3484
-  },
-  {
-   "id": "easy__sonnet-4.6__opus-5__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "opus-5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 82,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 6,
-    "b": 28
-   },
-   "round": 18,
-   "seconds": 6982
-  },
-  {
-   "id": "easy__sonnet-4.6__sonnet-5.5__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "sonnet-5.5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 142,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 0,
-    "b": 14
-   },
-   "round": 17,
-   "seconds": 7144
-  },
-  {
-   "id": "easy__sonnet-4.6__sonnet-5__1",
-   "mode": "easy",
-   "white": "sonnet-4.6",
-   "black": "sonnet-5",
-   "winner": "b",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 150,
-   "points": {
-    "w": 0,
-    "b": 1
-   },
-   "material": {
-    "w": 0,
-    "b": 10
-   },
-   "round": 17,
-   "seconds": 16302
   },
   {
    "id": "easy__sonnet-5.5__fable-5.1__1",
@@ -7668,26 +6318,6 @@
    "seconds": 1373
   },
   {
-   "id": "easy__sonnet-5.5__haiku-4.5__1",
-   "mode": "easy",
-   "white": "sonnet-5.5",
-   "black": "haiku-4.5",
-   "winner": "w",
-   "reason": "checkmate",
-   "adjudicated": false,
-   "plies": 149,
-   "points": {
-    "w": 1,
-    "b": 0
-   },
-   "material": {
-    "w": 24,
-    "b": 1
-   },
-   "round": 20,
-   "seconds": 10204
-  },
-  {
    "id": "easy__sonnet-5.5__haiku-5.5__1",
    "mode": "easy",
    "white": "sonnet-5.5",
@@ -7768,6 +6398,26 @@
    "seconds": 854
   },
   {
+   "id": "easy__sonnet-5.5__opus-5.6__1",
+   "mode": "easy",
+   "white": "sonnet-5.5",
+   "black": "opus-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 126,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 0,
+    "b": 7
+   },
+   "round": 32,
+   "seconds": 3175
+  },
+  {
    "id": "easy__sonnet-5.5__opus-5__1",
    "mode": "easy",
    "white": "sonnet-5.5",
@@ -7788,24 +6438,24 @@
    "seconds": 7342
   },
   {
-   "id": "easy__sonnet-5.5__sonnet-4.6__1",
+   "id": "easy__sonnet-5.5__sonnet-5.6__1",
    "mode": "easy",
    "white": "sonnet-5.5",
-   "black": "sonnet-4.6",
-   "winner": "w",
+   "black": "sonnet-5.6",
+   "winner": "b",
    "reason": "checkmate",
    "adjudicated": false,
-   "plies": 175,
+   "plies": 68,
    "points": {
-    "w": 1,
-    "b": 0
+    "w": 0,
+    "b": 1
    },
    "material": {
-    "w": 14,
-    "b": 0
+    "w": 20,
+    "b": 19
    },
-   "round": 18,
-   "seconds": 13454
+   "round": 34,
+   "seconds": 1859
   },
   {
    "id": "easy__sonnet-5.5__sonnet-5__1",
@@ -7868,6 +6518,26 @@
    "seconds": 742
   },
   {
+   "id": "easy__sonnet-5.6__gpt-6.2-sol__1",
+   "mode": "easy",
+   "white": "sonnet-5.6",
+   "black": "gpt-6.2-sol",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 47,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 27,
+    "b": 21
+   },
+   "round": 34,
+   "seconds": 2296
+  },
+  {
    "id": "easy__sonnet-5.6__haiku-5.5__1",
    "mode": "easy",
    "white": "sonnet-5.6",
@@ -7886,6 +6556,26 @@
    },
    "round": 33,
    "seconds": 1370
+  },
+  {
+   "id": "easy__sonnet-5.6__opus-4.8__1",
+   "mode": "easy",
+   "white": "sonnet-5.6",
+   "black": "opus-4.8",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 81,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 20,
+    "b": 15
+   },
+   "round": 33,
+   "seconds": 2663
   },
   {
    "id": "easy__sonnet-5.6__opus-5.5__1",
@@ -7926,6 +6616,26 @@
    },
    "round": 33,
    "seconds": 1442
+  },
+  {
+   "id": "easy__sonnet-5.6__sonnet-5__1",
+   "mode": "easy",
+   "white": "sonnet-5.6",
+   "black": "sonnet-5",
+   "winner": "w",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 55,
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "material": {
+    "w": 22,
+    "b": 3
+   },
+   "round": 33,
+   "seconds": 2012
   },
   {
    "id": "easy__sonnet-5__fable-5.1__1",
@@ -8028,26 +6738,6 @@
    "seconds": 4113
   },
   {
-   "id": "easy__sonnet-5__haiku-4.5__1",
-   "mode": "easy",
-   "white": "sonnet-5",
-   "black": "haiku-4.5",
-   "winner": null,
-   "reason": "insufficientMaterial",
-   "adjudicated": false,
-   "plies": 273,
-   "points": {
-    "w": 0.5,
-    "b": 0.5
-   },
-   "material": {
-    "w": 0,
-    "b": 0
-   },
-   "round": 20,
-   "seconds": 18971
-  },
-  {
    "id": "easy__sonnet-5__haiku-5.5__1",
    "mode": "easy",
    "white": "sonnet-5",
@@ -8128,6 +6818,26 @@
    "seconds": 1169
   },
   {
+   "id": "easy__sonnet-5__opus-5.6__1",
+   "mode": "easy",
+   "white": "sonnet-5",
+   "black": "opus-5.6",
+   "winner": "b",
+   "reason": "checkmate",
+   "adjudicated": false,
+   "plies": 50,
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "material": {
+    "w": 10,
+    "b": 24
+   },
+   "round": 32,
+   "seconds": 2743
+  },
+  {
    "id": "easy__sonnet-5__opus-5__1",
    "mode": "easy",
    "white": "sonnet-5",
@@ -8146,26 +6856,6 @@
    },
    "round": 14,
    "seconds": 5168
-  },
-  {
-   "id": "easy__sonnet-5__sonnet-4.6__1",
-   "mode": "easy",
-   "white": "sonnet-5",
-   "black": "sonnet-4.6",
-   "winner": null,
-   "reason": "insufficientMaterial",
-   "adjudicated": false,
-   "plies": 139,
-   "points": {
-    "w": 0.5,
-    "b": 0.5
-   },
-   "material": {
-    "w": 3,
-    "b": 0
-   },
-   "round": 18,
-   "seconds": 15373
   },
   {
    "id": "easy__sonnet-5__sonnet-5.5__1",
