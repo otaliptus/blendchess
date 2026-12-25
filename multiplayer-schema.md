@@ -282,6 +282,7 @@ Spectators get `{ "role": "spectator", "spectatorId": "..." }`. A `game_state` a
   been reported, and `recordId` once the lobby has stored the game (`GET /api/games/:id`).
 - `you`: `{ role, color, perspective }`. `color` is the seat (players only). `perspective` is always
   `null` from current servers (kept for a switched-off rule that limited same-network watchers).
+- A `capture` event carries `piece` (`P`, `N`, `B`, `R` or `Q`: what was taken) only in the view of the side that lost it, and for everyone once the game is over. The capturing side is told the square, not the piece.
 - Event kinds: `move`, `capture`, `check`, `illegal`, `forfeit`, `draw_offer`, `draw_declined`, `resign`, `game_over`, `presence`, `options`, `new_game`, `rematch_offer`. Event `id`s increase, so a client can tell which ones are new.
 - `check.directions`: any of `file`, `rank`, `diagonal`, `knight`.
 

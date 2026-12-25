@@ -1,0 +1,211 @@
+{
+  "name": "cup",
+  "title": "Foggy Cup 1",
+  "schedule": "arena",
+  "modes": [
+    "easy"
+  ],
+  "gamesPerPairing": 2,
+  "bots": [],
+  "seed": 1,
+  "concurrency": 400,
+  "stagesAtOnce": true,
+  "limits": {
+    "maxPlies": 0,
+    "materialDecides": "never",
+    "maxIllegalPerTurn": 0,
+    "outOfTries": "interrupt",
+    "maxInvalidPerTurn": 0,
+    "answerSeconds": 600,
+    "lateLoses": true
+  },
+  "keepText": 500,
+  "players": [
+    {
+      "name": "gpt-6.2-sol",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "concurrency": 40,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "gpt-6.2-astra",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "concurrency": 40,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "opus-5.5",
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "concurrency": 40,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "sonnet-5.5",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "effort": "high",
+      "concurrency": 40,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "haiku-5.5",
+      "provider": "claude-cli",
+      "model": "claude-haiku-5-5",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 2,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "fable-5.2",
+      "provider": "claude-cli",
+      "model": "claude-fable-5-2",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 3,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "opus-5",
+      "provider": "claude-cli",
+      "model": "claude-opus-5",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 4,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "sonnet-5",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 5,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "opus-4.8",
+      "provider": "claude-cli",
+      "model": "claude-opus-4-8",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 6,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "fable-5.1",
+      "provider": "claude-cli",
+      "model": "claude-fable-5-1",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 9,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "gemini-4-neon",
+      "provider": "agy",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 10,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      },
+      "sitOut": true
+    },
+    {
+      "name": "gemini-4-carbon",
+      "provider": "agy",
+      "model": "gemini-4-carbon-high",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 11,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      },
+      "sitOut": true
+    },
+    {
+      "name": "gemini-helium",
+      "provider": "agy",
+      "model": "gemini-helium-high",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 12,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "muse-ember-1.1",
+      "provider": "pi",
+      "model": "opencode-go/muse-ember-1.1",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 13
+    },
+    {
+      "name": "opus-5.6",
+      "provider": "claude-cli",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 14,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    },
+    {
+      "name": "sonnet-5.6",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-6",
+      "effort": "high",
+      "concurrency": 40,
+      "joined": 15,
+      "quota": {
+        "weeklyMaxUsed": 1,
+        "fiveHourMaxUsed": 1
+      }
+    }
+  ]
+}

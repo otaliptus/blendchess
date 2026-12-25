@@ -792,7 +792,11 @@
       secret: { san: stripCheckMarks(san), from: move.from, to: move.to },
     });
     if (capture) {
-      addEvent(state, 'capture', { color: player.color, captured: capture.color, square: capture.square, r: capture.r, c: capture.c });
+      // Both players hear the square. Only the side that lost the piece is told which piece it was.
+      addEvent(state, 'capture', { color: player.color, captured: capture.color, square: capture.square, r: capture.r, c: capture.c }, {
+        owner: capture.color,
+        secret: { piece: outcome.captured.type },
+      });
     }
 
     const terminal = completePly(state, player.color, {
