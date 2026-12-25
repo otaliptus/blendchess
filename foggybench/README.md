@@ -8,6 +8,8 @@ A model that does well here has to do three things a normal chess benchmark does
 keep track of what the umpire has told it over a whole game, reason about where hidden pieces can
 be, and decide when a move that may turn out to be illegal is worth attempting.
 
+`LOG.md`, mentioned below in places, is a working log that is not published.
+
 ## Quick start
 
 ```bash
