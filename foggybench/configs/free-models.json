@@ -1,0 +1,31 @@
+{
+  "name": "free-models",
+  "modes": [
+    "easy",
+    "hard"
+  ],
+  "gamesPerPairing": 2,
+  "seed": 1,
+  "concurrency": 6,
+  "players": [
+    {
+      "name": "deepseek-v4.1-flash",
+      "provider": "openai",
+      "baseUrl": "https://api.numes.ai/api/v1",
+      "model": "deepseek/deepseek-v4.1-flash:free",
+      "apiKeyEnv": "NUMES_API_KEY",
+      "maxTokens": 4096,
+      "concurrency": 3
+    },
+    {
+      "name": "ergo-1.0",
+      "provider": "openai",
+      "baseUrl": "https://api.numes.ai/api/v1",
+      "model": "amazon/ergo-1.0:free",
+      "apiKeyEnv": "NUMES_API_KEY",
+      "maxTokens": 4096,
+      "concurrency": 3
+    }
+  ],
+  "referenceGames": 10
+}

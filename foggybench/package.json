@@ -1,0 +1,14 @@
+{
+  "name": "foggybench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Foggy Bench: language models play Blendchess, chess where you see only your own pieces",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "reference": "node run.mjs configs/reference.json"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  }
+}

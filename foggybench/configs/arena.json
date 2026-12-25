@@ -1,0 +1,162 @@
+{
+  "name": "arena",
+  "schedule": "arena",
+  "modes": [
+    "easy",
+    "hard"
+  ],
+  "gamesPerPairing": 2,
+  "seed": 1,
+  "concurrency": 32,
+  "limits": {
+    "maxPlies": 100,
+    "maxIllegalPerTurn": 3,
+    "answerSeconds": 600
+  },
+  "keepText": 500,
+  "players": [
+    {
+      "name": "fable-5.2",
+      "provider": "claude-cli",
+      "model": "claude-fable-5-2",
+      "effort": "high",
+      "concurrency": 4,
+      "quota": {
+        "weeklyMaxUsed": 0.55,
+        "fiveHourMaxUsed": 0.85
+      }
+    },
+    {
+      "name": "opus-5.5",
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "concurrency": 4,
+      "quota": {
+        "weeklyMaxUsed": 0.55,
+        "fiveHourMaxUsed": 0.85
+      }
+    },
+    {
+      "name": "haiku-5.5",
+      "provider": "claude-cli",
+      "model": "claude-haiku-5-5",
+      "effort": "high",
+      "concurrency": 4,
+      "quota": {
+        "weeklyMaxUsed": 0.55,
+        "fiveHourMaxUsed": 0.85
+      }
+    },
+    {
+      "name": "gpt-6.2-sol",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "concurrency": 4,
+      "quota": {
+        "weeklyMaxUsed": 0.5,
+        "fiveHourMaxUsed": 0.9
+      }
+    },
+    {
+      "name": "gpt-6.2-astra",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "concurrency": 4,
+      "quota": {
+        "weeklyMaxUsed": 0.5,
+        "fiveHourMaxUsed": 0.9
+      }
+    },
+    {
+      "name": "gemini-4-neon",
+      "provider": "agy",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "concurrency": 1,
+      "quota": {
+        "weeklyMaxUsed": 0.55,
+        "fiveHourMaxUsed": 0.9
+      }
+    },
+    {
+      "name": "gemini-4-carbon",
+      "provider": "agy",
+      "model": "gemini-4-carbon-high",
+      "effort": "high",
+      "concurrency": 1,
+      "quota": {
+        "weeklyMaxUsed": 0.55,
+        "fiveHourMaxUsed": 0.9
+      }
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "provider": "agy",
+      "model": "gemini-4-hydrogen-high",
+      "effort": "high",
+      "concurrency": 1,
+      "quota": {
+        "weeklyMaxUsed": 0.55,
+        "fiveHourMaxUsed": 0.9
+      }
+    },
+    {
+      "name": "inkling-2-mini",
+      "provider": "openai",
+      "baseUrl": "http://127.0.0.1:18081/v1",
+      "model": "inkling-2-mini",
+      "effort": "high",
+      "apiKeyEnv": "LOCAL_API_KEY",
+      "maxTokens": 32000,
+      "concurrency": 3,
+      "timeoutMs": 660000,
+      "params": {
+        "reasoning_effort": "high"
+      },
+      "callsAtOnce": 1
+    },
+    {
+      "name": "deepseek-v4.1-flash",
+      "provider": "opencode",
+      "model": "tff/deepseek-v4.1-flash-1017",
+      "effort": "high",
+      "concurrency": 3,
+      "callGroup": "gateway",
+      "callsAtOnce": 6,
+      "callGapMs": 4000
+    },
+    {
+      "name": "glm-5.3",
+      "provider": "opencode",
+      "model": "tff/glm-5.3",
+      "effort": "high",
+      "concurrency": 3,
+      "callGroup": "gateway",
+      "callsAtOnce": 6,
+      "callGapMs": 4000
+    },
+    {
+      "name": "kimi-k3.1-pro",
+      "provider": "opencode",
+      "model": "tff/kimi-k3.1-pro",
+      "effort": "high",
+      "concurrency": 3,
+      "callGroup": "gateway",
+      "callsAtOnce": 6,
+      "callGapMs": 4000
+    },
+    {
+      "name": "qwen3.8-27b",
+      "provider": "opencode",
+      "model": "tff/qwen3.8-27b",
+      "effort": "high",
+      "concurrency": 3,
+      "callGroup": "gateway",
+      "callsAtOnce": 6,
+      "callGapMs": 4000
+    }
+  ]
+}

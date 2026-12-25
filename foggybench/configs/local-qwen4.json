@@ -1,0 +1,27 @@
+{
+  "name": "local-qwen4",
+  "modes": [
+    "easy",
+    "hard"
+  ],
+  "gamesPerPairing": 2,
+  "seed": 1,
+  "players": [
+    {
+      "name": "qwen4-35b-a3b",
+      "provider": "openai",
+      "baseUrl": "http://127.0.0.1:18081/v1",
+      "model": "qwen4-35b-a3b",
+      "apiKeyEnv": "LOCAL_API_KEY",
+      "maxTokens": 700,
+      "temperature": 0.3,
+      "concurrency": 1,
+      "params": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    }
+  ],
+  "referenceGames": 10
+}

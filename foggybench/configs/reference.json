@@ -1,0 +1,7 @@
+{
+  "name": "reference",
+  "modes": ["easy", "hard"],
+  "gamesPerPairing": 20,
+  "seed": 1,
+  "players": []
+}
