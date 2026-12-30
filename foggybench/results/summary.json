@@ -1,0 +1,2453 @@
+{
+ "updatedAt": 1798600563003,
+ "rules": "You are playing a game of Blendchess as WHITE. Blendchess is chess in which each player sees only their own pieces (also known as Kriegspiel). An umpire sees the whole board, plays your moves and refuses the illegal ones. The whole game is played in this conversation: every message is from the umpire, and every reply of yours is a move.\n\n- The pieces, the starting position and the rules are those of chess, with castling, en passant and promotion.\n- You are told that your opponent has moved, never which piece or where. You are told every capture and its square. If you lost a piece you are told which one; if you took one you are not told what it was.\n- You are told when you are in check, and from which direction: file, rank, diagonal or knight. Your opponent is not told that they gave check.\n- If your move is illegal on the real board, nothing changes and you choose another, as often as you need. You are not told why it was illegal: a hidden piece may be in the way, a pawn may have nothing to capture, or your king would be in check. Each side is told when the other attempts an illegal move, but not which move.\n- Checkmate wins. Stalemate, insufficient material, 50 moves by each side without a capture or pawn move, and the same position five times are draws. A win is 1 point, a draw half a point, a loss 0.\n- Each reply has to arrive within 10 minutes. If it does not, you lose the game.\n\nEnd every reply with one line with your move as start square and end square, for example:\nMOVE: e2e4\nFor castling give the king's move (e1g1). A pawn that reaches the last rank becomes a queen unless you add r, b or n (e7e8n). \"MOVE: resign\" gives up the game.",
+ "players": [
+  {
+   "name": "fable-5.2",
+   "points": 22,
+   "won": 21,
+   "drawn": 2,
+   "lost": 5,
+   "illegal": 0.415,
+   "seconds": 21.3
+  },
+  {
+   "name": "opus-5.6",
+   "points": 21.5,
+   "won": 21,
+   "drawn": 1,
+   "lost": 6,
+   "illegal": 0.292,
+   "seconds": 8.2
+  },
+  {
+   "name": "gemini-4-neon",
+   "points": 21.5,
+   "won": 20,
+   "drawn": 3,
+   "lost": 5,
+   "illegal": 0.256,
+   "seconds": 34.7
+  },
+  {
+   "name": "gpt-6.3-astra",
+   "points": 20,
+   "won": 18,
+   "drawn": 4,
+   "lost": 6,
+   "illegal": 0.601,
+   "seconds": 31.6
+  },
+  {
+   "name": "gpt-6.2-sol",
+   "points": 16.5,
+   "won": 15,
+   "drawn": 3,
+   "lost": 10,
+   "illegal": 0.202,
+   "seconds": 27.5
+  },
+  {
+   "name": "sonnet-5.6",
+   "points": 16.5,
+   "won": 14,
+   "drawn": 5,
+   "lost": 9,
+   "illegal": 0.401,
+   "seconds": 10.1
+  },
+  {
+   "name": "gemini-helium",
+   "points": 15,
+   "won": 13,
+   "drawn": 4,
+   "lost": 11,
+   "illegal": 0.413,
+   "seconds": 23.5
+  },
+  {
+   "name": "gpt-6.1-sol",
+   "points": 13.5,
+   "won": 12,
+   "drawn": 3,
+   "lost": 13,
+   "illegal": 0.269,
+   "seconds": 23.6
+  },
+  {
+   "name": "gpt-6-astra",
+   "points": 13.5,
+   "won": 12,
+   "drawn": 3,
+   "lost": 13,
+   "illegal": 0.371,
+   "seconds": 24.3
+  },
+  {
+   "name": "gpt-6.2-astra",
+   "points": 12,
+   "won": 10,
+   "drawn": 4,
+   "lost": 14,
+   "illegal": 0.514,
+   "seconds": 23.6
+  },
+  {
+   "name": "opus-5.5",
+   "points": 11.5,
+   "won": 10,
+   "drawn": 3,
+   "lost": 15,
+   "illegal": 0.314,
+   "seconds": 5.5
+  },
+  {
+   "name": "sonnet-5.5",
+   "points": 7.5,
+   "won": 6,
+   "drawn": 3,
+   "lost": 19,
+   "illegal": 0.201,
+   "seconds": 4.9
+  },
+  {
+   "name": "gpt-6.1-terra",
+   "points": 7.5,
+   "won": 4,
+   "drawn": 7,
+   "lost": 17,
+   "illegal": 0.247,
+   "seconds": 18.1
+  },
+  {
+   "name": "gpt-6-sol",
+   "points": 7,
+   "won": 4,
+   "drawn": 6,
+   "lost": 18,
+   "illegal": 0.245,
+   "seconds": 23.3
+  },
+  {
+   "name": "haiku-5.5",
+   "points": 4.5,
+   "won": 2,
+   "drawn": 5,
+   "lost": 21,
+   "illegal": 0.291,
+   "seconds": 4.5
+  }
+ ],
+ "games": [
+  {
+   "id": "gpt-6.3-astra__opus-5.6",
+   "white": "gpt-6.3-astra",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 33
+  },
+  {
+   "id": "gpt-6.3-astra__gpt-6.2-astra",
+   "white": "gpt-6.3-astra",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 45
+  },
+  {
+   "id": "gpt-6.3-astra__opus-5.5",
+   "white": "gpt-6.3-astra",
+   "black": "opus-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 4
+  },
+  {
+   "id": "gpt-6.3-astra__sonnet-5.6",
+   "white": "gpt-6.3-astra",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 54
+  },
+  {
+   "id": "gpt-6.3-astra__gpt-6.2-sol",
+   "white": "gpt-6.3-astra",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 17
+  },
+  {
+   "id": "gpt-6.3-astra__gemini-helium",
+   "white": "gpt-6.3-astra",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 64
+  },
+  {
+   "id": "gpt-6.3-astra__fable-5.2",
+   "white": "gpt-6.3-astra",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 19
+  },
+  {
+   "id": "gpt-6.3-astra__gpt-6.1-terra",
+   "white": "gpt-6.3-astra",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 39
+  },
+  {
+   "id": "gpt-6.3-astra__sonnet-5.5",
+   "white": "gpt-6.3-astra",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 51
+  },
+  {
+   "id": "gpt-6.3-astra__gpt-6.1-sol",
+   "white": "gpt-6.3-astra",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 41
+  },
+  {
+   "id": "gpt-6.3-astra__haiku-5.5",
+   "white": "gpt-6.3-astra",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 34
+  },
+  {
+   "id": "opus-5.6__gpt-6.3-astra",
+   "white": "opus-5.6",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 21
+  },
+  {
+   "id": "opus-5.6__gpt-6.2-astra",
+   "white": "opus-5.6",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 18
+  },
+  {
+   "id": "opus-5.6__opus-5.5",
+   "white": "opus-5.6",
+   "black": "opus-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 59
+  },
+  {
+   "id": "opus-5.6__sonnet-5.6",
+   "white": "opus-5.6",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 63
+  },
+  {
+   "id": "opus-5.6__gpt-6.2-sol",
+   "white": "opus-5.6",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 74
+  },
+  {
+   "id": "opus-5.6__gemini-helium",
+   "white": "opus-5.6",
+   "black": "gemini-helium",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 28
+  },
+  {
+   "id": "opus-5.6__fable-5.2",
+   "white": "opus-5.6",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 50
+  },
+  {
+   "id": "opus-5.6__gpt-6.1-terra",
+   "white": "opus-5.6",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 69
+  },
+  {
+   "id": "opus-5.6__sonnet-5.5",
+   "white": "opus-5.6",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 40
+  },
+  {
+   "id": "opus-5.6__gpt-6.1-sol",
+   "white": "opus-5.6",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 17
+  },
+  {
+   "id": "opus-5.6__haiku-5.5",
+   "white": "opus-5.6",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 27
+  },
+  {
+   "id": "gpt-6.2-astra__gpt-6.3-astra",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 29
+  },
+  {
+   "id": "gpt-6.2-astra__opus-5.6",
+   "white": "gpt-6.2-astra",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 27
+  },
+  {
+   "id": "gpt-6.2-astra__opus-5.5",
+   "white": "gpt-6.2-astra",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "gpt-6.2-astra__sonnet-5.6",
+   "white": "gpt-6.2-astra",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "gpt-6.2-astra__gpt-6.2-sol",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 28
+  },
+  {
+   "id": "gpt-6.2-astra__gemini-helium",
+   "white": "gpt-6.2-astra",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 28
+  },
+  {
+   "id": "gpt-6.2-astra__fable-5.2",
+   "white": "gpt-6.2-astra",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 28
+  },
+  {
+   "id": "gpt-6.2-astra__gpt-6.1-terra",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 18
+  },
+  {
+   "id": "gpt-6.2-astra__sonnet-5.5",
+   "white": "gpt-6.2-astra",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 14
+  },
+  {
+   "id": "gpt-6.2-astra__gpt-6.1-sol",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 8
+  },
+  {
+   "id": "gpt-6.2-astra__haiku-5.5",
+   "white": "gpt-6.2-astra",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 18
+  },
+  {
+   "id": "opus-5.5__gpt-6.3-astra",
+   "white": "opus-5.5",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 54
+  },
+  {
+   "id": "opus-5.5__opus-5.6",
+   "white": "opus-5.5",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "opus-5.5__gpt-6.2-astra",
+   "white": "opus-5.5",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 33
+  },
+  {
+   "id": "opus-5.5__sonnet-5.6",
+   "white": "opus-5.5",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "resign",
+   "moves": 37
+  },
+  {
+   "id": "opus-5.5__gpt-6.2-sol",
+   "white": "opus-5.5",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 73
+  },
+  {
+   "id": "opus-5.5__gemini-helium",
+   "white": "opus-5.5",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 78
+  },
+  {
+   "id": "opus-5.5__fable-5.2",
+   "white": "opus-5.5",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "resign",
+   "moves": 51
+  },
+  {
+   "id": "opus-5.5__gpt-6.1-terra",
+   "white": "opus-5.5",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 25
+  },
+  {
+   "id": "opus-5.5__sonnet-5.5",
+   "white": "opus-5.5",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 41
+  },
+  {
+   "id": "opus-5.5__gpt-6.1-sol",
+   "white": "opus-5.5",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 18
+  },
+  {
+   "id": "opus-5.5__haiku-5.5",
+   "white": "opus-5.5",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 54
+  },
+  {
+   "id": "sonnet-5.6__gpt-6.3-astra",
+   "white": "sonnet-5.6",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 59
+  },
+  {
+   "id": "sonnet-5.6__opus-5.6",
+   "white": "sonnet-5.6",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 32
+  },
+  {
+   "id": "sonnet-5.6__gpt-6.2-astra",
+   "white": "sonnet-5.6",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 49
+  },
+  {
+   "id": "sonnet-5.6__opus-5.5",
+   "white": "sonnet-5.6",
+   "black": "opus-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 65
+  },
+  {
+   "id": "sonnet-5.6__gpt-6.2-sol",
+   "white": "sonnet-5.6",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 52
+  },
+  {
+   "id": "sonnet-5.6__gemini-helium",
+   "white": "sonnet-5.6",
+   "black": "gemini-helium",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 42
+  },
+  {
+   "id": "sonnet-5.6__fable-5.2",
+   "white": "sonnet-5.6",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 55
+  },
+  {
+   "id": "sonnet-5.6__gpt-6.1-terra",
+   "white": "sonnet-5.6",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 33
+  },
+  {
+   "id": "sonnet-5.6__sonnet-5.5",
+   "white": "sonnet-5.6",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 93
+  },
+  {
+   "id": "sonnet-5.6__gpt-6.1-sol",
+   "white": "sonnet-5.6",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 80
+  },
+  {
+   "id": "sonnet-5.6__haiku-5.5",
+   "white": "sonnet-5.6",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 61
+  },
+  {
+   "id": "gpt-6.2-sol__gpt-6.3-astra",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 48
+  },
+  {
+   "id": "gpt-6.2-sol__opus-5.6",
+   "white": "gpt-6.2-sol",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 56
+  },
+  {
+   "id": "gpt-6.2-sol__gpt-6.2-astra",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 36
+  },
+  {
+   "id": "gpt-6.2-sol__opus-5.5",
+   "white": "gpt-6.2-sol",
+   "black": "opus-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 68
+  },
+  {
+   "id": "gpt-6.2-sol__sonnet-5.6",
+   "white": "gpt-6.2-sol",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 37
+  },
+  {
+   "id": "gpt-6.2-sol__gemini-helium",
+   "white": "gpt-6.2-sol",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 51
+  },
+  {
+   "id": "gpt-6.2-sol__fable-5.2",
+   "white": "gpt-6.2-sol",
+   "black": "fable-5.2",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 13
+  },
+  {
+   "id": "gpt-6.2-sol__gpt-6.1-terra",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 27
+  },
+  {
+   "id": "gpt-6.2-sol__sonnet-5.5",
+   "white": "gpt-6.2-sol",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 36
+  },
+  {
+   "id": "gpt-6.2-sol__gpt-6.1-sol",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 58
+  },
+  {
+   "id": "gpt-6.2-sol__haiku-5.5",
+   "white": "gpt-6.2-sol",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 25
+  },
+  {
+   "id": "gemini-helium__gpt-6.3-astra",
+   "white": "gemini-helium",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 73
+  },
+  {
+   "id": "gemini-helium__opus-5.6",
+   "white": "gemini-helium",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 79
+  },
+  {
+   "id": "gemini-helium__gpt-6.2-astra",
+   "white": "gemini-helium",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 5
+  },
+  {
+   "id": "gemini-helium__opus-5.5",
+   "white": "gemini-helium",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 153
+  },
+  {
+   "id": "gemini-helium__sonnet-5.6",
+   "white": "gemini-helium",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 75
+  },
+  {
+   "id": "gemini-helium__gpt-6.2-sol",
+   "white": "gemini-helium",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 64
+  },
+  {
+   "id": "gemini-helium__fable-5.2",
+   "white": "gemini-helium",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 66
+  },
+  {
+   "id": "gemini-helium__gpt-6.1-terra",
+   "white": "gemini-helium",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 54
+  },
+  {
+   "id": "gemini-helium__sonnet-5.5",
+   "white": "gemini-helium",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 55
+  },
+  {
+   "id": "gemini-helium__gpt-6.1-sol",
+   "white": "gemini-helium",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 55
+  },
+  {
+   "id": "gemini-helium__haiku-5.5",
+   "white": "gemini-helium",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 35
+  },
+  {
+   "id": "fable-5.2__gpt-6.3-astra",
+   "white": "fable-5.2",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 59
+  },
+  {
+   "id": "fable-5.2__opus-5.6",
+   "white": "fable-5.2",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "fable-5.2__gpt-6.2-astra",
+   "white": "fable-5.2",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 23
+  },
+  {
+   "id": "fable-5.2__opus-5.5",
+   "white": "fable-5.2",
+   "black": "opus-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 46
+  },
+  {
+   "id": "fable-5.2__sonnet-5.6",
+   "white": "fable-5.2",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 40
+  },
+  {
+   "id": "fable-5.2__gpt-6.2-sol",
+   "white": "fable-5.2",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 38
+  },
+  {
+   "id": "fable-5.2__gemini-helium",
+   "white": "fable-5.2",
+   "black": "gemini-helium",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 63
+  },
+  {
+   "id": "fable-5.2__gpt-6.1-terra",
+   "white": "fable-5.2",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 34
+  },
+  {
+   "id": "fable-5.2__sonnet-5.5",
+   "white": "fable-5.2",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 46
+  },
+  {
+   "id": "fable-5.2__gpt-6.1-sol",
+   "white": "fable-5.2",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 25
+  },
+  {
+   "id": "fable-5.2__haiku-5.5",
+   "white": "fable-5.2",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 35
+  },
+  {
+   "id": "gpt-6.1-terra__gpt-6.3-astra",
+   "white": "gpt-6.1-terra",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 46
+  },
+  {
+   "id": "gpt-6.1-terra__opus-5.6",
+   "white": "gpt-6.1-terra",
+   "black": "opus-5.6",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "gpt-6.1-terra__gpt-6.2-astra",
+   "white": "gpt-6.1-terra",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "gpt-6.1-terra__opus-5.5",
+   "white": "gpt-6.1-terra",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 38
+  },
+  {
+   "id": "gpt-6.1-terra__sonnet-5.6",
+   "white": "gpt-6.1-terra",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 24
+  },
+  {
+   "id": "gpt-6.1-terra__gpt-6.2-sol",
+   "white": "gpt-6.1-terra",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 67
+  },
+  {
+   "id": "gpt-6.1-terra__gemini-helium",
+   "white": "gpt-6.1-terra",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 57
+  },
+  {
+   "id": "gpt-6.1-terra__fable-5.2",
+   "white": "gpt-6.1-terra",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "gpt-6.1-terra__sonnet-5.5",
+   "white": "gpt-6.1-terra",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 67
+  },
+  {
+   "id": "gpt-6.1-terra__gpt-6.1-sol",
+   "white": "gpt-6.1-terra",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 66
+  },
+  {
+   "id": "gpt-6.1-terra__haiku-5.5",
+   "white": "gpt-6.1-terra",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 84
+  },
+  {
+   "id": "sonnet-5.5__gpt-6.3-astra",
+   "white": "sonnet-5.5",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 36
+  },
+  {
+   "id": "sonnet-5.5__opus-5.6",
+   "white": "sonnet-5.5",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 79
+  },
+  {
+   "id": "sonnet-5.5__gpt-6.2-astra",
+   "white": "sonnet-5.5",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "sonnet-5.5__opus-5.5",
+   "white": "sonnet-5.5",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 27
+  },
+  {
+   "id": "sonnet-5.5__sonnet-5.6",
+   "white": "sonnet-5.5",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 25
+  },
+  {
+   "id": "sonnet-5.5__gpt-6.2-sol",
+   "white": "sonnet-5.5",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "sonnet-5.5__gemini-helium",
+   "white": "sonnet-5.5",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 42
+  },
+  {
+   "id": "sonnet-5.5__fable-5.2",
+   "white": "sonnet-5.5",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 28
+  },
+  {
+   "id": "sonnet-5.5__gpt-6.1-terra",
+   "white": "sonnet-5.5",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 71
+  },
+  {
+   "id": "sonnet-5.5__gpt-6.1-sol",
+   "white": "sonnet-5.5",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 63
+  },
+  {
+   "id": "sonnet-5.5__haiku-5.5",
+   "white": "sonnet-5.5",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "gpt-6.1-sol__gpt-6.3-astra",
+   "white": "gpt-6.1-sol",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 44
+  },
+  {
+   "id": "gpt-6.1-sol__opus-5.6",
+   "white": "gpt-6.1-sol",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "gpt-6.1-sol__gpt-6.2-astra",
+   "white": "gpt-6.1-sol",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 82
+  },
+  {
+   "id": "gpt-6.1-sol__opus-5.5",
+   "white": "gpt-6.1-sol",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 24
+  },
+  {
+   "id": "gpt-6.1-sol__sonnet-5.6",
+   "white": "gpt-6.1-sol",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 47
+  },
+  {
+   "id": "gpt-6.1-sol__gpt-6.2-sol",
+   "white": "gpt-6.1-sol",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 21
+  },
+  {
+   "id": "gpt-6.1-sol__gemini-helium",
+   "white": "gpt-6.1-sol",
+   "black": "gemini-helium",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 78
+  },
+  {
+   "id": "gpt-6.1-sol__fable-5.2",
+   "white": "gpt-6.1-sol",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "gpt-6.1-sol__gpt-6.1-terra",
+   "white": "gpt-6.1-sol",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 52
+  },
+  {
+   "id": "gpt-6.1-sol__sonnet-5.5",
+   "white": "gpt-6.1-sol",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "gpt-6.1-sol__haiku-5.5",
+   "white": "gpt-6.1-sol",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 15
+  },
+  {
+   "id": "haiku-5.5__gpt-6.3-astra",
+   "white": "haiku-5.5",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 6
+  },
+  {
+   "id": "haiku-5.5__opus-5.6",
+   "white": "haiku-5.5",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 46
+  },
+  {
+   "id": "haiku-5.5__gpt-6.2-astra",
+   "white": "haiku-5.5",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 90
+  },
+  {
+   "id": "haiku-5.5__opus-5.5",
+   "white": "haiku-5.5",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "awarded",
+   "moves": 31
+  },
+  {
+   "id": "haiku-5.5__sonnet-5.6",
+   "white": "haiku-5.5",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 74
+  },
+  {
+   "id": "haiku-5.5__gpt-6.2-sol",
+   "white": "haiku-5.5",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 49
+  },
+  {
+   "id": "haiku-5.5__gemini-helium",
+   "white": "haiku-5.5",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 49
+  },
+  {
+   "id": "haiku-5.5__fable-5.2",
+   "white": "haiku-5.5",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 38
+  },
+  {
+   "id": "haiku-5.5__gpt-6.1-terra",
+   "white": "haiku-5.5",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 62
+  },
+  {
+   "id": "haiku-5.5__sonnet-5.5",
+   "white": "haiku-5.5",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 91
+  },
+  {
+   "id": "haiku-5.5__gpt-6.1-sol",
+   "white": "haiku-5.5",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 43
+  },
+  {
+   "id": "gpt-6.3-astra__gpt-6-astra",
+   "white": "gpt-6.3-astra",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 19
+  },
+  {
+   "id": "opus-5.6__gpt-6-astra",
+   "white": "opus-5.6",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 42
+  },
+  {
+   "id": "gpt-6.2-astra__gpt-6-astra",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "insufficientMaterial",
+   "moves": 90
+  },
+  {
+   "id": "opus-5.5__gpt-6-astra",
+   "white": "opus-5.5",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "fiftyMove",
+   "moves": 91
+  },
+  {
+   "id": "sonnet-5.6__gpt-6-astra",
+   "white": "sonnet-5.6",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 56
+  },
+  {
+   "id": "gpt-6.2-sol__gpt-6-astra",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 29
+  },
+  {
+   "id": "gemini-helium__gpt-6-astra",
+   "white": "gemini-helium",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "fable-5.2__gpt-6-astra",
+   "white": "fable-5.2",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 44
+  },
+  {
+   "id": "gpt-6.1-terra__gpt-6-astra",
+   "white": "gpt-6.1-terra",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 22
+  },
+  {
+   "id": "sonnet-5.5__gpt-6-astra",
+   "white": "sonnet-5.5",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "gpt-6.1-sol__gpt-6-astra",
+   "white": "gpt-6.1-sol",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 78
+  },
+  {
+   "id": "haiku-5.5__gpt-6-astra",
+   "white": "haiku-5.5",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 56
+  },
+  {
+   "id": "gpt-6-astra__gpt-6.3-astra",
+   "white": "gpt-6-astra",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 24
+  },
+  {
+   "id": "gpt-6-astra__opus-5.6",
+   "white": "gpt-6-astra",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 40
+  },
+  {
+   "id": "gpt-6-astra__gpt-6.2-astra",
+   "white": "gpt-6-astra",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 45
+  },
+  {
+   "id": "gpt-6-astra__opus-5.5",
+   "white": "gpt-6-astra",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "gpt-6-astra__sonnet-5.6",
+   "white": "gpt-6-astra",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 68
+  },
+  {
+   "id": "gpt-6-astra__gpt-6.2-sol",
+   "white": "gpt-6-astra",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 32
+  },
+  {
+   "id": "gpt-6-astra__gemini-helium",
+   "white": "gpt-6-astra",
+   "black": "gemini-helium",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 44
+  },
+  {
+   "id": "gpt-6-astra__fable-5.2",
+   "white": "gpt-6-astra",
+   "black": "fable-5.2",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 77
+  },
+  {
+   "id": "gpt-6-astra__gpt-6.1-terra",
+   "white": "gpt-6-astra",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 15
+  },
+  {
+   "id": "gpt-6-astra__sonnet-5.5",
+   "white": "gpt-6-astra",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 33
+  },
+  {
+   "id": "gpt-6-astra__gpt-6.1-sol",
+   "white": "gpt-6-astra",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 62
+  },
+  {
+   "id": "gpt-6-astra__haiku-5.5",
+   "white": "gpt-6-astra",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "fivefold",
+   "moves": 66
+  },
+  {
+   "id": "gpt-6.3-astra__gpt-6-sol",
+   "white": "gpt-6.3-astra",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 4
+  },
+  {
+   "id": "opus-5.6__gpt-6-sol",
+   "white": "opus-5.6",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "gpt-6.2-astra__gpt-6-sol",
+   "white": "gpt-6.2-astra",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 23
+  },
+  {
+   "id": "opus-5.5__gpt-6-sol",
+   "white": "opus-5.5",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 73
+  },
+  {
+   "id": "sonnet-5.6__gpt-6-sol",
+   "white": "sonnet-5.6",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 44
+  },
+  {
+   "id": "gpt-6.2-sol__gpt-6-sol",
+   "white": "gpt-6.2-sol",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "resign",
+   "moves": 38
+  },
+  {
+   "id": "gemini-helium__gpt-6-sol",
+   "white": "gemini-helium",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 127
+  },
+  {
+   "id": "fable-5.2__gpt-6-sol",
+   "white": "fable-5.2",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 22
+  },
+  {
+   "id": "gpt-6.1-terra__gpt-6-sol",
+   "white": "gpt-6.1-terra",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 98
+  },
+  {
+   "id": "sonnet-5.5__gpt-6-sol",
+   "white": "sonnet-5.5",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 18
+  },
+  {
+   "id": "gpt-6.1-sol__gpt-6-sol",
+   "white": "gpt-6.1-sol",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "haiku-5.5__gpt-6-sol",
+   "white": "haiku-5.5",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 87
+  },
+  {
+   "id": "gpt-6-astra__gpt-6-sol",
+   "white": "gpt-6-astra",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 18
+  },
+  {
+   "id": "gpt-6-sol__gpt-6.3-astra",
+   "white": "gpt-6-sol",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 31
+  },
+  {
+   "id": "gpt-6-sol__opus-5.6",
+   "white": "gpt-6-sol",
+   "black": "opus-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 92
+  },
+  {
+   "id": "gpt-6-sol__gpt-6.2-astra",
+   "white": "gpt-6-sol",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 72
+  },
+  {
+   "id": "gpt-6-sol__opus-5.5",
+   "white": "gpt-6-sol",
+   "black": "opus-5.5",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 53
+  },
+  {
+   "id": "gpt-6-sol__sonnet-5.6",
+   "white": "gpt-6-sol",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 53
+  },
+  {
+   "id": "gpt-6-sol__gpt-6.2-sol",
+   "white": "gpt-6-sol",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 30
+  },
+  {
+   "id": "gpt-6-sol__gemini-helium",
+   "white": "gpt-6-sol",
+   "black": "gemini-helium",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 26
+  },
+  {
+   "id": "gpt-6-sol__fable-5.2",
+   "white": "gpt-6-sol",
+   "black": "fable-5.2",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 44
+  },
+  {
+   "id": "gpt-6-sol__gpt-6.1-terra",
+   "white": "gpt-6-sol",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 35
+  },
+  {
+   "id": "gpt-6-sol__sonnet-5.5",
+   "white": "gpt-6-sol",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 75
+  },
+  {
+   "id": "gpt-6-sol__gpt-6.1-sol",
+   "white": "gpt-6-sol",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 84
+  },
+  {
+   "id": "gpt-6-sol__haiku-5.5",
+   "white": "gpt-6-sol",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 67
+  },
+  {
+   "id": "gpt-6-sol__gpt-6-astra",
+   "white": "gpt-6-sol",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 62
+  },
+  {
+   "id": "gpt-6.3-astra__gemini-4-neon",
+   "white": "gpt-6.3-astra",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 54
+  },
+  {
+   "id": "opus-5.6__gemini-4-neon",
+   "white": "opus-5.6",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 55
+  },
+  {
+   "id": "gpt-6.2-astra__gemini-4-neon",
+   "white": "gpt-6.2-astra",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 33
+  },
+  {
+   "id": "opus-5.5__gemini-4-neon",
+   "white": "opus-5.5",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 38
+  },
+  {
+   "id": "sonnet-5.6__gemini-4-neon",
+   "white": "sonnet-5.6",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 59
+  },
+  {
+   "id": "gpt-6.2-sol__gemini-4-neon",
+   "white": "gpt-6.2-sol",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 77
+  },
+  {
+   "id": "gemini-helium__gemini-4-neon",
+   "white": "gemini-helium",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "fable-5.2__gemini-4-neon",
+   "white": "fable-5.2",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 47
+  },
+  {
+   "id": "gpt-6.1-terra__gemini-4-neon",
+   "white": "gpt-6.1-terra",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 62
+  },
+  {
+   "id": "sonnet-5.5__gemini-4-neon",
+   "white": "sonnet-5.5",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 55
+  },
+  {
+   "id": "gpt-6.1-sol__gemini-4-neon",
+   "white": "gpt-6.1-sol",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 28
+  },
+  {
+   "id": "haiku-5.5__gemini-4-neon",
+   "white": "haiku-5.5",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 42
+  },
+  {
+   "id": "gpt-6-astra__gemini-4-neon",
+   "white": "gpt-6-astra",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 60
+  },
+  {
+   "id": "gpt-6-sol__gemini-4-neon",
+   "white": "gpt-6-sol",
+   "black": "gemini-4-neon",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 47
+  },
+  {
+   "id": "gemini-4-neon__gpt-6.3-astra",
+   "white": "gemini-4-neon",
+   "black": "gpt-6.3-astra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "fiftyMove",
+   "moves": 119
+  },
+  {
+   "id": "gemini-4-neon__opus-5.6",
+   "white": "gemini-4-neon",
+   "black": "opus-5.6",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 43
+  },
+  {
+   "id": "gemini-4-neon__gpt-6.2-astra",
+   "white": "gemini-4-neon",
+   "black": "gpt-6.2-astra",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 37
+  },
+  {
+   "id": "gemini-4-neon__opus-5.5",
+   "white": "gemini-4-neon",
+   "black": "opus-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 54
+  },
+  {
+   "id": "gemini-4-neon__sonnet-5.6",
+   "white": "gemini-4-neon",
+   "black": "sonnet-5.6",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 21
+  },
+  {
+   "id": "gemini-4-neon__gpt-6.2-sol",
+   "white": "gemini-4-neon",
+   "black": "gpt-6.2-sol",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 34
+  },
+  {
+   "id": "gemini-4-neon__gemini-helium",
+   "white": "gemini-4-neon",
+   "black": "gemini-helium",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 53
+  },
+  {
+   "id": "gemini-4-neon__fable-5.2",
+   "white": "gemini-4-neon",
+   "black": "fable-5.2",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 55
+  },
+  {
+   "id": "gemini-4-neon__gpt-6.1-terra",
+   "white": "gemini-4-neon",
+   "black": "gpt-6.1-terra",
+   "points": {
+    "w": 0.5,
+    "b": 0.5
+   },
+   "how": "stalemate",
+   "moves": 66
+  },
+  {
+   "id": "gemini-4-neon__sonnet-5.5",
+   "white": "gemini-4-neon",
+   "black": "sonnet-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 34
+  },
+  {
+   "id": "gemini-4-neon__gpt-6.1-sol",
+   "white": "gemini-4-neon",
+   "black": "gpt-6.1-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 90
+  },
+  {
+   "id": "gemini-4-neon__haiku-5.5",
+   "white": "gemini-4-neon",
+   "black": "haiku-5.5",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 43
+  },
+  {
+   "id": "gemini-4-neon__gpt-6-astra",
+   "white": "gemini-4-neon",
+   "black": "gpt-6-astra",
+   "points": {
+    "w": 0,
+    "b": 1
+   },
+   "how": "checkmate",
+   "moves": 17
+  },
+  {
+   "id": "gemini-4-neon__gpt-6-sol",
+   "white": "gemini-4-neon",
+   "black": "gpt-6-sol",
+   "points": {
+    "w": 1,
+    "b": 0
+   },
+   "how": "checkmate",
+   "moves": 47
+  }
+ ]
+}

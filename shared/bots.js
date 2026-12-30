@@ -12,7 +12,7 @@
   //            (its own moves and refusals, captures, checks) and picks the move that does best
   //            across them
   //
-  // The same bots are the CPU opponents in the browser and the reference players of Foggy Bench.
+  // The CPU opponents in the browser.
 
   const core = globalThis.ChessCore;
   if (!core) throw new Error('chess-core.js must be loaded before shared/bots.js');
