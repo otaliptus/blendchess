@@ -1,9 +1,8 @@
-// The Foggy Bench results page. It reads results/index.json and one run's summary.json; the chess
-// engine and a game's own file are fetched only when a game is opened. Everything that comes from
-// a file is put on the page as text, never as markup.
+// The Foggy Bench results page. It reads results/summary.json; the chess engine and a game's own file are fetched only
+// when a game is opened. Everything that comes from a file is put on the page as text, never as markup.
 (() => {
   const $ = (id) => document.getElementById(id);
-  const state = { run: '', summary: null, mode: '', sort: '', player: '', versus: '', shown: 20, game: null, positions: [], at: 0, fog: '' };
+  const state = { summary: null, sort: 'points', player: '', versus: '', shown: 20, scroll: 0, game: null, positions: [], at: 0, fog: '' };
 
   function el(tag, props = {}, ...children) {
     const node = document.createElement(tag);
@@ -23,143 +22,77 @@
   });
 
   // gpt-6.2-sol -> GPT-6.2 Sol, opus-5.6 -> Opus 5.6
-  const nice = (name) => String(name).split('-').map((part) => (/^(gpt|glm)$/.test(part) || /^\d+b$/.test(part) ? part.toUpperCase() : part.charAt(0).toUpperCase() + part.slice(1)))
-    .join(' ').replace(/^GPT /, 'GPT-');
-  const points = (value) => {
-    const whole = Math.floor(value);
-    const rest = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[value - whole] || '';
-    return rest && !whole ? rest : `${whole}${rest}`;
-  };
+  const nice = (name) => String(name).split('-').map((part) => (part === 'gpt' ? 'GPT' : part.charAt(0).toUpperCase() + part.slice(1))).join(' ').replace(/^GPT /, 'GPT-');
+  const points = (value) => `${Math.floor(value) || (value % 1 ? '' : 0)}${value % 1 ? '½' : ''}`;
   const result = (score) => `${points(score.w)}–${points(score.b)}`;
-  const time = (seconds) => (seconds < 90 ? `${Math.round(seconds)} s` : seconds < 5400 ? `${Math.round(seconds / 60)} min` : `${Math.floor(seconds / 3600)} h ${Math.round((seconds % 3600) / 60)} min`);
+  const time = (seconds) => (seconds < 90 ? `${Math.round(seconds)} s` : `${Math.round(seconds / 60)} min`);
   const REASONS = {
-    checkmate: 'checkmate', resign: 'resignation', timeout: 'out of time', stalemate: 'stalemate', plyLimit: 'stopped at the move limit',
-    threefold: 'repetition', fivefold: 'repetition', fiftyMove: '50-move rule', seventyFiveMove: '75-move rule',
-    insufficientMaterial: 'not enough pieces to mate', kingCaptured: 'king captured',
+    checkmate: 'checkmate', resign: 'resignation', timeout: 'out of time', stalemate: 'stalemate', fivefold: 'repetition',
+    fiftyMove: '50-move rule', insufficientMaterial: 'not enough pieces to mate', awarded: 'awarded',
   };
-  const how = (game) => `${REASONS[game.reason] || game.reason}${game.adjudicated ? ', decided on material' : ''}`;
-
-  const arena = () => Boolean(state.summary.arena || state.summary.schedule === 'arena');
-  const finished = () => state.summary.games.filter((game) => game.points);
-  const live = () => {
-    const { progress, snapshot, updatedAt } = state.summary;
-    return Boolean(progress && !snapshot && Date.now() - updatedAt < 15 * 60000 && ((progress.running || []).length || progress.left));
-  };
-  const link = (game) => `?run=${encodeURIComponent(state.run)}${game ? `&game=${encodeURIComponent(game)}` : ''}`;
+  const how = (game) => REASONS[game.how] || game.how;
+  const link = (id) => (id ? `?game=${encodeURIComponent(id)}` : './');
 
   // --- Overview ---------------------------------------------------------------------------------
 
   const COLUMNS = [
-    { key: 'points', label: 'Points', cls: 'pts', value: (p) => p.points, text: points },
-    { key: 'share', label: 'Score', title: 'Points taken, as a share of the points that could be won', value: (p) => (arena() ? p.percent : p.foggy ?? p.percent), text: (v) => [el('span', { class: 'bar' }, el('i', { style: `width:${Math.round(v)}%` })), el('span', { class: 'pct' }, `${Math.round(v)}%`)] },
-    { key: 'games', label: 'Games', value: (p) => p.games },
-    { key: 'won', label: 'Won', cls: 'mid', value: (p) => p.wins + (p.onMaterialWon || 0) },
-    { key: 'drawn', label: 'Drawn', cls: 'mid', value: (p) => p.draws },
-    { key: 'lost', label: 'Lost', cls: 'mid', value: (p) => p.losses + (p.onMaterialLost || 0) },
-    { key: 'illegal', label: 'Illegal / turn', cls: 'extra', title: 'Moves the umpire refused, per turn', value: (p) => p.illegalPerTurn, text: (v) => v.toFixed(2) },
-    { key: 'seconds', label: 'Time / turn', cls: 'extra', title: 'Average time a turn took, all its attempts together', value: (p) => (p.calls ? p.secondsPerTurn : null), text: time },
-    { key: 'think', label: 'Thinking / turn', cls: 'extra', title: 'Reasoning tokens per turn, where the provider reports them', value: (p) => (p.tokensThink ? p.tokensThink / Math.max(1, p.turns) : null), text: (v) => Math.round(v).toLocaleString('en') },
+    { key: 'points', label: 'Points', cls: 'pts', text: (v, p) => [el('span', { class: 'bar' }, el('i', { style: `width:${(100 * v) / (p.won + p.drawn + p.lost)}%` })), el('span', { class: 'num' }, points(v))] },
+    { key: 'won', label: 'Won' },
+    { key: 'drawn', label: 'Drawn' },
+    { key: 'lost', label: 'Lost' },
+    { key: 'illegal', label: 'Illegal / turn', cls: 'extra', title: 'Illegal moves tried, per turn', text: (v) => v.toFixed(2) },
+    { key: 'seconds', label: 'Time / turn', cls: 'extra', title: 'Average time a turn took, all its attempts together', text: time },
   ];
 
-  // The players in the order of the table: by the chosen column, those without a game last.
-  function ranked(sort) {
-    const { summary, mode } = state;
-    const rows = summary.leaderboard.map((row) => ({ name: row.name, part: mode ? (row.byMode || {})[mode] : row })).filter((row) => row.part);
-    for (const player of summary.players || []) if (!rows.some((row) => row.name === player.name)) rows.push({ name: player.name, part: null });
-    const by = (key) => COLUMNS.find((column) => column.key === key).value;
-    const first = by(sort || (arena() ? 'points' : 'share'));
-    const then = by('share');
-    const rank = (row, value) => (row.part ? value(row.part) ?? -1 : -2);
-    return rows.sort((a, b) => rank(b, first) - rank(a, first) || rank(b, then) - rank(a, then));
-  }
-
-  function renderTop() {
-    const { summary } = state;
-    const { progress } = summary;
-    const played = finished().length;
-    $('title').textContent = summary.title || 'Foggy Bench';
-    document.title = summary.title ? `${summary.title} · Foggy Bench` : 'Foggy Bench';
-    const when = new Date(summary.updatedAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
-    const boards = live() ? progress.running.length : 0;
-    $('status').replaceChildren(...[
-      `${(summary.players || []).length} players · `,
-      progress && played < progress.scheduled ? `${played} of ${progress.scheduled} games played` : `${played} games played`,
-      boards ? el('span', { class: 'live' }, ` · ${boards} live now`) : '',
-      ` · updated ${when}`,
-    ].filter(Boolean));
-    const limits = summary.limits || {};
-    $('illegal').textContent = `A player may try any move its own pieces could make. If a hidden piece makes it illegal, the player is told so and ${limits.maxIllegalPerTurn ? `chooses again, up to ${limits.maxIllegalPerTurn} times a turn` : 'chooses again until a move is legal'}.${limits.answerSeconds ? ` Each answer has to arrive within ${Math.round(limits.answerSeconds / 60)} minutes${limits.lateLoses ? ', or the game is lost' : ''}.` : ''}`;
-    const rule = limits.materialDecides || 'stopped';
-    $('scoring').textContent = `A win is 1 point, a draw ½, a loss 0.${rule === 'never' || (rule === 'cap' && !limits.maxPlies) ? '' : ' A game stopped without a checkmate is decided on material: ¾ for the side clearly ahead, ¼ for the other.'}${limits.maxPlies ? ` A game stops after ${Math.floor(limits.maxPlies / 2)} moves by each side.` : ''}`;
-    $('rules').hidden = !summary.rules;
-    $('rulesText').textContent = summary.rules || '';
-    const modes = summary.modes || [];
-    $('mode').hidden = modes.length < 2;
-  }
+  // Models with the same points share a place.
+  const place = (player) => 1 + state.summary.players.filter((other) => other.points > player.points).length;
 
   function renderStandings() {
-    const sort = state.sort || (arena() ? 'points' : 'share');
+    const { summary, sort } = state;
     const table = $('standings');
     table.tHead.replaceChildren(el('tr', {}, el('th', { class: 'rank', scope: 'col' }, '#'), el('th', { class: 'name', scope: 'col' }, 'Model'),
       COLUMNS.map((column) => el('th', { class: column.cls, scope: 'col', title: column.title, 'aria-sort': column.key === sort ? 'descending' : null },
         el('button', { type: 'button', onclick: () => { state.sort = column.key; renderStandings(); } }, column.label)))));
-    table.tBodies[0].replaceChildren(...ranked(sort).map(({ name, part }, index) => el('tr', {},
-      el('td', { class: 'rank' }, part ? index + 1 : '–'),
-      el('td', { class: 'name' }, el('button', { type: 'button', onclick: () => pick(name, '') }, nice(name))),
-      COLUMNS.map((column) => {
-        const value = part ? column.value(part) : null;
-        return el('td', { class: column.cls }, value == null ? '–' : column.text ? column.text(value) : value);
-      }))));
+    table.tBodies[0].replaceChildren(...[...summary.players].sort((a, b) => b[sort] - a[sort]).map((player) => el('tr', {},
+      el('td', { class: 'rank' }, place(player)),
+      el('td', { class: 'name' }, el('button', { type: 'button', onclick: () => pick(player.name, '') }, nice(player.name))),
+      COLUMNS.map(({ key, cls, text }) => el('td', { class: cls }, text ? text(player[key], player) : player[key])))));
   }
 
   function renderMatrix() {
-    const show = arena() || state.summary.schedule === 'round-robin';
-    $('pairs').hidden = !show;
-    if (!show) return;
-    const rows = ranked();
+    const { players, games } = state.summary;
+    const took = new Map();
+    for (const game of games) {
+      for (const [one, other, score] of [[game.white, game.black, game.points.w], [game.black, game.white, game.points.b]]) {
+        const key = `${one} ${other}`;
+        took.set(key, (took.get(key) || 0) + score);
+      }
+    }
     const table = $('matrix');
-    table.tHead.replaceChildren(el('tr', {}, el('th', { class: 'name', scope: 'col' }), rows.map((row, index) => el('th', { scope: 'col', title: nice(row.name) }, index + 1))));
-    table.tBodies[0].replaceChildren(...rows.map(({ name, part }, index) => el('tr', {},
-      el('th', { class: 'name', scope: 'row' }, el('span', {}, index + 1), nice(name)),
-      rows.map((other) => {
+    table.tHead.replaceChildren(el('tr', {}, el('th', { class: 'name', scope: 'col' }), players.map((player, i) => el('th', { scope: 'col', title: nice(player.name) }, i + 1))));
+    table.tBodies[0].replaceChildren(...players.map(({ name }, i) => el('tr', {},
+      el('th', { class: 'name', scope: 'row' }, el('span', {}, i + 1), nice(name)),
+      players.map((other) => {
         if (other.name === name) return el('td', { class: 'self' });
-        const cell = part && part.versus && part.versus[other.name];
-        if (!cell) return el('td');
-        const text = `${nice(name)} took ${points(cell.points)} of ${cell.games} from ${nice(other.name)}`;
-        return el('td', { class: cell.percent > 50 ? 'win' : cell.percent < 50 ? 'loss' : 'even' },
-          el('button', { type: 'button', title: text, 'aria-label': text, onclick: () => pick(name, other.name) }, points(cell.points)));
+        const score = took.get(`${name} ${other.name}`);
+        const text = `${nice(name)} took ${points(score)} of 2 from ${nice(other.name)}`;
+        return el('td', { class: score > 1 ? 'win' : score < 1 ? 'loss' : 'even' },
+          el('button', { type: 'button', title: text, 'aria-label': text, onclick: () => pick(name, other.name) }, points(score)));
       }))));
   }
 
   function renderGames() {
-    const { summary, player, versus, mode } = state;
-    const { progress } = summary;
+    const { summary, player, versus } = state;
     const has = (game, name) => !name || game.white === name || game.black === name;
-    const wanted = (game) => has(game, player) && has(game, versus) && (!mode || game.mode === mode);
-    const both = (summary.modes || []).length > 1;
-    const names = (game, score) => el('span', {}, el(score && score.w > score.b ? 'b' : 'span', {}, nice(game.white)), ' – ', el(score && score.b > score.w ? 'b' : 'span', {}, nice(game.black)));
-    const extra = (parts) => el('small', {}, parts.filter(Boolean).join(' · '));
-    const rows = [
-      ...(live() ? progress.running : []).filter(wanted).map((game) => () => el('li', {}, el(game.live ? 'a' : 'div', { class: game.live ? null : 'row', href: game.live ? link(game.id) : null, 'data-game': game.live ? game.id : null },
-        el('span', { class: 'live' }, 'Live'), names(game), extra([game.waiting ? 'waiting for a usage limit' : '', `move ${Math.ceil(game.plies / 2)}`, both && game.mode])))),
-      ...finished().filter(wanted).sort((a, b) => (b.round || 0) - (a.round || 0) || a.id.localeCompare(b.id)).map((game) => () => el('li', {}, el('a', { href: link(game.id), 'data-game': game.id },
-        el('span', {}, result(game.points)), names(game, game.points), extra([how(game), `${Math.ceil(game.plies / 2)} moves`, both && game.mode])))),
-      ...((progress && progress.upcoming) || []).filter(wanted).map((game) => () => el('li', {}, el('div', { class: 'row' }, el('span', {}, '–'), names(game), extra([game.pliesSoFar ? `paused at move ${Math.ceil(game.pliesSoFar / 2)}` : 'to play', both && game.mode])))),
-    ];
+    const games = summary.games.filter((game) => has(game, player) && has(game, versus));
     // One model has few enough games to list them all.
-    const most = player || versus ? rows.length : state.shown;
-    $('list').replaceChildren(...(rows.length ? rows.slice(0, most).map((make) => make()) : [el('li', {}, el('div', { class: 'row' }, 'No games.'))]));
-    $('more').hidden = rows.length <= most;
-    $('more').textContent = `Show all ${rows.length} games`;
-  }
-
-  function renderFilters() {
-    const names = (state.summary.players || state.summary.leaderboard).map((row) => row.name);
-    for (const [id, all] of [['player', 'All models'], ['versus', 'Any opponent']]) {
-      if (!names.includes(state[id])) state[id] = '';
-      $(id).replaceChildren(el('option', { value: '' }, all), ...names.map((name) => el('option', { value: name }, nice(name))));
-      $(id).value = state[id];
-    }
+    const most = player || versus ? games.length : state.shown;
+    $('list').replaceChildren(...(games.length ? games.slice(0, most).map((game) => el('li', {}, el('a', { href: link(game.id), 'data-game': game.id },
+      el('span', {}, result(game.points)),
+      el('span', {}, el(game.points.w > game.points.b ? 'b' : 'span', {}, nice(game.white)), ' – ', el(game.points.b > game.points.w ? 'b' : 'span', {}, nice(game.black))),
+      el('small', {}, `${how(game)} · ${game.moves} moves`)))) : [el('li', {}, 'No games.')]));
+    $('more').hidden = games.length <= most;
+    $('more').textContent = `Show all ${games.length} games`;
   }
 
   function pick(player, versus) {
@@ -171,10 +104,21 @@
   }
 
   function renderOverview() {
-    renderTop();
+    const { players, games, rules, updatedAt } = state.summary;
+    $('status').textContent = `${players.length} models · ${games.length} games · finished ${new Date(updatedAt).toLocaleDateString('en-GB', { dateStyle: 'long' })}`;
+    $('rulesText').textContent = rules;
+    const given = games.find((game) => game.how === 'awarded');
+    if (given) {
+      const [winner, loser] = given.points.w ? [given.white, given.black] : [given.black, given.white];
+      $('awarded').replaceChildren('One game was not played to the end: ', el('a', { href: link(given.id), 'data-game': given.id }, `${nice(given.white)} – ${nice(given.black)}`),
+        `. ${nice(loser)}'s service kept refusing to let it answer, and the game was awarded to ${nice(winner)}.`);
+      $('awarded').hidden = false;
+    }
+    for (const [id, all] of [['player', 'All models'], ['versus', 'Any opponent']]) {
+      $(id).replaceChildren(el('option', { value: '' }, all), ...players.map(({ name }) => el('option', { value: name }, nice(name))));
+    }
     renderStandings();
     renderMatrix();
-    renderFilters();
     renderGames();
   }
 
@@ -193,7 +137,6 @@
   const squares = [];
   let engine = null;
   let playing = null;
-  let watching = null;
 
   // The game's own chess rules, loaded with the first game that is opened.
   const loadEngine = () => {
@@ -209,17 +152,12 @@
     let turn = 'w';
     const list = [{ board }];
     for (const ply of moves) {
-      const from = ply.from && core.squareFromName(ply.from);
-      const to = ply.to && core.squareFromName(ply.to);
-      if (ply.forfeit || !from || !to) {
-        enPassant = null;
-        list.push({ board });
-      } else {
-        const move = core.generateLegalMoves(board, turn, enPassant).find((one) => one.from.r === from.r && one.from.c === from.c && one.to.r === to.r && one.to.c === to.c && (one.promotion || '') === (ply.promotion || ''));
-        if (!move) break;
-        ({ board, enPassant } = core.applyMove(board, move, enPassant));
-        list.push({ board, from, to, took: ply.capture ? core.squareFromName(ply.capture) : null });
-      }
+      const from = core.squareFromName(ply.from);
+      const to = core.squareFromName(ply.to);
+      const move = core.generateLegalMoves(board, turn, enPassant).find((one) => one.from.r === from.r && one.from.c === from.c && one.to.r === to.r && one.to.c === to.c && (one.promotion || '') === (ply.promotion || ''));
+      if (!move) break;
+      ({ board, enPassant } = core.applyMove(board, move, enPassant));
+      list.push({ board, from, to, took: ply.capture ? core.squareFromName(ply.capture) : null });
       turn = core.otherColor(turn);
     }
     return list;
@@ -262,44 +200,38 @@
   }
 
   function attempt(one) {
-    if (one.outcome === 'played') return `${one.san || one.move} played`;
     if (one.outcome === 'illegal') return `${one.move} was illegal`;
-    if (one.outcome === 'forfeit') return one.by === 'umpire' ? 'Out of attempts: turn lost' : `${one.move} was illegal: turn lost`;
-    if (one.outcome === 'umpire') return `Out of attempts: the umpire played ${one.move}`;
-    if (one.outcome === 'resign') return 'Resigned';
-    if (one.outcome === 'timeout') return 'No answer in time: game lost';
-    if (one.late) return 'No answer in time';
-    if (one.violation) return 'Answer thrown away: it used a tool';
-    if (one.declined) return 'The provider declined the request';
-    return one.move ? `“${one.move}” is not a possible move` : 'No move in the answer';
+    if (one.outcome === 'impossible') return `${one.move} is not a possible move`;
+    if (one.outcome === 'no move') return 'No move in the answer';
+    if (one.outcome === 'resigned') return 'Resigned';
+    if (one.outcome === 'no answer in time') return 'No answer in time';
+    return `${one.outcome} played`;
   }
+
+  const drawTries = (turn, number) => [
+    el('p', {}, el('b', {}, `${number}${turn.color === 'w' ? '.' : '…'} ${nice(turn.color === 'w' ? state.game.white : state.game.black)}`), el('span', { class: 'muted' }, ` · ${time(turn.ms / 1000)}`)),
+    el('ul', {}, turn.tries.map((one) => el('li', {}, attempt(one), one.said && el('div', { class: 'said' }, one.said)))),
+  ];
 
   function drawTurn() {
     const { game, at, positions } = state;
-    const turn = game.turns[at - 1];
     const parts = [];
-    if (!turn) parts.push(el('p', { class: 'muted' }, at ? '' : 'Start position. Step through with the buttons or the arrow keys.'));
-    else {
-      const seat = turn.color === 'w' ? game.white : game.black;
-      const note = [...turn.tries].reverse().find((one) => one.notes);
-      parts.push(el('p', {}, el('b', {}, `${Math.ceil(turn.ply / 2)}${turn.color === 'w' ? '.' : '…'} ${nice(seat.name)}`), turn.ms && seat.kind !== 'bot' ? el('span', { class: 'muted' }, ` · ${time(turn.ms / 1000)}`) : null),
-        el('ul', {}, turn.tries.map((one) => el('li', {}, attempt(one)))));
-      if (note) parts.push(el('p', { class: 'note' }, el('b', {}, 'Note to itself: '), note.notes));
-    }
-    if (!game.live && at === positions.length - 1) {
-      // A game that ends on a turn without a move (given up, out of time) has one more turn than moves.
-      const end = game.turns[at];
-      if (end) parts.push(el('ul', {}, end.tries.map((one) => el('li', {}, `${nice((end.color === 'w' ? game.white : game.black).name)}: ${attempt(one)}`))));
-      if (game.outcome.points) parts.push(el('p', {}, el('b', {}, `${result(game.outcome.points)}, ${how(game.outcome)}`)));
+    if (at) parts.push(...drawTries(game.turns[at - 1], Math.ceil(at / 2)));
+    else parts.push(el('p', { class: 'muted' }, 'Start position. Step through with the buttons or the arrow keys.'));
+    if (at === positions.length - 1) {
+      // A game that ends without a move (given up, awarded) has one more turn than moves.
+      if (game.turns[at]) parts.push(...drawTries(game.turns[at], Math.floor(at / 2) + 1));
+      parts.push(el('p', {}, el('b', {}, `${result(game.points)}, ${how(game)}`)));
     }
     $('turn').replaceChildren(...parts);
+    $('turn').scrollTop = 0;
   }
 
   function drawMoves() {
     const rows = [];
     state.game.moves.forEach((ply, i) => {
       if (i % 2 === 0) rows.push(el('li', {}, el('span', {}, `${i / 2 + 1}.`)));
-      rows[rows.length - 1].append(el('button', { type: 'button', 'data-at': i + 1 }, ply.forfeit ? '–' : ply.san));
+      rows[rows.length - 1].append(el('button', { type: 'button', 'data-at': i + 1 }, ply.san));
     });
     $('moves').replaceChildren(...rows);
   }
@@ -342,58 +274,26 @@
     return undefined;
   }
 
-  function drawTitle() {
-    const { game } = state;
-    $('gameTitle').textContent = `${nice(game.white.name)} – ${nice(game.black.name)}`;
-    document.title = `${$('gameTitle').textContent} · Foggy Bench`;
-    const mover = game.toMove === 'w' ? game.white : game.toMove === 'b' ? game.black : null;
-    $('gameMeta').textContent = game.live ? `Live · move ${Math.ceil(game.moves.length / 2)}${mover ? ` · ${nice(mover.name)} to move` : ''}`
-      : `${game.outcome.points ? result(game.outcome.points) : 'Not finished'} · ${how(game.outcome)} · ${Math.ceil(game.outcome.plies / 2)} moves${game.mode === 'hard' ? ' · hard rules' : ''}`;
-  }
-
-  // A finished game is under games/, a game in play under live/.
-  const loadGame = (id, isLive) => {
-    const paths = ['games', 'live'].map((folder) => `results/${state.run}/${folder}/${encodeURIComponent(id)}.json`);
-    if (isLive) paths.reverse();
-    return json(paths[0]).catch(() => json(paths[1]));
-  };
-
-  async function follow(id) {
-    if (document.hidden) return;
-    const next = await loadGame(id, true).catch(() => null);
-    if (!next || !state.game || state.game.id !== id || !state.game.live) return;
-    const atEnd = state.at === state.positions.length - 1;
-    const changed = next.moves.length !== state.game.moves.length || !next.live;
-    state.game = next;
-    drawTitle();
-    if (!next.live) clearInterval(watching);
-    if (!changed) return;
-    state.positions = replay(await loadEngine(), next.moves);
-    drawMoves();
-    show(atEnd && !playing ? state.positions.length - 1 : state.at);
-  }
-
   let asked = '';
   async function openGame(id) {
     asked = id;
     $('overview').hidden = true;
     $('game').hidden = false;
-    $('back').href = link();
     $('gameTitle').textContent = 'Loading…';
     $('gameMeta').textContent = '';
     document.querySelector('.replay').hidden = true;
     window.scrollTo(0, 0);
     try {
-      const running = live() && state.summary.progress.running.some((game) => game.id === id);
-      const [core, game] = await Promise.all([loadEngine(), loadGame(id, running)]);
+      const [core, game] = await Promise.all([loadEngine(), json(`results/games/${encodeURIComponent(id)}.json`)]);
       if (asked !== id) return;
       state.game = game;
       state.positions = replay(core, game.moves);
-      drawTitle();
+      $('gameTitle').textContent = `${nice(game.white)} – ${nice(game.black)}`;
+      document.title = `${$('gameTitle').textContent} · Foggy Bench`;
+      $('gameMeta').textContent = `${result(game.points)} · ${how(game)} · ${Math.ceil(game.moves.length / 2)} moves`;
       drawMoves();
       document.querySelector('.replay').hidden = false;
-      show(game.live ? state.positions.length - 1 : 0);
-      if (game.live) watching = setInterval(() => follow(id), 5000);
+      show(0);
     } catch {
       if (asked === id) $('gameTitle').textContent = 'This game could not be loaded';
     }
@@ -404,32 +304,15 @@
     state.game = null;
     $('game').hidden = true;
     $('overview').hidden = false;
-    if (state.summary) renderTop();
+    document.title = 'Foggy Bench';
   }
 
-  // --- Runs and addresses -----------------------------------------------------------------------
+  // --- Addresses --------------------------------------------------------------------------------
 
   async function route() {
     stop();
-    clearInterval(watching);
-    const wanted = new URLSearchParams(window.location.search);
-    const run = wanted.get('run') || $('run').dataset.first || 'cup';
-    if (run !== state.run || !state.summary) {
-      state.run = run;
-      state.summary = null;
-      const summary = await json(`results/${encodeURIComponent(run)}/summary.json`).catch(() => null);
-      if (state.run !== run) return;
-      if (!summary) {
-        closeGame();
-        $('status').textContent = 'No results could be loaded for this run.';
-        return;
-      }
-      Object.assign(state, { summary, mode: '', sort: '', player: '', versus: '', shown: 20 });
-      $('mode').value = '';
-      $('run').value = run;
-      renderOverview();
-    }
-    if (wanted.get('game')) await openGame(wanted.get('game'));
+    const id = new URLSearchParams(window.location.search).get('game');
+    if (id) await openGame(id);
     else closeGame();
   }
 
@@ -438,18 +321,7 @@
     return route();
   }
 
-  // While a run is being played its summary changes: read it again, if someone is looking.
-  async function refresh() {
-    if (document.hidden || !state.summary || !live()) return;
-    const { run } = state;
-    const fresh = await json(`results/${encodeURIComponent(run)}/summary.json`).catch(() => null);
-    if (!fresh || run !== state.run || fresh.updatedAt === state.summary.updatedAt) return;
-    state.summary = fresh;
-    if (!state.game && !asked) renderOverview();
-    else { renderStandings(); renderMatrix(); renderGames(); }
-  }
-
-  $('list').addEventListener('click', (event) => {
+  $('overview').addEventListener('click', (event) => {
     const row = event.target.closest('[data-game]');
     if (!row || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
@@ -459,7 +331,7 @@
   $('back').addEventListener('click', (event) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
-    go(link()).then(() => window.scrollTo(0, state.scroll || 0));
+    go(link()).then(() => window.scrollTo(0, state.scroll));
   });
   $('moves').addEventListener('click', (event) => {
     if (!event.target.dataset.at) return;
@@ -472,24 +344,16 @@
   $('more').addEventListener('click', () => { state.shown = Infinity; renderGames(); });
   $('player').addEventListener('change', (event) => { state.player = event.target.value; state.shown = 20; renderGames(); });
   $('versus').addEventListener('change', (event) => { state.versus = event.target.value; state.shown = 20; renderGames(); });
-  $('mode').addEventListener('change', (event) => { state.mode = event.target.value; renderStandings(); renderMatrix(); renderGames(); });
-  $('run').addEventListener('change', (event) => go(`?run=${encodeURIComponent(event.target.value)}`));
   document.addEventListener('keydown', (event) => {
     if (!state.game || /SELECT|INPUT/.test(event.target.tagName) || event.metaKey || event.ctrlKey || event.altKey) return;
     if (event.key === 'ArrowLeft') step('prev');
     if (event.key === 'ArrowRight') step('next');
   });
   window.addEventListener('popstate', route);
-  setInterval(refresh, 20000);
 
-  // The list of runs and the first summary are fetched side by side.
-  const first = route();
-  json('results/index.json').then(async ({ runs }) => {
-    $('run').replaceChildren(...runs.map((run) => el('option', { value: run.name }, run.title || nice(run.name))));
-    $('run').hidden = runs.length < 2;
-    if (runs[0]) $('run').dataset.first = runs[0].name;
-    await first;
-    if (!state.summary && runs[0] && !window.location.search) await route();
-    $('run').value = state.run;
-  }).catch(() => {});
+  route();
+  json('results/summary.json').then((summary) => {
+    state.summary = summary;
+    renderOverview();
+  }).catch(() => { $('status').textContent = 'The results could not be loaded.'; });
 })();

@@ -13,31 +13,23 @@
   <body>
     <header>
       <a class="home" href="./">Foggy Bench</a>
-      <select id="run" aria-label="Run" hidden></select>
       <a class="play" href="../">Play</a>
     </header>
 
     <main id="overview">
-      <h1 id="title">Foggy Bench</h1>
+      <h1>Foggy Bench</h1>
       <p class="lead">AI models play chess where each side sees only its own pieces.</p>
       <p id="status" class="muted">Loading results…</p>
 
       <section aria-labelledby="standingsTitle">
-        <div class="head">
-          <h2 id="standingsTitle">Standings</h2>
-          <select id="mode" aria-label="Rules" hidden>
-            <option value="">All rules</option>
-            <option value="easy">Easy rules</option>
-            <option value="hard">Hard rules</option>
-          </select>
-        </div>
+        <h2 id="standingsTitle">Standings</h2>
         <div class="scroll"><table id="standings"><thead></thead><tbody></tbody></table></div>
         <p class="muted">Press a column to sort by it, or a model to see its games.</p>
       </section>
 
-      <section id="pairs" aria-labelledby="pairsTitle">
+      <section aria-labelledby="pairsTitle">
         <h2 id="pairsTitle">Head to head</h2>
-        <p class="muted">Points the model in the row took from the model in the column. Press a result to see the games.</p>
+        <p class="muted">Points the model in the row took from the model in the column, out of 2. Press a result to see the games.</p>
         <div class="scroll"><table id="matrix"><thead></thead><tbody></tbody></table></div>
       </section>
 
@@ -53,11 +45,12 @@
 
       <section aria-labelledby="rulesTitle">
         <h2 id="rulesTitle">How it works</h2>
-        <p>An umpire sees the whole board and plays the moves. A player is told that the opponent has moved, where a piece was captured, and when it is in check and from which direction. Nothing else.</p>
-        <p id="illegal"></p>
-        <p id="scoring"></p>
-        <p>Every move is a new conversation with no tools. A model can leave itself one short note for its next turn, and nothing is carried over to the next game.</p>
-        <details id="rules" hidden>
+        <p>An umpire sees the whole board and plays the moves. A player sees only its own pieces. It is told when the opponent has moved or tried an illegal move, where a piece was captured and which piece it lost, and when it is in check and from which direction.</p>
+        <p>If a hidden piece makes a move illegal, the player is told only that, and chooses again until a move is legal. No answer within 10 minutes loses the game.</p>
+        <p>Everyone plays everyone twice, once with each colour. A win is 1 point, a draw ½, a loss 0.</p>
+        <p>Each model plays in its maker's own harness (Claude Code, Codex or Antigravity) at high effort, in a sandbox with no internet and its tools switched off. A game is one conversation from the first move to the last, so a model remembers the whole game. Nothing is carried over to the next one.</p>
+        <p id="awarded" hidden></p>
+        <details>
           <summary>The exact rules each model is given</summary>
           <pre id="rulesText"></pre>
         </details>
@@ -85,7 +78,7 @@
           </div>
         </div>
         <div>
-          <div id="turn" aria-live="polite"></div>
+          <div id="turn" tabindex="0" role="region" aria-label="This move" aria-live="polite"></div>
           <ol id="moves" aria-label="Moves"></ol>
         </div>
       </div>
